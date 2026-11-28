@@ -5,14 +5,14 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-11-27T09:58:41-08:00",
+  "updatedAt": "2026-11-28T08:43:53-08:00",
   "status": "success",
-  "gameCount": 84,
+  "gameCount": 87,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 117,
-    "productPages": 157,
+    "candidateCount": 119,
+    "productPages": 160,
     "coverage": "official-category",
     "notes": []
   },
@@ -2844,6 +2844,76 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0806/d6722a147cefc055bac2846bb7061e7853ebb955a9d851dd.png?w=160&thumb=false"
     },
     {
+      "key": "UP1063-PPSA39203_00-DELUXEEDITION001",
+      "id": "UP1063-PPSA39203_00-DELUXEEDITION001",
+      "conceptId": "10017425",
+      "region": "us",
+      "title": "The Eminence in Shadow: Phantom Echoes - Digital Deluxe Edition",
+      "edition": "Digital Deluxe Edition",
+      "publisher": "NIS America Inc.",
+      "platform": "ps5",
+      "releaseDateRaw": "5/11/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-05-11",
+      "releaseAt": "2027-05-11T15:00:00+00:00",
+      "price": 69.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/product/UP1063-PPSA39203_00-DELUXEEDITION001",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1120/71178b06985e17e13a105148f64dea441d75a3476eeae7b1.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP1063-PPSA39203_00-DELUXEEDITION001",
+          "id": "UP1063-PPSA39203_00-DELUXEEDITION001",
+          "title": "The Eminence in Shadow: Phantom Echoes - Digital Deluxe Edition",
+          "edition": "Digital Deluxe Edition",
+          "url": "https://store.playstation.com/en-us/product/UP1063-PPSA39203_00-DELUXEEDITION001",
+          "price": 69.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1120/c6b0cbf03ea263616016ab819bd0395f4c8834297a6467aa.png?w=160&thumb=false"
+    },
+    {
+      "key": "UP1063-PPSA39203_00-SDWCS00000000000",
+      "id": "UP1063-PPSA39203_00-SDWCS00000000000",
+      "conceptId": "10017425",
+      "region": "us",
+      "title": "The Eminence in Shadow: Phantom Echoes",
+      "edition": "Standard",
+      "publisher": "NIS America Inc.",
+      "platform": "ps5",
+      "releaseDateRaw": "5/13/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-05-13",
+      "releaseAt": "2027-05-13T15:00:00+00:00",
+      "price": 59.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/product/UP1063-PPSA39203_00-SDWCS00000000000",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1120/d4415d0a55b5d3052adab66da59e64075ec2da94faca4371.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP1063-PPSA39203_00-SDWCS00000000000",
+          "id": "UP1063-PPSA39203_00-SDWCS00000000000",
+          "title": "The Eminence in Shadow: Phantom Echoes",
+          "edition": "Standard",
+          "url": "https://store.playstation.com/en-us/product/UP1063-PPSA39203_00-SDWCS00000000000",
+          "price": 59.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1120/c6b0cbf03ea263616016ab819bd0395f4c8834297a6467aa.png?w=160&thumb=false"
+    },
+    {
       "key": "UP9000-PPSA19249_00-LAUFEY0000000000",
       "id": "UP9000-PPSA19249_00-LAUFEY0000000000",
       "conceptId": "10009461",
@@ -2993,6 +3063,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0708/89dc4444156de40b380e1b4f652f28aacb0a2ac597508023.png?w=160&thumb=false"
+    },
+    {
+      "key": "1b9bfe45af5c88a0d1b4",
+      "id": null,
+      "conceptId": "10017356",
+      "region": "us",
+      "title": "Broken Sword - The Smoking Mirror: Reforged",
+      "edition": null,
+      "publisher": "Revolution Software Limited",
+      "platform": "ps5",
+      "releaseDateRaw": null,
+      "datePrecision": "tbd",
+      "releaseDate": null,
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10017356",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2712/603f67509c7a6ef29b9d188437a125d5a50d94335944a673.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "1b9bfe45af5c88a0d1b4",
+          "id": null,
+          "title": "Broken Sword - The Smoking Mirror: Reforged",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10017356",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2712/3cd2edd54e4c8641b7b8dc7a9b3614565e893aa916c4b5d1.png?w=160&thumb=false"
     },
     {
       "key": "547e04f688740ec2cb1e",
