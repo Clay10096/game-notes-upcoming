@@ -5,14 +5,14 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-11-28T07:58:10+08:00",
+  "updatedAt": "2026-11-29T06:26:39+08:00",
   "status": "success",
-  "gameCount": 57,
+  "gameCount": 59,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/zh-hant-hk/category/3bf499d7-7acf-4931-97dd-2667494ee2c9/1",
-    "candidateCount": 72,
-    "productPages": 72,
+    "candidateCount": 74,
+    "productPages": 74,
     "coverage": "official-category",
     "notes": []
   },
@@ -2252,6 +2252,76 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0806/d6722a147cefc055bac2846bb7061e7853ebb955a9d851dd.png?w=160&thumb=false"
+    },
+    {
+      "key": "HP5846-PPSA40324_00-SDWPEDLX00000000",
+      "id": "HP5846-PPSA40324_00-SDWPEDLX00000000",
+      "conceptId": "10017425",
+      "region": "hk",
+      "title": "我想成為影之強者！Phantom Echoes 數位豪華版 (中日英韓文版)",
+      "edition": "數位豪華版",
+      "publisher": "CLOUDED LEOPARD ENTERTAINMENT INC.",
+      "platform": "ps5",
+      "releaseDateRaw": "2027-05-11",
+      "datePrecision": "day",
+      "releaseDate": "2027-05-11",
+      "releaseAt": "2027-05-11T15:00:00+00:00",
+      "price": 424.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/zh-hant-hk/product/HP5846-PPSA40324_00-SDWPEDLX00000000",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0902/5e140ff17a26fc2c0b27ba93e3cce298a28404e17c92dbbb.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "HP5846-PPSA40324_00-SDWPEDLX00000000",
+          "id": "HP5846-PPSA40324_00-SDWPEDLX00000000",
+          "title": "我想成為影之強者！Phantom Echoes 數位豪華版 (中日英韓文版)",
+          "edition": "數位豪華版",
+          "url": "https://store.playstation.com/zh-hant-hk/product/HP5846-PPSA40324_00-SDWPEDLX00000000",
+          "price": 424.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2909/964f5e737dfa65fb217a2d33b4928c55753d80d8e2e01361.png?w=160&thumb=false"
+    },
+    {
+      "key": "HP5846-PPSA40324_00-SDWPEGAME0000000",
+      "id": "HP5846-PPSA40324_00-SDWPEGAME0000000",
+      "conceptId": "10017425",
+      "region": "hk",
+      "title": "我想成為影之強者！Phantom Echoes (簡體中文, 英文, 繁體中文, 日文)",
+      "edition": "一般版",
+      "publisher": "CLOUDED LEOPARD ENTERTAINMENT INC.",
+      "platform": "ps5",
+      "releaseDateRaw": "2027-05-13",
+      "datePrecision": "day",
+      "releaseDate": "2027-05-13",
+      "releaseAt": "2027-05-13T15:00:00+00:00",
+      "price": 333.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/zh-hant-hk/product/HP5846-PPSA40324_00-SDWPEGAME0000000",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0902/c017710a2f57728952a023bdcca1524e1fe0f564d0a69808.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "HP5846-PPSA40324_00-SDWPEGAME0000000",
+          "id": "HP5846-PPSA40324_00-SDWPEGAME0000000",
+          "title": "我想成為影之強者！Phantom Echoes (簡體中文, 英文, 繁體中文, 日文)",
+          "edition": "一般版",
+          "url": "https://store.playstation.com/zh-hant-hk/product/HP5846-PPSA40324_00-SDWPEGAME0000000",
+          "price": 333.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2909/964f5e737dfa65fb217a2d33b4928c55753d80d8e2e01361.png?w=160&thumb=false"
     },
     {
       "key": "UP9000-PPSA19249_00-LAUFEY0000000000",
