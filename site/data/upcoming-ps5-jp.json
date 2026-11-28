@@ -5,9 +5,9 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-11-28T08:24:42+09:00",
+  "updatedAt": "2026-11-29T07:08:34+09:00",
   "status": "success",
-  "gameCount": 53,
+  "gameCount": 54,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/ja-jp/category/0c9f6f09-d84c-433e-9acd-d7e222eef034/1",
@@ -17,57 +17,6 @@
     "notes": []
   },
   "games": [
-    {
-      "key": "EP8021-PPSA37755_00-WINXCLUBMOONQPS5",
-      "id": "EP8021-PPSA37755_00-WINXCLUBMOONQPS5",
-      "conceptId": "10019576",
-      "region": "jp",
-      "title": "Winx Club - Moonlight Quest",
-      "edition": null,
-      "publisher": "BALIO STUDIO SRL",
-      "platform": "ps5",
-      "releaseDateRaw": "2026/11/29",
-      "datePrecision": "day",
-      "releaseDate": "2026-11-29",
-      "releaseAt": "2026-11-29T15:00:00+00:00",
-      "price": 6490.0,
-      "originalPrice": null,
-      "currency": "JPY",
-      "offer": null,
-      "memberOffer": {
-        "scope": "member",
-        "price": 5516.0,
-        "originalPrice": 6490.0,
-        "discountPercent": 15.0,
-        "startsAt": null,
-        "endsAt": "2026-11-29T15:00:00.000Z",
-        "endsAtRaw": "2026-11-29T15:00:00.000Z"
-      },
-      "url": "https://store.playstation.com/ja-jp/product/EP8021-PPSA37755_00-WINXCLUBMOONQPS5",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0212/48ac14138c624893d5aa17344d2e6ab4ec4bb74385a3eb4c.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "EP8021-PPSA37755_00-WINXCLUBMOONQPS5",
-          "id": "EP8021-PPSA37755_00-WINXCLUBMOONQPS5",
-          "title": "Winx Club - Moonlight Quest",
-          "edition": null,
-          "url": "https://store.playstation.com/ja-jp/product/EP8021-PPSA37755_00-WINXCLUBMOONQPS5",
-          "price": 6490.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": {
-            "scope": "member",
-            "price": 5516.0,
-            "originalPrice": 6490.0,
-            "discountPercent": 15.0,
-            "startsAt": null,
-            "endsAt": "2026-11-29T15:00:00.000Z",
-            "endsAtRaw": "2026-11-29T15:00:00.000Z"
-          }
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0212/18f45f30ed1e1113c1c0983f1024e7d2d8b9866abafa8ce1.png?w=160&thumb=false"
-    },
     {
       "key": "EP1439-PPSA36395_00-0856144322518238",
       "id": "EP1439-PPSA36395_00-0856144322518238",
@@ -2168,6 +2117,76 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0806/d6722a147cefc055bac2846bb7061e7853ebb955a9d851dd.png?w=160&thumb=false"
+    },
+    {
+      "key": "JP4684-PPSA38728_00-0144158114478503",
+      "id": "JP4684-PPSA38728_00-0144158114478503",
+      "conceptId": "10017425",
+      "region": "jp",
+      "title": "陰の実力者になりたくて！　Phantom Echoes　デジタルデラックスエディション",
+      "edition": "デジタルデラックスエディション",
+      "publisher": "株式会社Aiming",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/5/11",
+      "datePrecision": "day",
+      "releaseDate": "2027-05-11",
+      "releaseAt": "2027-05-11T15:00:00+00:00",
+      "price": 7979.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/JP4684-PPSA38728_00-0144158114478503",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2909/9c74c2c40cb6d07e60de12fe405048dbed82dd39511da16d.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "JP4684-PPSA38728_00-0144158114478503",
+          "id": "JP4684-PPSA38728_00-0144158114478503",
+          "title": "陰の実力者になりたくて！　Phantom Echoes　デジタルデラックスエディション",
+          "edition": "デジタルデラックスエディション",
+          "url": "https://store.playstation.com/ja-jp/product/JP4684-PPSA38728_00-0144158114478503",
+          "price": 7979.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2909/964f5e737dfa65fb217a2d33b4928c55753d80d8e2e01361.png?w=160&thumb=false"
+    },
+    {
+      "key": "JP4684-PPSA38728_00-0145106774804018",
+      "id": "JP4684-PPSA38728_00-0145106774804018",
+      "conceptId": "10017425",
+      "region": "jp",
+      "title": "陰の実力者になりたくて！　Phantom Echoes",
+      "edition": "Standard Edition",
+      "publisher": "株式会社Aiming",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/5/13",
+      "datePrecision": "day",
+      "releaseDate": "2027-05-13",
+      "releaseAt": "2027-05-13T15:00:00+00:00",
+      "price": 6380.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/JP4684-PPSA38728_00-0145106774804018",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2909/bafa24e6e323ba5467f4d945ffe4bcd3e943a1de2b33084f.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "JP4684-PPSA38728_00-0145106774804018",
+          "id": "JP4684-PPSA38728_00-0145106774804018",
+          "title": "陰の実力者になりたくて！　Phantom Echoes",
+          "edition": "Standard Edition",
+          "url": "https://store.playstation.com/ja-jp/product/JP4684-PPSA38728_00-0145106774804018",
+          "price": 6380.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2909/964f5e737dfa65fb217a2d33b4928c55753d80d8e2e01361.png?w=160&thumb=false"
     },
     {
       "key": "UP9000-PPSA19249_00-LAUFEY0000000000",

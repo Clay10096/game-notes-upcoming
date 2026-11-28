@@ -5,13 +5,13 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-11-28T08:23:12+09:00",
+  "updatedAt": "2026-11-29T07:07:07+09:00",
   "status": "success",
-  "gameCount": 98,
+  "gameCount": 99,
   "source": {
     "name": "Nintendo JP official Switch 2 search",
     "url": "https://www.nintendo.com/jp/games/switch2/index.html",
-    "candidateCount": 1007,
+    "candidateCount": 1008,
     "coverage": "official-search",
     "notes": []
   },
@@ -2409,6 +2409,40 @@
           "edition": null,
           "url": "https://store-jp.nintendo.com/item/software/D70010000130409",
           "price": 9900.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000123954",
+      "id": "70010000123954",
+      "conceptId": null,
+      "region": "jp",
+      "title": "陰の実力者になりたくて！　Phantom Echoes",
+      "edition": null,
+      "publisher": "エイミング",
+      "platform": "switch2",
+      "releaseDateRaw": "2027.5.14",
+      "datePrecision": "day",
+      "releaseDate": "2027-05-14",
+      "releaseAt": null,
+      "price": 6380.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store-jp.nintendo.com/item/software/D70010000123954",
+      "image": "https://img-eshop.cdn.nintendo.net/i/67a51638a0702c600a1e9c0b7a36019daaa618dd342644fcce4ee3dadf7f1687.jpg",
+      "versions": [
+        {
+          "key": "70010000123954",
+          "id": "70010000123954",
+          "title": "陰の実力者になりたくて！　Phantom Echoes",
+          "edition": null,
+          "url": "https://store-jp.nintendo.com/item/software/D70010000123954",
+          "price": 6380.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
