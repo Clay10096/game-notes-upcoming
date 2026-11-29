@@ -5,123 +5,18 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-11-29T07:08:34+09:00",
+  "updatedAt": "2026-11-30T07:09:03+09:00",
   "status": "success",
-  "gameCount": 54,
+  "gameCount": 52,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/ja-jp/category/0c9f6f09-d84c-433e-9acd-d7e222eef034/1",
-    "candidateCount": 68,
-    "productPages": 68,
+    "candidateCount": 65,
+    "productPages": 65,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "EP1439-PPSA36395_00-0856144322518238",
-      "id": "EP1439-PPSA36395_00-0856144322518238",
-      "conceptId": "10016558",
-      "region": "jp",
-      "title": "FreeStyle Football 2 - Deluxe Edition",
-      "edition": "Deluxe Edition",
-      "publisher": "Joycity Corporation",
-      "platform": "ps5",
-      "releaseDateRaw": "2026/11/30",
-      "datePrecision": "day",
-      "releaseDate": "2026-11-30",
-      "releaseAt": "2026-11-30T10:00:00+00:00",
-      "price": 4950.0,
-      "originalPrice": null,
-      "currency": "JPY",
-      "offer": null,
-      "memberOffer": {
-        "scope": "member",
-        "price": 4455.0,
-        "originalPrice": 4950.0,
-        "discountPercent": 10.0,
-        "startsAt": null,
-        "endsAt": "2026-12-03T10:00:00.000Z",
-        "endsAtRaw": "2026-12-03T10:00:00.000Z"
-      },
-      "url": "https://store.playstation.com/ja-jp/product/EP1439-PPSA36395_00-0856144322518238",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1908/c2203d4bb1293ae38cb9c3b4b310814bdbba5aa41dd5946a.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "EP1439-PPSA36395_00-0856144322518238",
-          "id": "EP1439-PPSA36395_00-0856144322518238",
-          "title": "FreeStyle Football 2 - Deluxe Edition",
-          "edition": "Deluxe Edition",
-          "url": "https://store.playstation.com/ja-jp/product/EP1439-PPSA36395_00-0856144322518238",
-          "price": 4950.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": {
-            "scope": "member",
-            "price": 4455.0,
-            "originalPrice": 4950.0,
-            "discountPercent": 10.0,
-            "startsAt": null,
-            "endsAt": "2026-12-03T10:00:00.000Z",
-            "endsAtRaw": "2026-12-03T10:00:00.000Z"
-          }
-        },
-        {
-          "key": "EP1439-PPSA36395_00-0801025643898279",
-          "id": "EP1439-PPSA36395_00-0801025643898279",
-          "title": "FreeStyle Football 2 - Ultimate Edition",
-          "edition": "Ultimate Edition",
-          "url": "https://store.playstation.com/ja-jp/product/EP1439-PPSA36395_00-0801025643898279",
-          "price": 8580.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": {
-            "scope": "member",
-            "price": 7722.0,
-            "originalPrice": 8580.0,
-            "discountPercent": 10.0,
-            "startsAt": null,
-            "endsAt": "2026-12-03T10:00:00.000Z",
-            "endsAtRaw": "2026-12-03T10:00:00.000Z"
-          }
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0807/6d865116922e0ded31488ab8127a777e03b135d11019282b.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "JP0082-PPSA32281_00-DQM4DDX000000000",
-      "id": "JP0082-PPSA32281_00-DQM4DDX000000000",
-      "conceptId": "10016414",
-      "region": "jp",
-      "title": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ　マスターズ版",
-      "edition": "マスターズ版",
-      "publisher": "(株)スクウェア・エニックス",
-      "platform": "ps5",
-      "releaseDateRaw": "2026/11/30",
-      "datePrecision": "day",
-      "releaseDate": "2026-11-30",
-      "releaseAt": "2026-11-30T15:00:00+00:00",
-      "price": 12540.0,
-      "originalPrice": null,
-      "currency": "JPY",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/ja-jp/product/JP0082-PPSA32281_00-DQM4DDX000000000",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2210/d8bb79d935fb436162dfb634aad0f1dda8079d7f98a216df.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "JP0082-PPSA32281_00-DQM4DDX000000000",
-          "id": "JP0082-PPSA32281_00-DQM4DDX000000000",
-          "title": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ　マスターズ版",
-          "edition": "マスターズ版",
-          "url": "https://store.playstation.com/ja-jp/product/JP0082-PPSA32281_00-DQM4DDX000000000",
-          "price": 12540.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0704/64db280cd2b182043d5e4183ba753645c6a5c08867cfb530.png?w=160&thumb=false"
-    },
     {
       "key": "JP0082-PPSA32281_00-DQM4000000000000",
       "id": "JP0082-PPSA32281_00-DQM4000000000000",
