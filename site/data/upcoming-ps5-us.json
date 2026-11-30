@@ -5,123 +5,18 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-11-29T08:49:53-08:00",
+  "updatedAt": "2026-11-30T12:58:55-08:00",
   "status": "success",
   "gameCount": 88,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 119,
-    "productPages": 160,
+    "candidateCount": 118,
+    "productPages": 157,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "EP1439-PPSA36395_00-0856144322518238",
-      "id": "EP1439-PPSA36395_00-0856144322518238",
-      "conceptId": "10016558",
-      "region": "us",
-      "title": "FreeStyle Football 2 - Deluxe Edition",
-      "edition": "Deluxe Edition",
-      "publisher": "JOYCITY Corporation",
-      "platform": "ps5",
-      "releaseDateRaw": "11/30/2026",
-      "datePrecision": "day",
-      "releaseDate": "2026-11-30",
-      "releaseAt": "2026-11-30T10:00:00+00:00",
-      "price": 39.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": {
-        "scope": "member",
-        "price": 35.99,
-        "originalPrice": 39.99,
-        "discountPercent": 10.0,
-        "startsAt": null,
-        "endsAt": "2026-12-03T10:00:00.000Z",
-        "endsAtRaw": "2026-12-03T10:00:00.000Z"
-      },
-      "url": "https://store.playstation.com/en-us/product/EP1439-PPSA36395_00-0856144322518238",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1908/c2203d4bb1293ae38cb9c3b4b310814bdbba5aa41dd5946a.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "EP1439-PPSA36395_00-0856144322518238",
-          "id": "EP1439-PPSA36395_00-0856144322518238",
-          "title": "FreeStyle Football 2 - Deluxe Edition",
-          "edition": "Deluxe Edition",
-          "url": "https://store.playstation.com/en-us/product/EP1439-PPSA36395_00-0856144322518238",
-          "price": 39.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": {
-            "scope": "member",
-            "price": 35.99,
-            "originalPrice": 39.99,
-            "discountPercent": 10.0,
-            "startsAt": null,
-            "endsAt": "2026-12-03T10:00:00.000Z",
-            "endsAtRaw": "2026-12-03T10:00:00.000Z"
-          }
-        },
-        {
-          "key": "EP1439-PPSA36395_00-0801025643898279",
-          "id": "EP1439-PPSA36395_00-0801025643898279",
-          "title": "FreeStyle Football 2 - Ultimate Edition",
-          "edition": "Ultimate Edition",
-          "url": "https://store.playstation.com/en-us/product/EP1439-PPSA36395_00-0801025643898279",
-          "price": 69.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": {
-            "scope": "member",
-            "price": 62.99,
-            "originalPrice": 69.99,
-            "discountPercent": 10.0,
-            "startsAt": null,
-            "endsAt": "2026-12-03T10:00:00.000Z",
-            "endsAtRaw": "2026-12-03T10:00:00.000Z"
-          }
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0807/6d865116922e0ded31488ab8127a777e03b135d11019282b.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "2d1b2ac08b41ad3ef2c4",
-      "id": null,
-      "conceptId": "10014269",
-      "region": "us",
-      "title": "GrimKeep",
-      "edition": null,
-      "publisher": "RESOLUTION GAMES",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-11-30",
-      "datePrecision": "day",
-      "releaseDate": "2026-11-30",
-      "releaseAt": "2026-11-30T14:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10014269",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1714/43aa6173c40291baab966b2a0402ac3c687b145bd63d177b.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "2d1b2ac08b41ad3ef2c4",
-          "id": null,
-          "title": "GrimKeep",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10014269",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1713/04938cd56aba3c3bf4c77bca1db50df0702d6c044d7cbdba.png?w=160&thumb=false"
-    },
     {
       "key": "JP0082-PPSA32281_00-DQM4DDX000000000",
       "id": "JP0082-PPSA32281_00-DQM4DDX000000000",
@@ -201,7 +96,7 @@
       "edition": null,
       "publisher": "MY.GAMES HOLDINGS LTD",
       "platform": "ps5",
-      "releaseDateRaw": "12/1/2026 10:00 AM UTC",
+      "releaseDateRaw": "2026-12-01",
       "datePrecision": "day",
       "releaseDate": "2026-12-01",
       "releaseAt": "2026-12-01T10:00:00+00:00",
@@ -1399,6 +1294,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/3111/261c363b196c716a99ed652ee806b894ab75e4c398452fb6.png?w=160&thumb=false"
     },
     {
+      "key": "4d91990414e993902005",
+      "id": null,
+      "conceptId": "10020828",
+      "region": "us",
+      "title": "Titanic Escape Simulator™",
+      "edition": null,
+      "publisher": "Axyos Games Entertainment LLC",
+      "platform": "ps5",
+      "releaseDateRaw": "12/14/2026 09:00 PM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-14",
+      "releaseAt": "2026-12-14T21:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10020828",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1818/a6ff5f74d511851d748c723a362934ac568a33091f4e3f7b.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "4d91990414e993902005",
+          "id": null,
+          "title": "Titanic Escape Simulator™",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10020828",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1818/de10e1ac60d96ee29e7a2e5fda6672d8a9ecef2e4fad9639.jpg?w=160&thumb=false"
+    },
+    {
       "key": "6798c8df66f5f0f0281b",
       "id": null,
       "conceptId": "10018500",
@@ -1467,6 +1397,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2810/2d16264612acd0c6dadc98032a4343218375ab2120ba6eef.png?w=160&thumb=false"
+    },
+    {
+      "key": "75d3d6de0f909b47f38d",
+      "id": null,
+      "conceptId": "10021025",
+      "region": "us",
+      "title": "Outbreak Vengeance",
+      "edition": null,
+      "publisher": "Dead Drop Studios LLC",
+      "platform": "ps5",
+      "releaseDateRaw": "12/19/2026 12:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-19",
+      "releaseAt": "2026-12-19T00:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10021025",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2512/f34c8a212105986eaac3a59b3195debad9420efeb666b2d0.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "75d3d6de0f909b47f38d",
+          "id": null,
+          "title": "Outbreak Vengeance",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10021025",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2512/5f0c1520e0906d876cb16de7fe0f224eb66b8f25bd8d4d96.png?w=160&thumb=false"
     },
     {
       "key": "c817f122cc6b42562eb1",
