@@ -5,123 +5,18 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-11-30T06:35:24+08:00",
+  "updatedAt": "2026-12-01T14:35:42+08:00",
   "status": "success",
-  "gameCount": 58,
+  "gameCount": 56,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/zh-hant-hk/category/3bf499d7-7acf-4931-97dd-2667494ee2c9/1",
-    "candidateCount": 72,
-    "productPages": 72,
+    "candidateCount": 69,
+    "productPages": 69,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "EP1439-PPSA36395_00-0856144322518238",
-      "id": "EP1439-PPSA36395_00-0856144322518238",
-      "conceptId": "10016558",
-      "region": "hk",
-      "title": "FreeStyle Football 2 - Deluxe Edition (簡體中文, 韓文, 英文, 繁體中文, 日文)",
-      "edition": "Deluxe Edition",
-      "publisher": "JOYCITY CORPORATION",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-11-30",
-      "datePrecision": "day",
-      "releaseDate": "2026-11-30",
-      "releaseAt": "2026-11-30T10:00:00+00:00",
-      "price": 308.0,
-      "originalPrice": null,
-      "currency": "HKD",
-      "offer": null,
-      "memberOffer": {
-        "scope": "member",
-        "price": 277.2,
-        "originalPrice": 308.0,
-        "discountPercent": 10.0,
-        "startsAt": null,
-        "endsAt": "2026-12-03T10:00:00.000Z",
-        "endsAtRaw": "2026-12-03T10:00:00.000Z"
-      },
-      "url": "https://store.playstation.com/zh-hant-hk/product/EP1439-PPSA36395_00-0856144322518238",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1908/c2203d4bb1293ae38cb9c3b4b310814bdbba5aa41dd5946a.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "EP1439-PPSA36395_00-0856144322518238",
-          "id": "EP1439-PPSA36395_00-0856144322518238",
-          "title": "FreeStyle Football 2 - Deluxe Edition (簡體中文, 韓文, 英文, 繁體中文, 日文)",
-          "edition": "Deluxe Edition",
-          "url": "https://store.playstation.com/zh-hant-hk/product/EP1439-PPSA36395_00-0856144322518238",
-          "price": 308.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": {
-            "scope": "member",
-            "price": 277.2,
-            "originalPrice": 308.0,
-            "discountPercent": 10.0,
-            "startsAt": null,
-            "endsAt": "2026-12-03T10:00:00.000Z",
-            "endsAtRaw": "2026-12-03T10:00:00.000Z"
-          }
-        },
-        {
-          "key": "EP1439-PPSA36395_00-0801025643898279",
-          "id": "EP1439-PPSA36395_00-0801025643898279",
-          "title": "FreeStyle Football 2 - Ultimate Edition (簡體中文, 韓文, 英文, 繁體中文, 日文)",
-          "edition": "Ultimate Edition",
-          "url": "https://store.playstation.com/zh-hant-hk/product/EP1439-PPSA36395_00-0801025643898279",
-          "price": 568.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": {
-            "scope": "member",
-            "price": 511.2,
-            "originalPrice": 568.0,
-            "discountPercent": 10.0,
-            "startsAt": null,
-            "endsAt": "2026-12-03T10:00:00.000Z",
-            "endsAtRaw": "2026-12-03T10:00:00.000Z"
-          }
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0807/6d865116922e0ded31488ab8127a777e03b135d11019282b.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "JP0082-PPSA32281_00-DQM4DDX000000000",
-      "id": "JP0082-PPSA32281_00-DQM4DDX000000000",
-      "conceptId": "10016414",
-      "region": "hk",
-      "title": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 怪物大師版 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
-      "edition": null,
-      "publisher": "SQUARE ENIX",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-11-30",
-      "datePrecision": "day",
-      "releaseDate": "2026-11-30",
-      "releaseAt": "2026-11-30T16:00:00+00:00",
-      "price": 648.0,
-      "originalPrice": null,
-      "currency": "HKD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/zh-hant-hk/product/JP0082-PPSA32281_00-DQM4DDX000000000",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2210/7abaa4c4b1e8dc88c4139183241a5b7f816b434b7acd710b.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "JP0082-PPSA32281_00-DQM4DDX000000000",
-          "id": "JP0082-PPSA32281_00-DQM4DDX000000000",
-          "title": "勇者鬥惡龍怪物仙境4 枯木國的碧安卡與芙蘿拉 怪物大師版 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
-          "edition": null,
-          "url": "https://store.playstation.com/zh-hant-hk/product/JP0082-PPSA32281_00-DQM4DDX000000000",
-          "price": 648.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0704/64db280cd2b182043d5e4183ba753645c6a5c08867cfb530.png?w=160&thumb=false"
-    },
     {
       "key": "EP6665-PPSA28864_00-EOM00DELUXE00001",
       "id": "EP6665-PPSA28864_00-EOM00DELUXE00001",
