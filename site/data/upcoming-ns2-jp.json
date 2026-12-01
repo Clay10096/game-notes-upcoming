@@ -5,85 +5,17 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-11-30T07:07:45+09:00",
+  "updatedAt": "2026-12-01T14:43:30+09:00",
   "status": "success",
-  "gameCount": 99,
+  "gameCount": 97,
   "source": {
     "name": "Nintendo JP official Switch 2 search",
     "url": "https://www.nintendo.com/jp/games/switch2/index.html",
-    "candidateCount": 1009,
+    "candidateCount": 1011,
     "coverage": "official-search",
     "notes": []
   },
   "games": [
-    {
-      "key": "70010000132961",
-      "id": "70010000132961",
-      "conceptId": null,
-      "region": "jp",
-      "title": "Hela：ちいさなねずみと魔法の森",
-      "edition": null,
-      "publisher": "MY.GAMES",
-      "platform": "switch2",
-      "releaseDateRaw": "2026.12.1",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-01",
-      "releaseAt": null,
-      "price": 3500.0,
-      "originalPrice": null,
-      "currency": "JPY",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store-jp.nintendo.com/item/software/D70010000132961",
-      "image": "https://img-eshop.cdn.nintendo.net/i/f667e8f36696c1c41226b8bca9395c924dd8c51a1960984bf6b73b88a1670196.jpg",
-      "versions": [
-        {
-          "key": "70010000132961",
-          "id": "70010000132961",
-          "title": "Hela：ちいさなねずみと魔法の森",
-          "edition": null,
-          "url": "https://store-jp.nintendo.com/item/software/D70010000132961",
-          "price": 3500.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ]
-    },
-    {
-      "key": "70070000035519",
-      "id": "70070000035519",
-      "conceptId": null,
-      "region": "jp",
-      "title": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ　マスターズ版",
-      "edition": null,
-      "publisher": "スクウェア・エニックス",
-      "platform": "switch2",
-      "releaseDateRaw": "2026.12.1",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-01",
-      "releaseAt": null,
-      "price": 12540.0,
-      "originalPrice": null,
-      "currency": "JPY",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store-jp.nintendo.com/item/software/D70070000035519",
-      "image": "https://img-eshop.cdn.nintendo.net/i/18d5befb36d9b669394b343894da270bbdbe1943a7e6cfe9bd5ebbb773926f71.jpg",
-      "versions": [
-        {
-          "key": "70070000035519",
-          "id": "70070000035519",
-          "title": "ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ　マスターズ版",
-          "edition": null,
-          "url": "https://store-jp.nintendo.com/item/software/D70070000035519",
-          "price": 12540.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ]
-    },
     {
       "key": "70010000131139",
       "id": "70010000131139",
