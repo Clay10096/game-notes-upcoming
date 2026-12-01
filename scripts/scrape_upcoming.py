@@ -107,6 +107,14 @@ def base_game(region, store, title, raw_date, url, image, uid=None, publisher=No
     if original is not None and price is not None and original <= price:
         raise SourceError("Invalid upcoming promotion")
     key = str(uid or hashlib.sha256((store + region + title + url).encode()).hexdigest()[:20])
+    # Keep the original feed URL in the identity hash for announcements without an NSUID.
+    if store == "nintendo" and region == "hk" and re.fullmatch(r"700[0-9]{11}", str(uid)):
+        url = f"https://ec.nintendo.com/HK/zh/titles/{uid}"
+    elif store == "nintendo" and region == "jp":
+        article = re.fullmatch(
+            r"https://topics\.nintendo\.co\.jp/article/([0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12})/?", url)
+        if article:
+            url = f"https://www.nintendo.com/jp/topics/article/{article[1]}"
     return {"key": key, "id": str(uid) if uid else None, "conceptId": str(concept) if concept else None,
             "region": region, "title": title, "edition": edition or None,
             "publisher": publisher or None, "platform": "ps5" if store == "playstation" else "switch2",

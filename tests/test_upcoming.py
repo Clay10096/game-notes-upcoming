@@ -33,6 +33,22 @@ class UpcomingTests(unittest.TestCase):
             self.assertEqual(text, raw)
         self.assertEqual(release("2027.2.16", self.now), ("2027-02-16", "day", "2027.2.16"))
 
+    def test_nintendo_regional_links_in_games_and_versions(self):
+        uid = "70010000133231"
+        hk = base_game("hk", "nintendo", "ZELDA", "2027", "https://www.nintendo.com/hk/switch/zelda-yakusai/dx/",
+                       None, uid=uid)
+        article = "ce329b31-09ec-4dbf-80b0-3713fcae9a57"
+        jp = base_game("jp", "nintendo", "デカポリス", "2027",
+                       f"https://topics.nintendo.co.jp/article/{article}", None)
+        self.assertEqual(jp["key"], "5546842724c066025e3f")
+        for game, expected in [(hk, f"https://ec.nintendo.com/HK/zh/titles/{uid}"),
+                               (jp, f"https://www.nintendo.com/jp/topics/article/{article}")]:
+            [group] = group_games([game])
+            self.assertEqual(group["url"], expected)
+            self.assertEqual(group["versions"][0]["url"], expected)
+        fallback = "https://www.nintendo.com/hk/games/switch2/lineup"
+        self.assertEqual(base_game("hk", "nintendo", "TBA", "2027", fallback, None)["url"], fallback)
+
     def test_unpriced_game_with_no_product_id_is_valid(self):
         game = self.game("Year-only listing", "2027年", None)
         self.assertIsNone(game["id"])
