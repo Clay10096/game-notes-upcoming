@@ -2,9 +2,9 @@
   "region": "HK",
   "store": "playstation",
   "status": "success",
-  "attemptedAt": "2026-12-01T14:34:32+08:00",
-  "completedAt": "2026-12-01T14:35:42+08:00",
-  "lastSuccessAt": "2026-12-01T14:35:42+08:00",
-  "requestCount": 70,
+  "attemptedAt": "2026-12-02T21:40:42+08:00",
+  "completedAt": "2026-12-02T21:41:57+08:00",
+  "lastSuccessAt": "2026-12-02T21:41:57+08:00",
+  "requestCount": 69,
   "error": null
 }

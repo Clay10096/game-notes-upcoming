@@ -5,51 +5,17 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-12-01T14:34:31+08:00",
+  "updatedAt": "2026-12-02T21:40:42+08:00",
   "status": "success",
   "gameCount": 36,
   "source": {
     "name": "Nintendo HK Switch 2 lineup and official price service",
     "url": "https://www.nintendo.com/hk/games/switch2/lineup",
-    "candidateCount": 636,
+    "candidateCount": 637,
     "coverage": "official-lineup",
     "notes": []
   },
   "games": [
-    {
-      "key": "70010000136334",
-      "id": "70010000136334",
-      "conceptId": null,
-      "region": "hk",
-      "title": "拍點劇場 - STEP THEATER",
-      "edition": null,
-      "publisher": "NB Games",
-      "platform": "switch2",
-      "releaseDateRaw": "2026-12-02",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-02",
-      "releaseAt": null,
-      "price": 59.0,
-      "originalPrice": null,
-      "currency": "HKD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000136334",
-      "image": "https://images.ctfassets.net/o5v89n4kg6h4/700100001363346afe7a62e38c11f198e4cd768555e40b/d111f42ddc7c371cb74bbd24c9784e57/1d4eb61f5ac8a141954b000e0168870f622e94b50cb55af0a975932e2678ca89.jpg?w=400&fm=webp",
-      "versions": [
-        {
-          "key": "70010000136334",
-          "id": "70010000136334",
-          "title": "拍點劇場 - STEP THEATER",
-          "edition": null,
-          "url": "https://ec.nintendo.com/HK/zh/titles/70010000136334",
-          "price": 59.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ]
-    },
     {
       "key": "70010000131140",
       "id": "70010000131140",
@@ -525,6 +491,40 @@
       ]
     },
     {
+      "key": "70010000139315",
+      "id": "70010000139315",
+      "conceptId": null,
+      "region": "hk",
+      "title": "帕利亞 (Palia)",
+      "edition": null,
+      "publisher": "Singularity 6",
+      "platform": "switch2",
+      "releaseDateRaw": "2026-12-09",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-09",
+      "releaseAt": null,
+      "price": 0.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000139315",
+      "image": "https://images.ctfassets.net/o5v89n4kg6h4/7001000013931556b7420cedc311f1b9693d96d4642d44/c1d303cfddede19a78a1fda769ac3a91/5408f45a122d3960885c38643f725e7bbe8db54800d172d0ebb77ebda623b044.jpg?w=400&fm=webp",
+      "versions": [
+        {
+          "key": "70010000139315",
+          "id": "70010000139315",
+          "title": "帕利亞 (Palia)",
+          "edition": null,
+          "url": "https://ec.nintendo.com/HK/zh/titles/70010000139315",
+          "price": 0.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
       "key": "70010000122506",
       "id": "70010000122506",
       "conceptId": null,
@@ -815,7 +815,7 @@
       "offer": null,
       "memberOffer": null,
       "url": "https://ec.nintendo.com/HK/zh/titles/70010000139383",
-      "image": "https://images.ctfassets.net/o5v89n4kg6h4/7001000013938351d99aa3e38c11f183ec1d91f1b14090/7030a7db7d675a2754eaf457c2901c64/2e2531ae42ca9d24d2dfa7ea44773b832d1cb1e71a753c7c14e2149e6413da76.jpg?w=400&fm=webp",
+      "image": "https://images.ctfassets.net/o5v89n4kg6h4/7001000013938351d99aa3e38c11f183ec1d91f1b14090/875c64a9b9085f43a1f1fa62d84ae428/70010000139383.jpg?w=400&fm=webp",
       "versions": [
         {
           "key": "70010000139383",
