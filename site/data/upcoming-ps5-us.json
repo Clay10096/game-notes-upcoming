@@ -5,123 +5,18 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-11-30T12:58:55-08:00",
+  "updatedAt": "2026-12-01T21:33:19-08:00",
   "status": "success",
-  "gameCount": 88,
+  "gameCount": 86,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 118,
+    "candidateCount": 117,
     "productPages": 157,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "JP0082-PPSA32281_00-DQM4DDX000000000",
-      "id": "JP0082-PPSA32281_00-DQM4DDX000000000",
-      "conceptId": "10016414",
-      "region": "us",
-      "title": "DRAGON QUEST MONSTERS: The Withered World DIGITAL DELUXE EDITION",
-      "edition": null,
-      "publisher": "SQUARE ENIX CO., LTD.",
-      "platform": "ps5",
-      "releaseDateRaw": "12/1/2026",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-01",
-      "releaseAt": "2026-12-01T05:00:00+00:00",
-      "price": 94.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/product/JP0082-PPSA32281_00-DQM4DDX000000000",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2207/f767a49900997412e0225af1ef7b399483677680d20a9c0e.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "JP0082-PPSA32281_00-DQM4DDX000000000",
-          "id": "JP0082-PPSA32281_00-DQM4DDX000000000",
-          "title": "DRAGON QUEST MONSTERS: The Withered World DIGITAL DELUXE EDITION",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/product/JP0082-PPSA32281_00-DQM4DDX000000000",
-          "price": 94.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0704/64db280cd2b182043d5e4183ba753645c6a5c08867cfb530.png?w=160&thumb=false"
-    },
-    {
-      "key": "EP6665-PPSA28864_00-EOM00DELUXE00001",
-      "id": "EP6665-PPSA28864_00-EOM00DELUXE00001",
-      "conceptId": "10014408",
-      "region": "us",
-      "title": "Edge of Memories - Digital Deluxe Edition",
-      "edition": "Digital Deluxe Edition",
-      "publisher": "NACON SA",
-      "platform": "ps5",
-      "releaseDateRaw": "12/1/2026",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-01",
-      "releaseAt": "2026-12-01T09:00:00+00:00",
-      "price": 49.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/product/EP6665-PPSA28864_00-EOM00DELUXE00001",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1109/6db3f2d48834aa942a892359178484ef81995a31e1c15580.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "EP6665-PPSA28864_00-EOM00DELUXE00001",
-          "id": "EP6665-PPSA28864_00-EOM00DELUXE00001",
-          "title": "Edge of Memories - Digital Deluxe Edition",
-          "edition": "Digital Deluxe Edition",
-          "url": "https://store.playstation.com/en-us/product/EP6665-PPSA28864_00-EOM00DELUXE00001",
-          "price": 49.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1109/d61fbbca124fc8343165383657a956d70acaba47a4ea3d83.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "b1b59757285881353a26",
-      "id": null,
-      "conceptId": "10012485",
-      "region": "us",
-      "title": "Hela: of Mice & Magic",
-      "edition": null,
-      "publisher": "MY.GAMES HOLDINGS LTD",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-01",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-01",
-      "releaseAt": "2026-12-01T10:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10012485",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0909/0310329028455a9a9c53905b78f86f5e61bf8bdb934b345c.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "b1b59757285881353a26",
-          "id": null,
-          "title": "Hela: of Mice & Magic",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10012485",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0909/a635ae9111c76e25b4558b3a23e44e18b311c8bab0b92665.png?w=160&thumb=false"
-    },
     {
       "key": "16b73a901e67e8203d62",
       "id": null,
@@ -131,7 +26,7 @@
       "edition": null,
       "publisher": "Feel Free Games B.V.",
       "platform": "ps5",
-      "releaseDateRaw": "12/2/2026 01:00 PM UTC",
+      "releaseDateRaw": "2026-12-02",
       "datePrecision": "day",
       "releaseDate": "2026-12-02",
       "releaseAt": "2026-12-02T13:00:00+00:00",
@@ -156,76 +51,6 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202510/0115/77a0008afeae93951224323771eedd9b2e3774e777d26079.png?w=160&thumb=false"
-    },
-    {
-      "key": "873659aec11077006794",
-      "id": null,
-      "conceptId": "10020162",
-      "region": "us",
-      "title": "Mombo Combo Legacy",
-      "edition": null,
-      "publisher": "Orube Game Studio LTDA",
-      "platform": "ps5",
-      "releaseDateRaw": "12/2/2026 05:00 AM UTC",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-02",
-      "releaseAt": "2026-12-02T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10020162",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0615/132508fa6c54b96ca1ba5b7130e8de956171bb11e286026c.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "873659aec11077006794",
-          "id": null,
-          "title": "Mombo Combo Legacy",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10020162",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0615/264ecc4c6a4b0c96c590655230e7d6454c64cefb25928470.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "d6147107ba80e7863abc",
-      "id": null,
-      "conceptId": "10020695",
-      "region": "us",
-      "title": "The Falconeer: Revolution Remaster",
-      "edition": null,
-      "publisher": "Wired Productions",
-      "platform": "ps5",
-      "releaseDateRaw": "12/2/2026 05:00 AM UTC",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-02",
-      "releaseAt": "2026-12-02T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10020695",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2116/4d4c060daf2eafbe633e8875c92c4c7ad3b51ea4a00237f2.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "d6147107ba80e7863abc",
-          "id": null,
-          "title": "The Falconeer: Revolution Remaster",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10020695",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2310/e676caaac25479eee3f052670575f3e1e62facdea3a33db3.jpg?w=160&thumb=false"
     },
     {
       "key": "30cd21515fb823460e77",
@@ -376,7 +201,7 @@
       "edition": null,
       "publisher": "Astrolabe Games",
       "platform": "ps5",
-      "releaseDateRaw": "12/3/2026 05:00 AM UTC",
+      "releaseDateRaw": "2026-12-03",
       "datePrecision": "day",
       "releaseDate": "2026-12-03",
       "releaseAt": "2026-12-03T05:00:00+00:00",
@@ -649,41 +474,6 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/4c7b3f9c7af2325ec03e4038ae4d13f55e5c5d6df8e552c8.png?w=160&thumb=false"
-    },
-    {
-      "key": "e4bbe260236c999b491a",
-      "id": null,
-      "conceptId": "10018849",
-      "region": "us",
-      "title": "REDSTREAM DISPATCH",
-      "edition": null,
-      "publisher": "GLACIER LTD",
-      "platform": "ps5",
-      "releaseDateRaw": "12/4/2026 05:00 AM UTC",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-04",
-      "releaseAt": "2026-12-04T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10018849",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0306/b102b4bdc25bb58ad8d26728f5973b60bddcabdebc790c03.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "e4bbe260236c999b491a",
-          "id": null,
-          "title": "REDSTREAM DISPATCH",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10018849",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0309/417f6d25e8e21d0f977ae1b96ed2c5512b509990e159a3b3.png?w=160&thumb=false"
     },
     {
       "key": "f7ae74e3188f8aa978b3",
@@ -961,6 +751,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/3015/bb4118f5ee3f8beb19ca13646d8090f8b51e23b396fe27ee.png?w=160&thumb=false"
+    },
+    {
+      "key": "a7b53094a22bafa9e68f",
+      "id": null,
+      "conceptId": "10019757",
+      "region": "us",
+      "title": "Aeruta",
+      "edition": null,
+      "publisher": "GRAVITY GAME ARISE Co., Ltd.",
+      "platform": "ps5",
+      "releaseDateRaw": "12/9/2026 03:00 PM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-09",
+      "releaseAt": "2026-12-09T15:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10019757",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1808/25c797dbcd8167fe7d181d7e27c6654d9546eb7ce4f89d6c.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "a7b53094a22bafa9e68f",
+          "id": null,
+          "title": "Aeruta",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10019757",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1808/abae72178175dfc487356cb476af1847a812c7d203408216.png?w=160&thumb=false"
     },
     {
       "key": "JP0720-PPSA37037_00-LAYTONGAME000000",
@@ -1397,6 +1222,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2810/2d16264612acd0c6dadc98032a4343218375ab2120ba6eef.png?w=160&thumb=false"
+    },
+    {
+      "key": "e4bbe260236c999b491a",
+      "id": null,
+      "conceptId": "10018849",
+      "region": "us",
+      "title": "REDSTREAM DISPATCH",
+      "edition": null,
+      "publisher": "GLACIER LTD",
+      "platform": "ps5",
+      "releaseDateRaw": "12/18/2026 05:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-18",
+      "releaseAt": "2026-12-18T05:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10018849",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0306/b102b4bdc25bb58ad8d26728f5973b60bddcabdebc790c03.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "e4bbe260236c999b491a",
+          "id": null,
+          "title": "REDSTREAM DISPATCH",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10018849",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0309/417f6d25e8e21d0f977ae1b96ed2c5512b509990e159a3b3.png?w=160&thumb=false"
     },
     {
       "key": "75d3d6de0f909b47f38d",
@@ -3170,6 +3030,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2321/0f8d965384859ca103e9b2a1947616545b9a89b617ce6726.jpg?w=160&thumb=false"
     },
     {
+      "key": "49e62e4c1e40708c3801",
+      "id": null,
+      "conceptId": "10018507",
+      "region": "us",
+      "title": "Cast n Chill",
+      "edition": null,
+      "publisher": "Wombat Brawler Pty Ltd",
+      "platform": "ps5",
+      "releaseDateRaw": null,
+      "datePrecision": "tbd",
+      "releaseDate": null,
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10018507",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0210/3a20610b427b209d89f2a9ee13bda9074f48053695f57b72.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "49e62e4c1e40708c3801",
+          "id": null,
+          "title": "Cast n Chill",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10018507",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0210/b1d3b72344eafdc75ee08371ae2c3653106f64b4509cb5b6.jpg?w=160&thumb=false"
+    },
+    {
       "key": "70d9a56fdb534cd4f1e9",
       "id": null,
       "conceptId": "10001991",
@@ -3238,6 +3133,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0522/8bdb846714b0c16007b2848d112df094c08609e8670e442e.png?w=160&thumb=false"
+    },
+    {
+      "key": "4687bcee117097ed656a",
+      "id": null,
+      "conceptId": "10015249",
+      "region": "us",
+      "title": "Hubert",
+      "edition": null,
+      "publisher": "Brocap Studio s.r.o.",
+      "platform": "ps5",
+      "releaseDateRaw": "12/2026",
+      "datePrecision": "season",
+      "releaseDate": null,
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10015249",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202603/2621/c40cd23502dbf50a1945f173ff39650c481a6412634c4725.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "4687bcee117097ed656a",
+          "id": null,
+          "title": "Hubert",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10015249",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0312/dc88d6358c4104518f488bdc47772923858fdd209b9451f7.png?w=160&thumb=false"
     },
     {
       "key": "c19199dd888d432123aa",

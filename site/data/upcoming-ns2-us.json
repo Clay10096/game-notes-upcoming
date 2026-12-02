@@ -5,13 +5,13 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-11-30T12:55:10-08:00",
+  "updatedAt": "2026-12-01T21:30:29-08:00",
   "status": "success",
-  "gameCount": 24,
+  "gameCount": 31,
   "source": {
     "name": "Nintendo US official Coming Soon page",
     "url": "https://www.nintendo.com/us/store/games/coming-soon/",
-    "candidateCount": 48,
+    "candidateCount": 44,
     "coverage": "official-curated-page",
     "notes": [
       "美服来源为任天堂公开的 Coming Soon 精选页，可能不包含全部待发售游戏。"
@@ -205,6 +205,40 @@
       ]
     },
     {
+      "key": "70010000126596",
+      "id": "70010000126596",
+      "conceptId": null,
+      "region": "us",
+      "title": "Waltz and Jam",
+      "edition": "Standard Edition",
+      "publisher": "Flyway Games",
+      "platform": "switch2",
+      "releaseDateRaw": "2026-12-03T00:00:00.000Z",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-03",
+      "releaseAt": null,
+      "price": 24.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/us/store/products/waltz-and-jam-switch-2/",
+      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000126596/2e687112a9a5fc9975025a0aae45dc9d079bf875bbd77b443329c40c6be80958",
+      "versions": [
+        {
+          "key": "70010000126596",
+          "id": "70010000126596",
+          "title": "Waltz and Jam",
+          "edition": "Standard Edition",
+          "url": "https://www.nintendo.com/us/store/products/waltz-and-jam-switch-2/",
+          "price": 24.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
       "key": "70010000122696",
       "id": "70010000122696",
       "conceptId": null,
@@ -323,6 +357,40 @@
       ]
     },
     {
+      "key": "70010000122503",
+      "id": "70010000122503",
+      "conceptId": null,
+      "region": "us",
+      "title": "Riders Republic",
+      "edition": "Standard Edition",
+      "publisher": "Ubisoft",
+      "platform": "switch2",
+      "releaseDateRaw": "2026-12-09T00:00:00.000Z",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-09",
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/us/store/products/riders-republic-switch-2/",
+      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/https://atum-img-lp1.cdn.nintendo.net/i/c/4f5e056cf2a44731b5f1f55f309ff81a_1024",
+      "versions": [
+        {
+          "key": "70010000122503",
+          "id": "70010000122503",
+          "title": "Riders Republic",
+          "edition": "Standard Edition",
+          "url": "https://www.nintendo.com/us/store/products/riders-republic-switch-2/",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
       "key": "70010000104377",
       "id": "70010000104377",
       "conceptId": null,
@@ -418,6 +486,108 @@
           "edition": "Standard Edition",
           "url": "https://www.nintendo.com/us/store/products/brew-and-dash-switch-2/",
           "price": 2.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000112019",
+      "id": "70010000112019",
+      "conceptId": null,
+      "region": "us",
+      "title": "Armatus",
+      "edition": "Standard Edition",
+      "publisher": "Fictions",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-01-07T00:00:00.000Z",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-07",
+      "releaseAt": null,
+      "price": 29.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/us/store/products/armatus-switch-2/",
+      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000112019/93dd2daba5d2dbc286b809c41253e27658548c4ecb0823c2a57f23253fb3923c",
+      "versions": [
+        {
+          "key": "70010000112019",
+          "id": "70010000112019",
+          "title": "Armatus",
+          "edition": "Standard Edition",
+          "url": "https://www.nintendo.com/us/store/products/armatus-switch-2/",
+          "price": 29.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000116641",
+      "id": "70010000116641",
+      "conceptId": null,
+      "region": "us",
+      "title": "The James Pond Legacy: The Pond Is Not Enough",
+      "edition": "Standard Edition",
+      "publisher": "System 3 Software",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-01-15T00:00:00.000Z",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-15",
+      "releaseAt": null,
+      "price": 24.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/us/store/products/the-james-pond-legacy-the-pond-is-not-enough-switch-2/",
+      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000116641/cc8dd5c919d886959f7f76d741d415892b9044486238f32233aaaf93e7a87f6f",
+      "versions": [
+        {
+          "key": "70010000116641",
+          "id": "70010000116641",
+          "title": "The James Pond Legacy: The Pond Is Not Enough",
+          "edition": "Standard Edition",
+          "url": "https://www.nintendo.com/us/store/products/the-james-pond-legacy-the-pond-is-not-enough-switch-2/",
+          "price": 24.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000139380",
+      "id": "70010000139380",
+      "conceptId": null,
+      "region": "us",
+      "title": "TALAKA",
+      "edition": "Standard Edition",
+      "publisher": "Acclaim",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-01-21T00:00:00.000Z",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-21",
+      "releaseAt": null,
+      "price": 19.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/us/store/products/talaka-switch-2/",
+      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000139380/36e37191879b35533a7d6bbcf8d6430a7772868985ab7bcae436c2fbeb750870",
+      "versions": [
+        {
+          "key": "70010000139380",
+          "id": "70010000139380",
+          "title": "TALAKA",
+          "edition": "Standard Edition",
+          "url": "https://www.nintendo.com/us/store/products/talaka-switch-2/",
+          "price": 19.99,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
@@ -697,6 +867,40 @@
       ]
     },
     {
+      "key": "70010000135065",
+      "id": "70010000135065",
+      "conceptId": null,
+      "region": "us",
+      "title": "Kirby™ and the World Beyond",
+      "edition": "Standard Edition",
+      "publisher": "Nintendo",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-03-04T00:00:00.000Z",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-04",
+      "releaseAt": null,
+      "price": 69.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/",
+      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000135065/f4331952c6c72b4739706971b7523c2307cc7903e26c88ed1ead559a65d94f85",
+      "versions": [
+        {
+          "key": "70010000135065",
+          "id": "70010000135065",
+          "title": "Kirby™ and the World Beyond",
+          "edition": "Standard Edition",
+          "url": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/",
+          "price": 69.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
       "key": "70010000115287",
       "id": "70010000115287",
       "conceptId": null,
@@ -826,6 +1030,40 @@
           "edition": "Standard Edition",
           "url": "https://www.nintendo.com/us/store/products/final-fantasy-vii-revelation-switch-2/",
           "price": 69.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000133967",
+      "id": "70010000133967",
+      "conceptId": null,
+      "region": "us",
+      "title": "The Eminence in Shadow: Phantom Echoes",
+      "edition": "Standard Edition",
+      "publisher": "NIS America",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-05-13T00:00:00.000Z",
+      "datePrecision": "day",
+      "releaseDate": "2027-05-13",
+      "releaseAt": null,
+      "price": 59.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/us/store/products/the-eminence-in-shadow-phantom-echoes-switch-2/",
+      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000133967/6c340aca3e37aa2c9a8b3f4dd97603cadc125700a3085b3fd20f45e3c5045a88",
+      "versions": [
+        {
+          "key": "70010000133967",
+          "id": "70010000133967",
+          "title": "The Eminence in Shadow: Phantom Echoes",
+          "edition": "Standard Edition",
+          "url": "https://www.nintendo.com/us/store/products/the-eminence-in-shadow-phantom-echoes-switch-2/",
+          "price": 59.99,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
