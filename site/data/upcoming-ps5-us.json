@@ -5,53 +5,18 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-01T21:33:19-08:00",
+  "updatedAt": "2026-12-03T01:57:40-08:00",
   "status": "success",
-  "gameCount": 86,
+  "gameCount": 87,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 117,
-    "productPages": 157,
+    "candidateCount": 115,
+    "productPages": 151,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "16b73a901e67e8203d62",
-      "id": null,
-      "conceptId": "10013833",
-      "region": "us",
-      "title": "Luma Island",
-      "edition": null,
-      "publisher": "Feel Free Games B.V.",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-02",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-02",
-      "releaseAt": "2026-12-02T13:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10013833",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/0213/7dcda0b78dfc79047b4b0f67ed292bc489ef2e95fdfe7fc6.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "16b73a901e67e8203d62",
-          "id": null,
-          "title": "Luma Island",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10013833",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202510/0115/77a0008afeae93951224323771eedd9b2e3774e777d26079.png?w=160&thumb=false"
-    },
     {
       "key": "30cd21515fb823460e77",
       "id": null,
@@ -61,7 +26,7 @@
       "edition": null,
       "publisher": "Aeternum Game Studios S.L",
       "platform": "ps5",
-      "releaseDateRaw": "12/3/2026 05:00 PM UTC",
+      "releaseDateRaw": "2026-12-03",
       "datePrecision": "day",
       "releaseDate": "2026-12-03",
       "releaseAt": "2026-12-03T17:00:00+00:00",
@@ -96,7 +61,7 @@
       "edition": null,
       "publisher": "Nuntius Games, LLC",
       "platform": "ps5",
-      "releaseDateRaw": "12/3/2026 03:00 PM UTC",
+      "releaseDateRaw": "2026-12-03",
       "datePrecision": "day",
       "releaseDate": "2026-12-03",
       "releaseAt": "2026-12-03T15:00:00+00:00",
@@ -121,111 +86,6 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/df37145e73d4598ae9e5fa88b26d007ede9fbcf87a80bd8e.png?w=160&thumb=false"
-    },
-    {
-      "key": "JP0082-PPSA32281_00-DQM4000000000000",
-      "id": "JP0082-PPSA32281_00-DQM4000000000000",
-      "conceptId": "10016414",
-      "region": "us",
-      "title": "DRAGON QUEST MONSTERS: The Withered World",
-      "edition": null,
-      "publisher": "SQUARE ENIX CO., LTD.",
-      "platform": "ps5",
-      "releaseDateRaw": "12/3/2026",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-03",
-      "releaseAt": "2026-12-03T05:00:00+00:00",
-      "price": 59.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/product/JP0082-PPSA32281_00-DQM4000000000000",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2207/e87d93f1052ac5ecc2e24430d688250cbe612325ada9a0e4.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "JP0082-PPSA32281_00-DQM4000000000000",
-          "id": "JP0082-PPSA32281_00-DQM4000000000000",
-          "title": "DRAGON QUEST MONSTERS: The Withered World",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/product/JP0082-PPSA32281_00-DQM4000000000000",
-          "price": 59.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0704/64db280cd2b182043d5e4183ba753645c6a5c08867cfb530.png?w=160&thumb=false"
-    },
-    {
-      "key": "EP6665-PPSA28864_00-EOM0000000000000",
-      "id": "EP6665-PPSA28864_00-EOM0000000000000",
-      "conceptId": "10014408",
-      "region": "us",
-      "title": "Edge of Memories",
-      "edition": "Standard Edition",
-      "publisher": "NACON SA",
-      "platform": "ps5",
-      "releaseDateRaw": "12/3/2026",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-03",
-      "releaseAt": "2026-12-03T09:00:00+00:00",
-      "price": 39.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/product/EP6665-PPSA28864_00-EOM0000000000000",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2508/0da171c50ab1a452cabe88d9967a05f25d1229bca6876f1f.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "EP6665-PPSA28864_00-EOM0000000000000",
-          "id": "EP6665-PPSA28864_00-EOM0000000000000",
-          "title": "Edge of Memories",
-          "edition": "Standard Edition",
-          "url": "https://store.playstation.com/en-us/product/EP6665-PPSA28864_00-EOM0000000000000",
-          "price": 39.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2508/d5d185da1cc641b54306fb847eea95baf75ec94ae57497c8.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "79b7228fb3a18a0d83d4",
-      "id": null,
-      "conceptId": "10013545",
-      "region": "us",
-      "title": "Fall Up",
-      "edition": null,
-      "publisher": "Astrolabe Games",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-03",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-03",
-      "releaseAt": "2026-12-03T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10013545",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/3111/520b510d52ad94fc720ae94c57c5765093531ece410f5336.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "79b7228fb3a18a0d83d4",
-          "id": null,
-          "title": "Fall Up",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10013545",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/3111/b8ba2723c1d83ef6ba34bcc8d9131b043d2c16a1c8928e4c.png?w=160&thumb=false"
     },
     {
       "key": "EP1439-PPSA36395_00-0081988138842333",
@@ -279,52 +139,6 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0807/6d865116922e0ded31488ab8127a777e03b135d11019282b.jpg?w=160&thumb=false"
     },
     {
-      "key": "EP0001-PPSA34056_00-STBSTD0000000000",
-      "id": "EP0001-PPSA34056_00-STBSTD0000000000",
-      "conceptId": "10017364",
-      "region": "us",
-      "title": "Rayman Legends Retold",
-      "edition": null,
-      "publisher": "Ubisoft",
-      "platform": "ps5",
-      "releaseDateRaw": "12/3/2026",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-03",
-      "releaseAt": "2026-12-03T05:00:00+00:00",
-      "price": 39.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/product/EP0001-PPSA34056_00-STBSTD0000000000",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/ba537a3afd54e6a97886d7a47afb8eaf133ef739e7c7107f.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "EP0001-PPSA34056_00-STBSTD0000000000",
-          "id": "EP0001-PPSA34056_00-STBSTD0000000000",
-          "title": "Rayman Legends Retold",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/product/EP0001-PPSA34056_00-STBSTD0000000000",
-          "price": 39.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        },
-        {
-          "key": "EP0001-PPSA34056_00-STBDLX0000000000",
-          "id": "EP0001-PPSA34056_00-STBDLX0000000000",
-          "title": "Rayman Legends Retold Deluxe Edition",
-          "edition": "Deluxe Edition",
-          "url": "https://store.playstation.com/en-us/product/EP0001-PPSA34056_00-STBDLX0000000000",
-          "price": 49.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/1f01833843313a19cac763d4fe2f98d105dc2b26c6028442.jpg?w=160&thumb=false"
-    },
-    {
       "key": "982b79565d2e0c18e8c8",
       "id": null,
       "conceptId": "10018374",
@@ -333,7 +147,7 @@
       "edition": null,
       "publisher": "ULTIMATE GAMES",
       "platform": "ps5",
-      "releaseDateRaw": "12/3/2026 03:00 PM UTC",
+      "releaseDateRaw": "2026-12-03",
       "datePrecision": "day",
       "releaseDate": "2026-12-03",
       "releaseAt": "2026-12-03T15:00:00+00:00",
@@ -414,7 +228,7 @@
       "edition": null,
       "publisher": "GRIMTALIN SRL",
       "platform": "ps5",
-      "releaseDateRaw": "12/4/2026 05:00 AM UTC",
+      "releaseDateRaw": "2026-12-04",
       "datePrecision": "day",
       "releaseDate": "2026-12-04",
       "releaseAt": "2026-12-04T05:00:00+00:00",
@@ -449,7 +263,7 @@
       "edition": null,
       "publisher": "Evgeniy Kolpakov t/a Sometimes You",
       "platform": "ps5",
-      "releaseDateRaw": "12/4/2026 05:00 AM UTC",
+      "releaseDateRaw": "2026-12-04",
       "datePrecision": "day",
       "releaseDate": "2026-12-04",
       "releaseAt": "2026-12-04T05:00:00+00:00",
@@ -509,6 +323,76 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1009/bff644a748d6106cf68a3d93c04a3a951ad9ddc1780bc1f5.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "3a5513f1aad3e17322a0",
+      "id": null,
+      "conceptId": "10021367",
+      "region": "us",
+      "title": "TUESDAY MORNING。",
+      "edition": null,
+      "publisher": "Fears Ahead Studios",
+      "platform": "ps5",
+      "releaseDateRaw": "2026-12-04",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-04",
+      "releaseAt": "2026-12-04T05:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10021367",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2316/d1f332541be93cfbbd855689b5250201e1489add0b8be9e9.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "3a5513f1aad3e17322a0",
+          "id": null,
+          "title": "TUESDAY MORNING。",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10021367",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2316/bfc8f11bddfcca0a0e8cec9ad190fe6f7ce894b3f8e76437.png?w=160&thumb=false"
+    },
+    {
+      "key": "3b0591592bc98d118960",
+      "id": null,
+      "conceptId": "10020042",
+      "region": "us",
+      "title": "You Are Ghost",
+      "edition": null,
+      "publisher": "Horizon Lab LLP",
+      "platform": "ps5",
+      "releaseDateRaw": "2026-12-04",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-04",
+      "releaseAt": "2026-12-04T05:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10020042",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0216/8e4c45f82cac3d775872a2e91a4c24140aa84f297faa5c23.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "3b0591592bc98d118960",
+          "id": null,
+          "title": "You Are Ghost",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10020042",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0216/f539ba1ef9e1b67e71a2e3d19afcd5dcd0c0781186fcf548.png?w=160&thumb=false"
     },
     {
       "key": "UB0874-PPSA31608_00-0733548018947982",
@@ -823,6 +707,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2805/26a68665020672abb329ab4a491d7f43d9c060c7e73479f2.jpg?w=160&thumb=false"
     },
     {
+      "key": "c38dd9951e41dff8f62e",
+      "id": null,
+      "conceptId": "10020169",
+      "region": "us",
+      "title": "YAMIGATARI: FOR3ST",
+      "edition": null,
+      "publisher": "EastAsiaSoft",
+      "platform": "ps5",
+      "releaseDateRaw": "12/9/2026 05:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-09",
+      "releaseAt": "2026-12-09T05:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10020169",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1516/742a18472ef3c2aaffdd8dd431ba85f3e8ba01b5de0a4941.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "c38dd9951e41dff8f62e",
+          "id": null,
+          "title": "YAMIGATARI: FOR3ST",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10020169",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1608/f07b02a04ba2c14447266c6ffe14fdaac9bb4f3df8f29349.png?w=160&thumb=false"
+    },
+    {
       "key": "75eea692eec161558f70",
       "id": null,
       "conceptId": "10017729",
@@ -961,6 +880,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202607/1710/5bb28da8c12ca57f25f1f9ed55c7f608bb95965217e8d166.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "46f65d5307e118a8e9d7",
+      "id": null,
+      "conceptId": "10019426",
+      "region": "us",
+      "title": "Shikhondo: Blue Pieta",
+      "edition": null,
+      "publisher": "CFK Co., Ltd.",
+      "platform": "ps5",
+      "releaseDateRaw": "12/10/2026 05:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-10",
+      "releaseAt": "2026-12-10T05:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10019426",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1408/246ff5160e74f4a5abcde1d2f222e694fc08a1522ae4966a.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "46f65d5307e118a8e9d7",
+          "id": null,
+          "title": "Shikhondo: Blue Pieta",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10019426",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1408/eb228818d6105535457711ced4e7291567bc5b29b402b71a.jpg?w=160&thumb=false"
     },
     {
       "key": "UB2417-PPSA37315_00-ROCTANESTAGETOUR",
@@ -1960,6 +1914,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2808/11724ec4ada8ca3839a90c66372f9c2f5e97499f0cfbc231.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "c514e0a66bc688209db9",
+      "id": null,
+      "conceptId": "10021574",
+      "region": "us",
+      "title": "IGTAP: an Incremental Game That's Also a Platformer",
+      "edition": null,
+      "publisher": "Axyos Games Entertainment LLC",
+      "platform": "ps5",
+      "releaseDateRaw": "1/29/2027 09:00 PM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-29",
+      "releaseAt": "2027-01-29T21:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10021574",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1114/5e81174059de93cec66d001658d9bee6a18e611400de1e5d.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "c514e0a66bc688209db9",
+          "id": null,
+          "title": "IGTAP: an Incremental Game That's Also a Platformer",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10021574",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1114/b67a096c66ed596aae84b46dade6add5e919dd0328fc7e32.png?w=160&thumb=false"
     },
     {
       "key": "JP0082-PPSA34811_00-ROMASAGA3RWWDDXE",
@@ -3063,6 +3052,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0210/b1d3b72344eafdc75ee08371ae2c3653106f64b4509cb5b6.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "f419324078ba52d1a2ed",
+      "id": null,
+      "conceptId": "10019279",
+      "region": "us",
+      "title": "Curse of the Crimson Stag",
+      "edition": null,
+      "publisher": "DAEDALIC ENTERTAINMENT GMBH",
+      "platform": "ps5",
+      "releaseDateRaw": null,
+      "datePrecision": "tbd",
+      "releaseDate": null,
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10019279",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1718/f10ae360b04413b3ad00f1defd66bde7e0eff0dc175f0d07.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "f419324078ba52d1a2ed",
+          "id": null,
+          "title": "Curse of the Crimson Stag",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10019279",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1718/15fe985f4cd65e8dfb35cdf4c80799c2cacbdc93c3cb24b0.png?w=160&thumb=false"
     },
     {
       "key": "70d9a56fdb534cd4f1e9",
