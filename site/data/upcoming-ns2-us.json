@@ -5,69 +5,19 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-03T01:55:21-08:00",
+  "updatedAt": "2026-12-04T08:41:59-08:00",
   "status": "success",
-  "gameCount": 24,
+  "gameCount": 23,
   "source": {
     "name": "Nintendo US official Coming Soon page",
     "url": "https://www.nintendo.com/us/store/games/coming-soon/",
-    "candidateCount": 44,
+    "candidateCount": 40,
     "coverage": "official-curated-page",
     "notes": [
       "美服来源为任天堂公开的 Coming Soon 精选页，可能不包含全部待发售游戏。"
     ]
   },
   "games": [
-    {
-      "key": "70010000102602",
-      "id": "70010000102602",
-      "conceptId": null,
-      "region": "us",
-      "title": "Monster Hunter Wilds",
-      "edition": "Standard Edition",
-      "publisher": "CAPCOM",
-      "platform": "switch2",
-      "releaseDateRaw": "2026-12-04T00:00:00.000Z",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-04",
-      "releaseAt": null,
-      "price": 29.99,
-      "originalPrice": 39.99,
-      "currency": "USD",
-      "offer": {
-        "scope": "public",
-        "price": 29.99,
-        "originalPrice": 39.99,
-        "discountPercent": 25.0,
-        "startsAt": null,
-        "endsAt": "2026-12-04T04:59:59Z",
-        "endsAtRaw": null
-      },
-      "memberOffer": null,
-      "url": "https://www.nintendo.com/us/store/products/monster-hunter-wilds-switch-2/",
-      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000102602/90d2c8d6cd4faf3af5fab5443afd19a06cb64aed05b9f2f23d4400fd5d38dac1",
-      "versions": [
-        {
-          "key": "70010000102602",
-          "id": "70010000102602",
-          "title": "Monster Hunter Wilds",
-          "edition": "Standard Edition",
-          "url": "https://www.nintendo.com/us/store/products/monster-hunter-wilds-switch-2/",
-          "price": 29.99,
-          "originalPrice": 39.99,
-          "offer": {
-            "scope": "public",
-            "price": 29.99,
-            "originalPrice": 39.99,
-            "discountPercent": 25.0,
-            "startsAt": null,
-            "endsAt": "2026-12-04T04:59:59Z",
-            "endsAtRaw": null
-          },
-          "memberOffer": null
-        }
-      ]
-    },
     {
       "key": "70010000126735",
       "id": "70010000126735",

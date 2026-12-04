@@ -5,290 +5,18 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-03T01:57:40-08:00",
+  "updatedAt": "2026-12-04T08:45:07-08:00",
   "status": "success",
-  "gameCount": 87,
+  "gameCount": 81,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 115,
-    "productPages": 151,
+    "candidateCount": 103,
+    "productPages": 139,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "30cd21515fb823460e77",
-      "id": null,
-      "conceptId": "10009959",
-      "region": "us",
-      "title": "Aeterna Lucis",
-      "edition": null,
-      "publisher": "Aeternum Game Studios S.L",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-03",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-03",
-      "releaseAt": "2026-12-03T17:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10009959",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0311/c54c0ab45e0ff59fe318f763c11c05e1cf6adca590c865dc.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "30cd21515fb823460e77",
-          "id": null,
-          "title": "Aeterna Lucis",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10009959",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0311/ab7543d8129a9fcf5bc0f30418713ea01f477ed71b896d91.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "6c270f737e035407524a",
-      "id": null,
-      "conceptId": "10020699",
-      "region": "us",
-      "title": "BloodRush: Undying Wish",
-      "edition": null,
-      "publisher": "Nuntius Games, LLC",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-03",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-03",
-      "releaseAt": "2026-12-03T15:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10020699",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/5f4c05e71303fc60e3a0bec0f614da723232fc8b1f08f4c2.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "6c270f737e035407524a",
-          "id": null,
-          "title": "BloodRush: Undying Wish",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10020699",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/df37145e73d4598ae9e5fa88b26d007ede9fbcf87a80bd8e.png?w=160&thumb=false"
-    },
-    {
-      "key": "EP1439-PPSA36395_00-0081988138842333",
-      "id": "EP1439-PPSA36395_00-0081988138842333",
-      "conceptId": "10016558",
-      "region": "us",
-      "title": "FreeStyle Football 2",
-      "edition": "Standard Edition",
-      "publisher": "JOYCITY Corporation",
-      "platform": "ps5",
-      "releaseDateRaw": "12/3/2026",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-03",
-      "releaseAt": "2026-12-03T10:00:00+00:00",
-      "price": 29.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": {
-        "scope": "member",
-        "price": 26.99,
-        "originalPrice": 29.99,
-        "discountPercent": 10.0,
-        "startsAt": null,
-        "endsAt": "2026-12-03T10:00:00.000Z",
-        "endsAtRaw": "2026-12-03T10:00:00.000Z"
-      },
-      "url": "https://store.playstation.com/en-us/product/EP1439-PPSA36395_00-0081988138842333",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1908/096dc2bd1372d79a9810ae8ef81114fcbe9377fc21ad1178.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "EP1439-PPSA36395_00-0081988138842333",
-          "id": "EP1439-PPSA36395_00-0081988138842333",
-          "title": "FreeStyle Football 2",
-          "edition": "Standard Edition",
-          "url": "https://store.playstation.com/en-us/product/EP1439-PPSA36395_00-0081988138842333",
-          "price": 29.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": {
-            "scope": "member",
-            "price": 26.99,
-            "originalPrice": 29.99,
-            "discountPercent": 10.0,
-            "startsAt": null,
-            "endsAt": "2026-12-03T10:00:00.000Z",
-            "endsAtRaw": "2026-12-03T10:00:00.000Z"
-          }
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0807/6d865116922e0ded31488ab8127a777e03b135d11019282b.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "982b79565d2e0c18e8c8",
-      "id": null,
-      "conceptId": "10018374",
-      "region": "us",
-      "title": "Space Mechanic Simulator",
-      "edition": null,
-      "publisher": "ULTIMATE GAMES",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-03",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-03",
-      "releaseAt": "2026-12-03T15:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10018374",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1211/e0698ffa7ed6ef0870fbdb6281f80fcc817f8af9963a2ba2.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "982b79565d2e0c18e8c8",
-          "id": null,
-          "title": "Space Mechanic Simulator",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10018374",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1211/13084826e0d7fa2299ffbf39df46d59118af33a8925bcdc0.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "UP0913-PPSA38212_00-0877603519890164",
-      "id": "UP0913-PPSA38212_00-0877603519890164",
-      "conceptId": "10019830",
-      "region": "us",
-      "title": "Thief: The Dark Project Remastered",
-      "edition": null,
-      "publisher": "NIGHT DIVE STUDIOS",
-      "platform": "ps5",
-      "releaseDateRaw": "12/3/2026",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-03",
-      "releaseAt": "2026-12-03T20:00:00+00:00",
-      "price": 29.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/product/UP0913-PPSA38212_00-0877603519890164",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0315/e72cf99329b71d77f77df3f1a1fc0bd46d2152df4157a67a.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "UP0913-PPSA38212_00-0877603519890164",
-          "id": "UP0913-PPSA38212_00-0877603519890164",
-          "title": "Thief: The Dark Project Remastered",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/product/UP0913-PPSA38212_00-0877603519890164",
-          "price": 29.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        },
-        {
-          "key": "UP0913-PPSA38212_00-0655864714752329",
-          "id": "UP0913-PPSA38212_00-0655864714752329",
-          "title": "Thief: The Dark Project Remastered - Digital Deluxe Edition",
-          "edition": "Digital Deluxe Edition",
-          "url": "https://store.playstation.com/en-us/product/UP0913-PPSA38212_00-0655864714752329",
-          "price": 34.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0315/0a63fbd2e1be3a11692adda751cbc3606f9ce34256f4c98e.png?w=160&thumb=false"
-    },
-    {
-      "key": "2eb5b3b18695833f8bca",
-      "id": null,
-      "conceptId": "10020809",
-      "region": "us",
-      "title": "Bleeding Nightmare",
-      "edition": null,
-      "publisher": "GRIMTALIN SRL",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-04",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-04",
-      "releaseAt": "2026-12-04T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10020809",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1109/26fc9ab6076049fc0c7aa941e1a34c718d1f3b3212497b13.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "2eb5b3b18695833f8bca",
-          "id": null,
-          "title": "Bleeding Nightmare",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10020809",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1109/f51344f0b25371cb46cd7a2988c94f09f1afa10248316e49.png?w=160&thumb=false"
-    },
-    {
-      "key": "6cbb9de2bafe00c13fe6",
-      "id": null,
-      "conceptId": "10019173",
-      "region": "us",
-      "title": "Breath of Life",
-      "edition": null,
-      "publisher": "Evgeniy Kolpakov t/a Sometimes You",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-04",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-04",
-      "releaseAt": "2026-12-04T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10019173",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/5d995790d7c0b981b68faef9120d336c2e7772a2f7642dae.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "6cbb9de2bafe00c13fe6",
-          "id": null,
-          "title": "Breath of Life",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10019173",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0321/4c7b3f9c7af2325ec03e4038ae4d13f55e5c5d6df8e552c8.png?w=160&thumb=false"
-    },
     {
       "key": "f7ae74e3188f8aa978b3",
       "id": null,
@@ -298,7 +26,7 @@
       "edition": null,
       "publisher": "PlayWay plc",
       "platform": "ps5",
-      "releaseDateRaw": "12/4/2026 08:00 PM UTC",
+      "releaseDateRaw": "2026-12-04",
       "datePrecision": "day",
       "releaseDate": "2026-12-04",
       "releaseAt": "2026-12-04T20:00:00+00:00",
@@ -323,76 +51,6 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1009/bff644a748d6106cf68a3d93c04a3a951ad9ddc1780bc1f5.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "3a5513f1aad3e17322a0",
-      "id": null,
-      "conceptId": "10021367",
-      "region": "us",
-      "title": "TUESDAY MORNING。",
-      "edition": null,
-      "publisher": "Fears Ahead Studios",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-04",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-04",
-      "releaseAt": "2026-12-04T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10021367",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2316/d1f332541be93cfbbd855689b5250201e1489add0b8be9e9.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "3a5513f1aad3e17322a0",
-          "id": null,
-          "title": "TUESDAY MORNING。",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10021367",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2316/bfc8f11bddfcca0a0e8cec9ad190fe6f7ce894b3f8e76437.png?w=160&thumb=false"
-    },
-    {
-      "key": "3b0591592bc98d118960",
-      "id": null,
-      "conceptId": "10020042",
-      "region": "us",
-      "title": "You Are Ghost",
-      "edition": null,
-      "publisher": "Horizon Lab LLP",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-04",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-04",
-      "releaseAt": "2026-12-04T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10020042",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0216/8e4c45f82cac3d775872a2e91a4c24140aa84f297faa5c23.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "3b0591592bc98d118960",
-          "id": null,
-          "title": "You Are Ghost",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10020042",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0216/f539ba1ef9e1b67e71a2e3d19afcd5dcd0c0781186fcf548.png?w=160&thumb=false"
     },
     {
       "key": "UB0874-PPSA31608_00-0733548018947982",
@@ -968,6 +626,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1914/e747e9cd0f70119b0504707fc32c51ad589b26db078b9513.jpg?w=160&thumb=false"
     },
     {
+      "key": "64b9c9a7b66227a8695e",
+      "id": null,
+      "conceptId": "10020367",
+      "region": "us",
+      "title": "Alphadia F",
+      "edition": null,
+      "publisher": "KEMCO",
+      "platform": "ps5",
+      "releaseDateRaw": "12/11/2026 05:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-11",
+      "releaseAt": "2026-12-11T05:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10020367",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0708/9ea295de8647ff1c1e5d7dfdae93b0cbb5c26b5904ea2092.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "64b9c9a7b66227a8695e",
+          "id": null,
+          "title": "Alphadia F",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10020367",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0708/89dc4444156de40b380e1b4f652f28aacb0a2ac597508023.png?w=160&thumb=false"
+    },
+    {
       "key": "6bbd9b819224f0089d92",
       "id": null,
       "conceptId": "10020620",
@@ -1108,6 +801,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1818/de10e1ac60d96ee29e7a2e5fda6672d8a9ecef2e4fad9639.jpg?w=160&thumb=false"
     },
     {
+      "key": "4687bcee117097ed656a",
+      "id": null,
+      "conceptId": "10015249",
+      "region": "us",
+      "title": "Hubert",
+      "edition": null,
+      "publisher": "Brocap Studio s.r.o.",
+      "platform": "ps5",
+      "releaseDateRaw": "12/15/2026 05:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-15",
+      "releaseAt": "2026-12-15T05:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10015249",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202603/2621/c40cd23502dbf50a1945f173ff39650c481a6412634c4725.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "4687bcee117097ed656a",
+          "id": null,
+          "title": "Hubert",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10015249",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0312/dc88d6358c4104518f488bdc47772923858fdd209b9451f7.png?w=160&thumb=false"
+    },
+    {
       "key": "6798c8df66f5f0f0281b",
       "id": null,
       "conceptId": "10018500",
@@ -1176,6 +904,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2810/2d16264612acd0c6dadc98032a4343218375ab2120ba6eef.png?w=160&thumb=false"
+    },
+    {
+      "key": "b25415e6da99084b6850",
+      "id": null,
+      "conceptId": "10017175",
+      "region": "us",
+      "title": "MyRummy® 2",
+      "edition": null,
+      "publisher": "Markt+Technik Verlag GmbH",
+      "platform": "ps5",
+      "releaseDateRaw": "12/18/2026 12:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-18",
+      "releaseAt": "2026-12-18T00:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10017175",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1812/18877b7d73072d28438899296ae7f31f4ec305b0667efdbe.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "b25415e6da99084b6850",
+          "id": null,
+          "title": "MyRummy® 2",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10017175",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0311/7f4235255388d97a7afb5df51762d646246d1f3f03f41ca9.png?w=160&thumb=false"
     },
     {
       "key": "e4bbe260236c999b491a",
@@ -1316,6 +1079,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0522/2bb4ee7aee64ab25121dbd3b08a2f35ac4e4a8bb4c48b1d6.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "547e04f688740ec2cb1e",
+      "id": null,
+      "conceptId": "10016943",
+      "region": "us",
+      "title": "BrokenLore: ASCEND",
+      "edition": null,
+      "publisher": "SOFT SOURCE PTE LTD",
+      "platform": "ps5",
+      "releaseDateRaw": "1/14/2027 05:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-14",
+      "releaseAt": "2027-01-14T05:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10016943",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2321/ef293ada2bfd89d680ef6edd10ce79f24a2ff5328fe815a1.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "547e04f688740ec2cb1e",
+          "id": null,
+          "title": "BrokenLore: ASCEND",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10016943",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2321/0f8d965384859ca103e9b2a1947616545b9a89b617ce6726.jpg?w=160&thumb=false"
     },
     {
       "key": "ce6b75f79d32f650631d",
@@ -1817,6 +1615,76 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1602/c4c4d256f806d60cd055e53405ad1ccdc4acd01185dc020c.png?w=160&thumb=false"
+    },
+    {
+      "key": "UP1023-PPSA38730_00-DELUXEEDITION001",
+      "id": "UP1023-PPSA38730_00-DELUXEEDITION001",
+      "conceptId": "10019493",
+      "region": "us",
+      "title": "Fate/EXTRA Record Digital Deluxe Edition PS4 & PS5",
+      "edition": "Digital Deluxe Edition",
+      "publisher": "Marvelous USA (XSEED)",
+      "platform": "ps5",
+      "releaseDateRaw": "1/28/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-28",
+      "releaseAt": "2027-01-28T05:00:00+00:00",
+      "price": 79.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/product/UP1023-PPSA38730_00-DELUXEEDITION001",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1502/06f172102d0510ca815a1226df0d5d2c449660ca16528c66.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP1023-PPSA38730_00-DELUXEEDITION001",
+          "id": "UP1023-PPSA38730_00-DELUXEEDITION001",
+          "title": "Fate/EXTRA Record Digital Deluxe Edition PS4 & PS5",
+          "edition": "Digital Deluxe Edition",
+          "url": "https://store.playstation.com/en-us/product/UP1023-PPSA38730_00-DELUXEEDITION001",
+          "price": 79.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0402/6bbf7ecfdda73739c35b7c81fc43877964d09050f19eae2d.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "UP1023-PPSA38730_00-MAINGAME00000000",
+      "id": "UP1023-PPSA38730_00-MAINGAME00000000",
+      "conceptId": "10019493",
+      "region": "us",
+      "title": "Fate/EXTRA Record PS4 & PS5",
+      "edition": "Standard Edition",
+      "publisher": "Marvelous USA (XSEED)",
+      "platform": "ps5",
+      "releaseDateRaw": "1/28/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-28",
+      "releaseAt": "2027-01-28T05:00:00+00:00",
+      "price": 59.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/product/UP1023-PPSA38730_00-MAINGAME00000000",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0402/e04b72ca9fe50f1c7c383605c86d3353bf32c8114c66e235.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP1023-PPSA38730_00-MAINGAME00000000",
+          "id": "UP1023-PPSA38730_00-MAINGAME00000000",
+          "title": "Fate/EXTRA Record PS4 & PS5",
+          "edition": "Standard Edition",
+          "url": "https://store.playstation.com/en-us/product/UP1023-PPSA38730_00-MAINGAME00000000",
+          "price": 59.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0402/6bbf7ecfdda73739c35b7c81fc43877964d09050f19eae2d.jpg?w=160&thumb=false"
     },
     {
       "key": "EP4365-PPSA39307_00-00000000TROPICO7",
@@ -2914,41 +2782,6 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0318/9bbcce38ac259a0fba212d760e8c51ff1a73c336d04cdba4.jpg?w=160&thumb=false"
     },
     {
-      "key": "64b9c9a7b66227a8695e",
-      "id": null,
-      "conceptId": "10020367",
-      "region": "us",
-      "title": "Alphadia F",
-      "edition": null,
-      "publisher": "KEMCO",
-      "platform": "ps5",
-      "releaseDateRaw": null,
-      "datePrecision": "tbd",
-      "releaseDate": null,
-      "releaseAt": null,
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10020367",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0708/9ea295de8647ff1c1e5d7dfdae93b0cbb5c26b5904ea2092.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "64b9c9a7b66227a8695e",
-          "id": null,
-          "title": "Alphadia F",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10020367",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0708/89dc4444156de40b380e1b4f652f28aacb0a2ac597508023.png?w=160&thumb=false"
-    },
-    {
       "key": "1b9bfe45af5c88a0d1b4",
       "id": null,
       "conceptId": "10017356",
@@ -2982,41 +2815,6 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2712/3cd2edd54e4c8641b7b8dc7a9b3614565e893aa916c4b5d1.png?w=160&thumb=false"
-    },
-    {
-      "key": "547e04f688740ec2cb1e",
-      "id": null,
-      "conceptId": "10016943",
-      "region": "us",
-      "title": "BrokenLore: ASCEND",
-      "edition": null,
-      "publisher": "SOFT SOURCE PTE LTD",
-      "platform": "ps5",
-      "releaseDateRaw": "1/2027",
-      "datePrecision": "season",
-      "releaseDate": null,
-      "releaseAt": null,
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10016943",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2321/ef293ada2bfd89d680ef6edd10ce79f24a2ff5328fe815a1.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "547e04f688740ec2cb1e",
-          "id": null,
-          "title": "BrokenLore: ASCEND",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10016943",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2321/0f8d965384859ca103e9b2a1947616545b9a89b617ce6726.jpg?w=160&thumb=false"
     },
     {
       "key": "49e62e4c1e40708c3801",
@@ -3157,41 +2955,6 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0522/8bdb846714b0c16007b2848d112df094c08609e8670e442e.png?w=160&thumb=false"
-    },
-    {
-      "key": "4687bcee117097ed656a",
-      "id": null,
-      "conceptId": "10015249",
-      "region": "us",
-      "title": "Hubert",
-      "edition": null,
-      "publisher": "Brocap Studio s.r.o.",
-      "platform": "ps5",
-      "releaseDateRaw": "12/2026",
-      "datePrecision": "season",
-      "releaseDate": null,
-      "releaseAt": null,
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10015249",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202603/2621/c40cd23502dbf50a1945f173ff39650c481a6412634c4725.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "4687bcee117097ed656a",
-          "id": null,
-          "title": "Hubert",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10015249",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0312/dc88d6358c4104518f488bdc47772923858fdd209b9451f7.png?w=160&thumb=false"
     },
     {
       "key": "c19199dd888d432123aa",
