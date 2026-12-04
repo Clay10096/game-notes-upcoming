@@ -5,69 +5,18 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-04T02:14:35+09:00",
+  "updatedAt": "2026-12-05T07:28:17+09:00",
   "status": "success",
-  "gameCount": 48,
+  "gameCount": 47,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/ja-jp/category/0c9f6f09-d84c-433e-9acd-d7e222eef034/1",
-    "candidateCount": 59,
-    "productPages": 59,
+    "candidateCount": 58,
+    "productPages": 58,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "UB0874-PPSA31608_00-0733548018947982",
-      "id": "UB0874-PPSA31608_00-0733548018947982",
-      "conceptId": "10016017",
-      "region": "jp",
-      "title": "Guns of Eschaton",
-      "edition": "Pay to Lose Edition",
-      "publisher": "4Divinity Pte Ltd",
-      "platform": "ps5",
-      "releaseDateRaw": "2026/12/5",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-05",
-      "releaseAt": "2026-12-05T15:00:00+00:00",
-      "price": 5940.0,
-      "originalPrice": null,
-      "currency": "JPY",
-      "offer": null,
-      "memberOffer": {
-        "scope": "member",
-        "price": 5346.0,
-        "originalPrice": 5940.0,
-        "discountPercent": 10.0,
-        "startsAt": null,
-        "endsAt": "2026-12-07T15:00:00.000Z",
-        "endsAtRaw": "2026-12-07T15:00:00.000Z"
-      },
-      "url": "https://store.playstation.com/ja-jp/product/UB0874-PPSA31608_00-0733548018947982",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2313/fecfbb7b3b497de369759658b86443c401d6b18317e9956d.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "UB0874-PPSA31608_00-0733548018947982",
-          "id": "UB0874-PPSA31608_00-0733548018947982",
-          "title": "Guns of Eschaton",
-          "edition": "Pay to Lose Edition",
-          "url": "https://store.playstation.com/ja-jp/product/UB0874-PPSA31608_00-0733548018947982",
-          "price": 5940.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": {
-            "scope": "member",
-            "price": 5346.0,
-            "originalPrice": 5940.0,
-            "discountPercent": 10.0,
-            "startsAt": null,
-            "endsAt": "2026-12-07T15:00:00.000Z",
-            "endsAtRaw": "2026-12-07T15:00:00.000Z"
-          }
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2313/0fb1ecf0baaf6d9a78fbdc52b5bac33d8771d0d667f54c70.png?w=160&thumb=false"
-    },
     {
       "key": "JP0106-PPSA25406_00-AOT3DLCDDX000001",
       "id": "JP0106-PPSA25406_00-AOT3DLCDDX000001",

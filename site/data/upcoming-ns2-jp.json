@@ -5,13 +5,13 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-04T02:13:28+09:00",
+  "updatedAt": "2026-12-05T07:27:01+09:00",
   "status": "success",
-  "gameCount": 83,
+  "gameCount": 84,
   "source": {
     "name": "Nintendo JP official Switch 2 search",
     "url": "https://www.nintendo.com/jp/games/switch2/index.html",
-    "candidateCount": 1021,
+    "candidateCount": 1027,
     "coverage": "official-search",
     "notes": []
   },
@@ -672,6 +672,40 @@
       ]
     },
     {
+      "key": "70010000141130",
+      "id": "70010000141130",
+      "conceptId": null,
+      "region": "jp",
+      "title": "SOMBRAS: negative frames",
+      "edition": null,
+      "publisher": "Entalto Publishing",
+      "platform": "switch2",
+      "releaseDateRaw": "2026.12.22",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-22",
+      "releaseAt": null,
+      "price": 2640.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store-jp.nintendo.com/item/software/D70010000141130",
+      "image": "https://img-eshop.cdn.nintendo.net/i/e27f0d266c97e541dce403b99ca2ddbd5b8ac78b7888305ec347d363968ec166.jpg",
+      "versions": [
+        {
+          "key": "70010000141130",
+          "id": "70010000141130",
+          "title": "SOMBRAS: negative frames",
+          "edition": null,
+          "url": "https://store-jp.nintendo.com/item/software/D70010000141130",
+          "price": 2640.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
       "key": "70010000135171",
       "id": "70010000135171",
       "conceptId": null,
@@ -971,6 +1005,17 @@
           "edition": null,
           "url": "https://store-jp.nintendo.com/item/software/D70010000132446",
           "price": 8910.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        },
+        {
+          "key": "70070000041519",
+          "id": "70070000041519",
+          "title": "Fate/EXTRA Record デジタルデラックスエディション",
+          "edition": null,
+          "url": "https://store-jp.nintendo.com/item/software/D70070000041519",
+          "price": 13200.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
@@ -1957,6 +2002,17 @@
           "edition": null,
           "url": "https://store-jp.nintendo.com/item/software/D70010000123954",
           "price": 6380.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        },
+        {
+          "key": "70070000042037",
+          "id": "70070000042037",
+          "title": "陰の実力者になりたくて！　Phantom Echoes　デジタルデラックスエディション",
+          "edition": null,
+          "url": "https://store-jp.nintendo.com/item/software/D70070000042037",
+          "price": 7980.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
