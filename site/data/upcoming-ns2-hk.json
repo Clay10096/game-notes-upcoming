@@ -5,13 +5,13 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-12-04T01:56:46+08:00",
+  "updatedAt": "2026-12-05T07:02:16+08:00",
   "status": "success",
-  "gameCount": 27,
+  "gameCount": 29,
   "source": {
     "name": "Nintendo HK Switch 2 lineup and official price service",
     "url": "https://www.nintendo.com/hk/games/switch2/lineup",
-    "candidateCount": 644,
+    "candidateCount": 647,
     "coverage": "official-lineup",
     "notes": []
   },
@@ -373,6 +373,40 @@
       ]
     },
     {
+      "key": "70010000141131",
+      "id": "70010000141131",
+      "conceptId": null,
+      "region": "hk",
+      "title": "SOMBRAS: negative frames",
+      "edition": null,
+      "publisher": "Entalto Publishing",
+      "platform": "switch2",
+      "releaseDateRaw": "2026-12-22",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-22",
+      "releaseAt": null,
+      "price": 148.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000141131",
+      "image": "https://images.ctfassets.net/o5v89n4kg6h4/70010000141131777b8953ef5511f1b443b72a6b9c17cb/911531e62123bad66ef14275ba36ca0b/e27f0d266c97e541dce403b99ca2ddbd5b8ac78b7888305ec347d363968ec166.jpg?w=400&fm=webp",
+      "versions": [
+        {
+          "key": "70010000141131",
+          "id": "70010000141131",
+          "title": "SOMBRAS: negative frames",
+          "edition": null,
+          "url": "https://ec.nintendo.com/HK/zh/titles/70010000141131",
+          "price": 148.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
       "key": "70010000112022",
       "id": "70010000112022",
       "conceptId": null,
@@ -502,6 +536,40 @@
           "edition": null,
           "url": "https://ec.nintendo.com/HK/zh/titles/70010000130710",
           "price": 135.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000134702",
+      "id": "70010000134702",
+      "conceptId": null,
+      "region": "hk",
+      "title": "Fate/EXTRA Record",
+      "edition": null,
+      "publisher": "JUSTDAN",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-01-28",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-28",
+      "releaseAt": null,
+      "price": 388.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000134702",
+      "image": "https://images.ctfassets.net/o5v89n4kg6h4/70010000134702ce8bd76cef5511f1922637e06625d05a/8ab84041b2a13a2e1ecaa30117a34600/10f80d43c3ebe297837658ffb1c2e78cc72438400fcacbf6418df187d9ed3404.jpg?w=400&fm=webp",
+      "versions": [
+        {
+          "key": "70010000134702",
+          "id": "70010000134702",
+          "title": "Fate/EXTRA Record",
+          "edition": null,
+          "url": "https://ec.nintendo.com/HK/zh/titles/70010000134702",
+          "price": 388.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
