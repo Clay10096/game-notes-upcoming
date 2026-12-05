@@ -5,7 +5,7 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-04T08:41:59-08:00",
+  "updatedAt": "2026-12-05T08:52:28-08:00",
   "status": "success",
   "gameCount": 23,
   "source": {
@@ -275,7 +275,7 @@
       "offer": null,
       "memberOffer": null,
       "url": "https://www.nintendo.com/us/store/products/talaka-switch-2/",
-      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000139380/36e37191879b35533a7d6bbcf8d6430a7772868985ab7bcae436c2fbeb750870",
+      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000139380/1b82ca2e18e6513cf6873bdbf91c010e3dbda68f67127efaeeea735f7cf1b950",
       "versions": [
         {
           "key": "70010000139380",
