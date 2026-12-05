@@ -5,13 +5,13 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-05T07:27:01+09:00",
+  "updatedAt": "2026-12-06T07:15:36+09:00",
   "status": "success",
   "gameCount": 84,
   "source": {
     "name": "Nintendo JP official Switch 2 search",
     "url": "https://www.nintendo.com/jp/games/switch2/index.html",
-    "candidateCount": 1027,
+    "candidateCount": 1028,
     "coverage": "official-search",
     "notes": []
   },

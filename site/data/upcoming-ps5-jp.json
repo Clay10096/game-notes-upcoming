@@ -5,53 +5,18 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-05T07:28:17+09:00",
+  "updatedAt": "2026-12-06T07:16:39+09:00",
   "status": "success",
-  "gameCount": 47,
+  "gameCount": 46,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/ja-jp/category/0c9f6f09-d84c-433e-9acd-d7e222eef034/1",
-    "candidateCount": 58,
-    "productPages": 58,
+    "candidateCount": 57,
+    "productPages": 57,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "JP0106-PPSA25406_00-AOT3DLCDDX000001",
-      "id": "JP0106-PPSA25406_00-AOT3DLCDDX000001",
-      "conceptId": "10012189",
-      "region": "jp",
-      "title": "進撃の巨人３ Digital Deluxe Edition",
-      "edition": "Digital Deluxe Edition",
-      "publisher": "(株)コーエーテクモゲームス",
-      "platform": "ps5",
-      "releaseDateRaw": "2026/12/6",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-06",
-      "releaseAt": "2026-12-06T15:00:00+00:00",
-      "price": 12980.0,
-      "originalPrice": null,
-      "currency": "JPY",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/ja-jp/product/JP0106-PPSA25406_00-AOT3DLCDDX000001",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2108/924369031b3d08ba8f7b3bbb325d990b5cdba4d9cfc7dd3d.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "JP0106-PPSA25406_00-AOT3DLCDDX000001",
-          "id": "JP0106-PPSA25406_00-AOT3DLCDDX000001",
-          "title": "進撃の巨人３ Digital Deluxe Edition",
-          "edition": "Digital Deluxe Edition",
-          "url": "https://store.playstation.com/ja-jp/product/JP0106-PPSA25406_00-AOT3DLCDDX000001",
-          "price": 12980.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2108/985131c0d1a0a04bca901fd3c98b2d9b13f0e61ea309ce62.jpg?w=160&thumb=false"
-    },
     {
       "key": "UB0874-PPSA31608_00-0159496427397455",
       "id": "UB0874-PPSA31608_00-0159496427397455",
