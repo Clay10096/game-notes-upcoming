@@ -5,69 +5,18 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-05T08:54:50-08:00",
+  "updatedAt": "2026-12-06T08:55:23-08:00",
   "status": "success",
-  "gameCount": 81,
+  "gameCount": 80,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 104,
-    "productPages": 141,
+    "candidateCount": 103,
+    "productPages": 140,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "UB0874-PPSA31608_00-0733548018947982",
-      "id": "UB0874-PPSA31608_00-0733548018947982",
-      "conceptId": "10016017",
-      "region": "us",
-      "title": "Guns of Eschaton",
-      "edition": "Pay to Lose Edition",
-      "publisher": "4Divinity Pte Ltd",
-      "platform": "ps5",
-      "releaseDateRaw": "12/6/2026",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-06",
-      "releaseAt": "2026-12-06T05:00:00+00:00",
-      "price": 59.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": {
-        "scope": "member",
-        "price": 53.99,
-        "originalPrice": 59.99,
-        "discountPercent": 10.0,
-        "startsAt": null,
-        "endsAt": "2026-12-08T05:00:00.000Z",
-        "endsAtRaw": "2026-12-08T05:00:00.000Z"
-      },
-      "url": "https://store.playstation.com/en-us/product/UB0874-PPSA31608_00-0733548018947982",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2313/fecfbb7b3b497de369759658b86443c401d6b18317e9956d.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "UB0874-PPSA31608_00-0733548018947982",
-          "id": "UB0874-PPSA31608_00-0733548018947982",
-          "title": "Guns of Eschaton",
-          "edition": "Pay to Lose Edition",
-          "url": "https://store.playstation.com/en-us/product/UB0874-PPSA31608_00-0733548018947982",
-          "price": 59.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": {
-            "scope": "member",
-            "price": 53.99,
-            "originalPrice": 59.99,
-            "discountPercent": 10.0,
-            "startsAt": null,
-            "endsAt": "2026-12-08T05:00:00.000Z",
-            "endsAtRaw": "2026-12-08T05:00:00.000Z"
-          }
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2313/0fb1ecf0baaf6d9a78fbdc52b5bac33d8771d0d667f54c70.png?w=160&thumb=false"
-    },
     {
       "key": "JP0106-PPSA25406_00-AOT3DLCDDX000001",
       "id": "JP0106-PPSA25406_00-AOT3DLCDDX000001",
@@ -112,7 +61,7 @@
       "edition": null,
       "publisher": "SOUZA E COSTA DESENVOLVIMENTO DE SISTEMAS LTDA",
       "platform": "ps5",
-      "releaseDateRaw": "12/7/2026 12:00 AM UTC",
+      "releaseDateRaw": "2026-12-07",
       "datePrecision": "day",
       "releaseDate": "2026-12-07",
       "releaseAt": "2026-12-07T00:00:00+00:00",
