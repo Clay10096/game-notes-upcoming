@@ -5,53 +5,18 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-12-06T06:40:01+08:00",
+  "updatedAt": "2026-12-07T06:42:23+08:00",
   "status": "success",
-  "gameCount": 48,
+  "gameCount": 47,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/zh-hant-hk/category/3bf499d7-7acf-4931-97dd-2667494ee2c9/1",
-    "candidateCount": 60,
-    "productPages": 60,
+    "candidateCount": 59,
+    "productPages": 59,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "JP0106-PPSA25406_00-AOT3DLCDDX000001",
-      "id": "JP0106-PPSA25406_00-AOT3DLCDDX000001",
-      "conceptId": "10012189",
-      "region": "hk",
-      "title": "進擊的巨人３ 數位豪華版 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
-      "edition": "數位豪華版",
-      "publisher": "KOEI TECMO GAMES CO., LTD.",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-06",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-06",
-      "releaseAt": "2026-12-06T16:00:00+00:00",
-      "price": 708.0,
-      "originalPrice": null,
-      "currency": "HKD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/zh-hant-hk/product/JP0106-PPSA25406_00-AOT3DLCDDX000001",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2108/66456dfa374f86a989c9a72d39ffe19f66b516849c682f33.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "JP0106-PPSA25406_00-AOT3DLCDDX000001",
-          "id": "JP0106-PPSA25406_00-AOT3DLCDDX000001",
-          "title": "進擊的巨人３ 數位豪華版 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
-          "edition": "數位豪華版",
-          "url": "https://store.playstation.com/zh-hant-hk/product/JP0106-PPSA25406_00-AOT3DLCDDX000001",
-          "price": 708.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2108/985131c0d1a0a04bca901fd3c98b2d9b13f0e61ea309ce62.jpg?w=160&thumb=false"
-    },
     {
       "key": "UB0874-PPSA31608_00-0159496427397455",
       "id": "UB0874-PPSA31608_00-0159496427397455",
