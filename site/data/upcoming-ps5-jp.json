@@ -5,104 +5,18 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-06T07:16:39+09:00",
+  "updatedAt": "2026-12-07T07:21:51+09:00",
   "status": "success",
-  "gameCount": 46,
+  "gameCount": 44,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/ja-jp/category/0c9f6f09-d84c-433e-9acd-d7e222eef034/1",
-    "candidateCount": 57,
-    "productPages": 57,
+    "candidateCount": 55,
+    "productPages": 55,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "UB0874-PPSA31608_00-0159496427397455",
-      "id": "UB0874-PPSA31608_00-0159496427397455",
-      "conceptId": "10016017",
-      "region": "jp",
-      "title": "Guns of Eschaton",
-      "edition": "Standard Edition",
-      "publisher": "4Divinity Pte Ltd",
-      "platform": "ps5",
-      "releaseDateRaw": "2026/12/7",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-07",
-      "releaseAt": "2026-12-07T15:00:00+00:00",
-      "price": 4950.0,
-      "originalPrice": null,
-      "currency": "JPY",
-      "offer": null,
-      "memberOffer": {
-        "scope": "member",
-        "price": 4455.0,
-        "originalPrice": 4950.0,
-        "discountPercent": 10.0,
-        "startsAt": null,
-        "endsAt": "2026-12-07T15:00:00.000Z",
-        "endsAtRaw": "2026-12-07T15:00:00.000Z"
-      },
-      "url": "https://store.playstation.com/ja-jp/product/UB0874-PPSA31608_00-0159496427397455",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/0114/b1ac4a232ee4c4c2669ae0e025d87f14140a3177ea3157a9.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "UB0874-PPSA31608_00-0159496427397455",
-          "id": "UB0874-PPSA31608_00-0159496427397455",
-          "title": "Guns of Eschaton",
-          "edition": "Standard Edition",
-          "url": "https://store.playstation.com/ja-jp/product/UB0874-PPSA31608_00-0159496427397455",
-          "price": 4950.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": {
-            "scope": "member",
-            "price": 4455.0,
-            "originalPrice": 4950.0,
-            "discountPercent": 10.0,
-            "startsAt": null,
-            "endsAt": "2026-12-07T15:00:00.000Z",
-            "endsAtRaw": "2026-12-07T15:00:00.000Z"
-          }
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2313/d60b4125e0ac3b4d609104010245e800c94ca20e52dfff0e.png?w=160&thumb=false"
-    },
-    {
-      "key": "EP6665-PPSA28864_00-EOM00DELUXE00001",
-      "id": "EP6665-PPSA28864_00-EOM00DELUXE00001",
-      "conceptId": "10014408",
-      "region": "jp",
-      "title": "エッジ オブ メモリーズ - デジタルデラックスエディション",
-      "edition": "デジタルデラックスエディション",
-      "publisher": "株式会社3goo",
-      "platform": "ps5",
-      "releaseDateRaw": "2026/12/7",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-07",
-      "releaseAt": "2026-12-07T15:00:00+00:00",
-      "price": 5940.0,
-      "originalPrice": null,
-      "currency": "JPY",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/ja-jp/product/EP6665-PPSA28864_00-EOM00DELUXE00001",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1204/c4f2e7aba42675a3fd6c5fcb9cafe74796f0c3657d6da41b.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "EP6665-PPSA28864_00-EOM00DELUXE00001",
-          "id": "EP6665-PPSA28864_00-EOM00DELUXE00001",
-          "title": "エッジ オブ メモリーズ - デジタルデラックスエディション",
-          "edition": "デジタルデラックスエディション",
-          "url": "https://store.playstation.com/ja-jp/product/EP6665-PPSA28864_00-EOM00DELUXE00001",
-          "price": 5940.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1204/23f54aa8a15bbe1dd16bdee53d3ebeb922fd6ca9c8dac5d0.jpg?w=160&thumb=false"
-    },
     {
       "key": "EP6665-PPSA28864_00-EOM0000000000000",
       "id": "EP6665-PPSA28864_00-EOM0000000000000",
