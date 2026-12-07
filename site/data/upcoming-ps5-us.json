@@ -5,88 +5,18 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-06T08:55:23-08:00",
+  "updatedAt": "2026-12-07T13:34:17-08:00",
   "status": "success",
-  "gameCount": 80,
+  "gameCount": 82,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 103,
-    "productPages": 140,
+    "candidateCount": 110,
+    "productPages": 147,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "JP0106-PPSA25406_00-AOT3DLCDDX000001",
-      "id": "JP0106-PPSA25406_00-AOT3DLCDDX000001",
-      "conceptId": "10012189",
-      "region": "us",
-      "title": "Attack on Titan 3 Digital Deluxe Edition",
-      "edition": "Digital Deluxe Edition",
-      "publisher": "KOEI TECMO America",
-      "platform": "ps5",
-      "releaseDateRaw": "12/7/2026",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-07",
-      "releaseAt": "2026-12-07T05:00:00+00:00",
-      "price": 89.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/product/JP0106-PPSA25406_00-AOT3DLCDDX000001",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2108/e40ba6d077e22e218bf57333d0572c7711178155b67eccad.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "JP0106-PPSA25406_00-AOT3DLCDDX000001",
-          "id": "JP0106-PPSA25406_00-AOT3DLCDDX000001",
-          "title": "Attack on Titan 3 Digital Deluxe Edition",
-          "edition": "Digital Deluxe Edition",
-          "url": "https://store.playstation.com/en-us/product/JP0106-PPSA25406_00-AOT3DLCDDX000001",
-          "price": 89.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2108/985131c0d1a0a04bca901fd3c98b2d9b13f0e61ea309ce62.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "9d56d74c954bdf2b54b0",
-      "id": null,
-      "conceptId": "10021273",
-      "region": "us",
-      "title": "Troll Slayer",
-      "edition": null,
-      "publisher": "SOUZA E COSTA DESENVOLVIMENTO DE SISTEMAS LTDA",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-07",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-07",
-      "releaseAt": "2026-12-07T00:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10021273",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2623/409c4cbf169cfd34168ef665376245f5e7c056a95643b3f7.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "9d56d74c954bdf2b54b0",
-          "id": null,
-          "title": "Troll Slayer",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10021273",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2700/fe0ec10614d36e136e5656c3cd5ed9ae3dafd29b02330a37.png?w=160&thumb=false"
-    },
     {
       "key": "b5903dead07eb026e52c",
       "id": null,
@@ -96,7 +26,7 @@
       "edition": null,
       "publisher": "Digital Pajamas LLC",
       "platform": "ps5",
-      "releaseDateRaw": "12/8/2026 05:00 PM UTC",
+      "releaseDateRaw": "2026-12-08",
       "datePrecision": "day",
       "releaseDate": "2026-12-08",
       "releaseAt": "2026-12-08T17:00:00+00:00",
@@ -182,7 +112,7 @@
       "edition": null,
       "publisher": "Finite Reflection Studios, LLC",
       "platform": "ps5",
-      "releaseDateRaw": "12/8/2026 05:00 AM UTC",
+      "releaseDateRaw": "2026-12-08",
       "datePrecision": "day",
       "releaseDate": "2026-12-08",
       "releaseAt": "2026-12-08T05:00:00+00:00",
@@ -417,6 +347,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2212/bd0f8427c7aa3647e318ee44d29317756bd7bd0a9a846bee.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "8a3016e0385026967ddc",
+      "id": null,
+      "conceptId": "10009235",
+      "region": "us",
+      "title": "Boxing Underdog",
+      "edition": null,
+      "publisher": "Damian Boczek - Gawliczek",
+      "platform": "ps5",
+      "releaseDateRaw": "12/10/2026 05:00 PM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-10",
+      "releaseAt": "2026-12-10T17:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10009235",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2512/b5d353dd14cfaaa4f4cce05724f6066c089914228789a46e.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "8a3016e0385026967ddc",
+          "id": null,
+          "title": "Boxing Underdog",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10009235",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2512/9200461e3c7a0012d543bcd17e4e03c5f3c7bb58767a5a2e.png?w=160&thumb=false"
     },
     {
       "key": "f62815abfbdf9f1b1223",
@@ -663,7 +628,7 @@
       "offer": null,
       "memberOffer": null,
       "url": "https://store.playstation.com/en-us/concept/10015692",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/3111/c1608524be38c7152fde18af142214c7d478f938533cf961.png?w=160&thumb=false",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0304/f1f467d60f49826816aaca7d0f4bc50c226db50c8e71953b.png?w=160&thumb=false",
       "versions": [
         {
           "key": "c88b886bd251b77b00ba",
@@ -677,7 +642,7 @@
           "memberOffer": null
         }
       ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/3111/261c363b196c716a99ed652ee806b894ab75e4c398452fb6.png?w=160&thumb=false"
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0304/2818eadf98651e33d63c8d9590a7f060a5cb3b5712c362e5.png?w=160&thumb=false"
     },
     {
       "key": "4d91990414e993902005",
@@ -1111,6 +1076,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2303/bd11fd157a51a1e2bfa15ff04791b13ff19f7f3e8c42859b.png?w=160&thumb=false"
     },
     {
+      "key": "eb2bd84028fe6d26a2d4",
+      "id": null,
+      "conceptId": "10005291",
+      "region": "us",
+      "title": "TankRat",
+      "edition": null,
+      "publisher": "Kepler Interactive Limited",
+      "platform": "ps5",
+      "releaseDateRaw": "1/15/2027 05:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-15",
+      "releaseAt": "2027-01-15T05:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10005291",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1111/35da8eaa404f234cf2b5277cb27bd0789b249ce4863547e5.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "eb2bd84028fe6d26a2d4",
+          "id": null,
+          "title": "TankRat",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10005291",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1111/78940817e3230ac0f0852c7b78f9d108cca1c5ce40645e2d.jpg?w=160&thumb=false"
+    },
+    {
       "key": "EP4389-PPSA18023_00-TITANQUEST02GAME",
       "id": "EP4389-PPSA18023_00-TITANQUEST02GAME",
       "conceptId": "10009012",
@@ -1241,6 +1241,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0909/0f9a9d695edc2b7a96c3b0812789059337816c841e18004c.png?w=160&thumb=false"
+    },
+    {
+      "key": "026da64c3aa1e483ad42",
+      "id": null,
+      "conceptId": "10019622",
+      "region": "us",
+      "title": "Nitro Kid",
+      "edition": null,
+      "publisher": "tinyBuild GAMES",
+      "platform": "ps5",
+      "releaseDateRaw": "1/19/2027 06:00 PM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-19",
+      "releaseAt": "2027-01-19T18:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10019622",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1817/b1c3455a49be2550f249a88e8ebc23186115a53986e16583.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "026da64c3aa1e483ad42",
+          "id": null,
+          "title": "Nitro Kid",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10019622",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1817/fb018b5373e2a0f71a9ad81122ba99d9cd330342daeea6c7.png?w=160&thumb=false"
     },
     {
       "key": "5c8d4c95244759a50693",
@@ -1397,6 +1432,57 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1616/098f24a2047a6a15d042b55fbcd7cde9f9c3d1f29e041c28.png?w=160&thumb=false"
+    },
+    {
+      "key": "UB1249-PPSA39919_00-0391440346325945",
+      "id": "UB1249-PPSA39919_00-0391440346325945",
+      "conceptId": "10015331",
+      "region": "us",
+      "title": "Heidi's Legacy : Mountains Calling",
+      "edition": null,
+      "publisher": "Humble Reeds SARL",
+      "platform": "ps5",
+      "releaseDateRaw": "1/21/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-21",
+      "releaseAt": "2027-01-21T05:00:00+00:00",
+      "price": 16.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": {
+        "scope": "member",
+        "price": 15.29,
+        "originalPrice": 16.99,
+        "discountPercent": 10.0,
+        "startsAt": null,
+        "endsAt": "2027-01-21T05:00:00.000Z",
+        "endsAtRaw": "2027-01-21T05:00:00.000Z"
+      },
+      "url": "https://store.playstation.com/en-us/product/UB1249-PPSA39919_00-0391440346325945",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0213/03e1c4f543d55c6731e069aba76ea15d1ed3637da40d6351.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UB1249-PPSA39919_00-0391440346325945",
+          "id": "UB1249-PPSA39919_00-0391440346325945",
+          "title": "Heidi's Legacy : Mountains Calling",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/product/UB1249-PPSA39919_00-0391440346325945",
+          "price": 16.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 15.29,
+            "originalPrice": 16.99,
+            "discountPercent": 10.0,
+            "startsAt": null,
+            "endsAt": "2027-01-21T05:00:00.000Z",
+            "endsAtRaw": "2027-01-21T05:00:00.000Z"
+          }
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0213/6ea3f4775740fe8b581d38f81680221f5ec99c37be78ec49.png?w=160&thumb=false"
     },
     {
       "key": "JP5784-PPSA34054_00-WANDERINGSWORD00",
@@ -2877,7 +2963,7 @@
       "region": "us",
       "title": "LightSup!",
       "edition": null,
-      "publisher": "RED DUNES GAMES - SOLE PROPRIETORSHIP L.L.C.",
+      "publisher": "Red Dunes Games",
       "platform": "ps5",
       "releaseDateRaw": null,
       "datePrecision": "tbd",
@@ -3017,7 +3103,7 @@
       "region": "us",
       "title": "Zozo and the Lost Dreams",
       "edition": null,
-      "publisher": "RED DUNES GAMES - SOLE PROPRIETORSHIP L.L.C.",
+      "publisher": "Red Dunes Games",
       "platform": "ps5",
       "releaseDateRaw": "2027",
       "datePrecision": "year",
