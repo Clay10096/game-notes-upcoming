@@ -5,51 +5,17 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-07T07:20:51+09:00",
+  "updatedAt": "2026-12-08T13:16:32+09:00",
   "status": "success",
   "gameCount": 83,
   "source": {
     "name": "Nintendo JP official Switch 2 search",
     "url": "https://www.nintendo.com/jp/games/switch2/index.html",
-    "candidateCount": 1028,
+    "candidateCount": 1029,
     "coverage": "official-search",
     "notes": []
   },
   "games": [
-    {
-      "key": "70010000128617",
-      "id": "70010000128617",
-      "conceptId": null,
-      "region": "jp",
-      "title": "Coral Island",
-      "edition": null,
-      "publisher": "Balor Games",
-      "platform": "switch2",
-      "releaseDateRaw": "2026.12.8",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-08",
-      "releaseAt": null,
-      "price": 2970.0,
-      "originalPrice": null,
-      "currency": "JPY",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store-jp.nintendo.com/item/software/D70010000128617",
-      "image": "https://img-eshop.cdn.nintendo.net/i/0cc2a124aebdd8784ddf5b07df1134641daa3f9cdc2f9f27fff68f7aaa81c8dc.jpg",
-      "versions": [
-        {
-          "key": "70010000128617",
-          "id": "70010000128617",
-          "title": "Coral Island",
-          "edition": null,
-          "url": "https://store-jp.nintendo.com/item/software/D70010000128617",
-          "price": 2970.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ]
-    },
     {
       "key": "70010000126737",
       "id": "70010000126737",
@@ -563,6 +529,40 @@
           "edition": null,
           "url": "https://store-jp.nintendo.com/item/software/D70010000142324",
           "price": 2800.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "05dff20d152ba5d0f203",
+      "id": null,
+      "conceptId": null,
+      "region": "jp",
+      "title": "めっちゃカメレオン",
+      "edition": null,
+      "publisher": "LEMORION",
+      "platform": "switch2",
+      "releaseDateRaw": "2026.12.17",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-17",
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/jp/games/switch2/index.html",
+      "image": null,
+      "versions": [
+        {
+          "key": "05dff20d152ba5d0f203",
+          "id": null,
+          "title": "めっちゃカメレオン",
+          "edition": null,
+          "url": "https://www.nintendo.com/jp/games/switch2/index.html",
+          "price": null,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null

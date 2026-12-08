@@ -5,14 +5,14 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-07T07:21:51+09:00",
+  "updatedAt": "2026-12-08T13:17:35+09:00",
   "status": "success",
-  "gameCount": 44,
+  "gameCount": 46,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/ja-jp/category/0c9f6f09-d84c-433e-9acd-d7e222eef034/1",
-    "candidateCount": 55,
-    "productPages": 55,
+    "candidateCount": 57,
+    "productPages": 57,
     "coverage": "official-category",
     "notes": []
   },
@@ -290,6 +290,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0412/5a825a5d01d67f82329a868e9583f6aa20a8698946e2018a.jpg?w=160&thumb=false"
     },
     {
+      "key": "HP7588-PPSA18051_00-0779737801174498",
+      "id": "HP7588-PPSA18051_00-0779737801174498",
+      "conceptId": "10009022",
+      "region": "jp",
+      "title": "『無限大ANANTA』 (F2P) PlayStation®　プレオーダー特典パック",
+      "edition": null,
+      "publisher": "NETEASE INTERACTIVE ENTERTAINMENT PTE.LTD",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/1/15",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-15",
+      "releaseAt": "2027-01-15T02:00:00+00:00",
+      "price": 1580.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/HP7588-PPSA18051_00-0779737801174498",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1914/db32c7959cc24662b9ee6eaf1661ff7030f9c62da664797c.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "HP7588-PPSA18051_00-0779737801174498",
+          "id": "HP7588-PPSA18051_00-0779737801174498",
+          "title": "『無限大ANANTA』 (F2P) PlayStation®　プレオーダー特典パック",
+          "edition": null,
+          "url": "https://store.playstation.com/ja-jp/product/HP7588-PPSA18051_00-0779737801174498",
+          "price": 1580.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1914/925479e227aa78d46d98b221865570b669cd067cfbf6dc7c.jpg?w=160&thumb=false"
+    },
+    {
       "key": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
       "id": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
       "conceptId": "10017362",
@@ -409,6 +444,57 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0703/e48356ebb027c5037e174e2211dfee8b2d8f26dae2fd4035.png?w=160&thumb=false"
+    },
+    {
+      "key": "UB1249-PPSA39919_00-0391440346325945",
+      "id": "UB1249-PPSA39919_00-0391440346325945",
+      "conceptId": "10015331",
+      "region": "jp",
+      "title": "ハイジがくれたものー大自然アルプスに暮らす",
+      "edition": null,
+      "publisher": "Humble Reeds SARL",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/1/20",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-20",
+      "releaseAt": "2027-01-20T15:00:00+00:00",
+      "price": 1760.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": {
+        "scope": "member",
+        "price": 1584.0,
+        "originalPrice": 1760.0,
+        "discountPercent": 10.0,
+        "startsAt": null,
+        "endsAt": "2027-01-20T15:00:00.000Z",
+        "endsAtRaw": "2027-01-20T15:00:00.000Z"
+      },
+      "url": "https://store.playstation.com/ja-jp/product/UB1249-PPSA39919_00-0391440346325945",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2407/9d8dab1ecc82abad14b04883d82e8cd989f69cad479b0589.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UB1249-PPSA39919_00-0391440346325945",
+          "id": "UB1249-PPSA39919_00-0391440346325945",
+          "title": "ハイジがくれたものー大自然アルプスに暮らす",
+          "edition": null,
+          "url": "https://store.playstation.com/ja-jp/product/UB1249-PPSA39919_00-0391440346325945",
+          "price": 1760.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 1584.0,
+            "originalPrice": 1760.0,
+            "discountPercent": 10.0,
+            "startsAt": null,
+            "endsAt": "2027-01-20T15:00:00.000Z",
+            "endsAtRaw": "2027-01-20T15:00:00.000Z"
+          }
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0213/6ea3f4775740fe8b581d38f81680221f5ec99c37be78ec49.png?w=160&thumb=false"
     },
     {
       "key": "JP3575-PPSA38559_00-0050030774376435",
