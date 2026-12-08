@@ -5,69 +5,18 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-12-07T06:42:23+08:00",
+  "updatedAt": "2026-12-08T12:53:07+08:00",
   "status": "success",
-  "gameCount": 47,
+  "gameCount": 48,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/zh-hant-hk/category/3bf499d7-7acf-4931-97dd-2667494ee2c9/1",
-    "candidateCount": 59,
-    "productPages": 59,
+    "candidateCount": 60,
+    "productPages": 60,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "UB0874-PPSA31608_00-0159496427397455",
-      "id": "UB0874-PPSA31608_00-0159496427397455",
-      "conceptId": "10016017",
-      "region": "hk",
-      "title": "Guns of Eschaton (簡體中文, 韓文, 英文, 繁體中文, 日文)",
-      "edition": "Standard Edition",
-      "publisher": "4Divinity Pte Ltd",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-07",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-07",
-      "releaseAt": "2026-12-07T16:00:00+00:00",
-      "price": 199.0,
-      "originalPrice": null,
-      "currency": "HKD",
-      "offer": null,
-      "memberOffer": {
-        "scope": "member",
-        "price": 179.1,
-        "originalPrice": 199.0,
-        "discountPercent": 10.0,
-        "startsAt": null,
-        "endsAt": "2026-12-07T16:00:00.000Z",
-        "endsAtRaw": "2026-12-07T16:00:00.000Z"
-      },
-      "url": "https://store.playstation.com/zh-hant-hk/product/UB0874-PPSA31608_00-0159496427397455",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/0114/b1ac4a232ee4c4c2669ae0e025d87f14140a3177ea3157a9.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "UB0874-PPSA31608_00-0159496427397455",
-          "id": "UB0874-PPSA31608_00-0159496427397455",
-          "title": "Guns of Eschaton (簡體中文, 韓文, 英文, 繁體中文, 日文)",
-          "edition": "Standard Edition",
-          "url": "https://store.playstation.com/zh-hant-hk/product/UB0874-PPSA31608_00-0159496427397455",
-          "price": 199.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": {
-            "scope": "member",
-            "price": 179.1,
-            "originalPrice": 199.0,
-            "discountPercent": 10.0,
-            "startsAt": null,
-            "endsAt": "2026-12-07T16:00:00.000Z",
-            "endsAtRaw": "2026-12-07T16:00:00.000Z"
-          }
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2313/d60b4125e0ac3b4d609104010245e800c94ca20e52dfff0e.png?w=160&thumb=false"
-    },
     {
       "key": "JP0106-PPSA25406_00-APP052554D424C45",
       "id": "JP0106-PPSA25406_00-APP052554D424C45",
@@ -282,6 +231,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0412/5a825a5d01d67f82329a868e9583f6aa20a8698946e2018a.jpg?w=160&thumb=false"
     },
     {
+      "key": "HP7588-PPSA18051_00-0779737801174498",
+      "id": "HP7588-PPSA18051_00-0779737801174498",
+      "conceptId": "10009022",
+      "region": "hk",
+      "title": "《無限大》 (F2P) PlayStation®預購補給包 (中日英韓文版)",
+      "edition": null,
+      "publisher": "NETEASE INTERACTIVE ENTERTAINMENT PTE.LTD",
+      "platform": "ps5",
+      "releaseDateRaw": "2027-01-15",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-15",
+      "releaseAt": "2027-01-15T02:00:00+00:00",
+      "price": 84.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/zh-hant-hk/product/HP7588-PPSA18051_00-0779737801174498",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1914/db32c7959cc24662b9ee6eaf1661ff7030f9c62da664797c.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "HP7588-PPSA18051_00-0779737801174498",
+          "id": "HP7588-PPSA18051_00-0779737801174498",
+          "title": "《無限大》 (F2P) PlayStation®預購補給包 (中日英韓文版)",
+          "edition": null,
+          "url": "https://store.playstation.com/zh-hant-hk/product/HP7588-PPSA18051_00-0779737801174498",
+          "price": 84.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1914/925479e227aa78d46d98b221865570b669cd067cfbf6dc7c.jpg?w=160&thumb=false"
+    },
+    {
       "key": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
       "id": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
       "conceptId": "10017362",
@@ -366,6 +350,57 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0909/0f9a9d695edc2b7a96c3b0812789059337816c841e18004c.png?w=160&thumb=false"
+    },
+    {
+      "key": "UB1249-PPSA39919_00-0391440346325945",
+      "id": "UB1249-PPSA39919_00-0391440346325945",
+      "conceptId": "10015331",
+      "region": "hk",
+      "title": "海蒂的饋贈：大山在呼喚 (簡體中文, 英文, 繁體中文, 日文)",
+      "edition": null,
+      "publisher": "Humble Reeds SARL",
+      "platform": "ps5",
+      "releaseDateRaw": "2027-01-20",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-20",
+      "releaseAt": "2027-01-20T16:00:00+00:00",
+      "price": 108.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": {
+        "scope": "member",
+        "price": 97.2,
+        "originalPrice": 108.0,
+        "discountPercent": 10.0,
+        "startsAt": null,
+        "endsAt": "2027-01-20T16:00:00.000Z",
+        "endsAtRaw": "2027-01-20T16:00:00.000Z"
+      },
+      "url": "https://store.playstation.com/zh-hant-hk/product/UB1249-PPSA39919_00-0391440346325945",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2709/cf2a90a42a159b1c80035ff5e2f93de0b9e943746dde7f12.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UB1249-PPSA39919_00-0391440346325945",
+          "id": "UB1249-PPSA39919_00-0391440346325945",
+          "title": "海蒂的饋贈：大山在呼喚 (簡體中文, 英文, 繁體中文, 日文)",
+          "edition": null,
+          "url": "https://store.playstation.com/zh-hant-hk/product/UB1249-PPSA39919_00-0391440346325945",
+          "price": 108.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 97.2,
+            "originalPrice": 108.0,
+            "discountPercent": 10.0,
+            "startsAt": null,
+            "endsAt": "2027-01-20T16:00:00.000Z",
+            "endsAtRaw": "2027-01-20T16:00:00.000Z"
+          }
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0213/6ea3f4775740fe8b581d38f81680221f5ec99c37be78ec49.png?w=160&thumb=false"
     },
     {
       "key": "JP5784-PPSA34054_00-WANDERINGSWORD00",
