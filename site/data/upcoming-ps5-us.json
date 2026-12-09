@@ -5,7 +5,7 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-08T12:08:57-08:00",
+  "updatedAt": "2026-12-09T15:13:21-08:00",
   "status": "success",
   "gameCount": 80,
   "source": {
@@ -18,111 +18,6 @@
   },
   "games": [
     {
-      "key": "a7b53094a22bafa9e68f",
-      "id": null,
-      "conceptId": "10019757",
-      "region": "us",
-      "title": "Aeruta",
-      "edition": null,
-      "publisher": "GRAVITY GAME ARISE Co., Ltd.",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-09",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-09",
-      "releaseAt": "2026-12-09T15:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10019757",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1808/25c797dbcd8167fe7d181d7e27c6654d9546eb7ce4f89d6c.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "a7b53094a22bafa9e68f",
-          "id": null,
-          "title": "Aeruta",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10019757",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1808/abae72178175dfc487356cb476af1847a812c7d203408216.png?w=160&thumb=false"
-    },
-    {
-      "key": "JP0720-PPSA37037_00-LAYTONGAME000000",
-      "id": "JP0720-PPSA37037_00-LAYTONGAME000000",
-      "conceptId": "10019130",
-      "region": "us",
-      "title": "Professor Layton and the New World of Steam",
-      "edition": null,
-      "publisher": "LEVEL5 Inc.",
-      "platform": "ps5",
-      "releaseDateRaw": "12/9/2026",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-09",
-      "releaseAt": "2026-12-09T15:00:00+00:00",
-      "price": 64.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/product/JP0720-PPSA37037_00-LAYTONGAME000000",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2305/2e9da9f0706b773f16e4341520fd11cac3e6b6f84ce149ba.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "JP0720-PPSA37037_00-LAYTONGAME000000",
-          "id": "JP0720-PPSA37037_00-LAYTONGAME000000",
-          "title": "Professor Layton and the New World of Steam",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/product/JP0720-PPSA37037_00-LAYTONGAME000000",
-          "price": 64.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2805/26a68665020672abb329ab4a491d7f43d9c060c7e73479f2.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "c38dd9951e41dff8f62e",
-      "id": null,
-      "conceptId": "10020169",
-      "region": "us",
-      "title": "YAMIGATARI: FOR3ST",
-      "edition": null,
-      "publisher": "EastAsiaSoft",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-09",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-09",
-      "releaseAt": "2026-12-09T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10020169",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1516/742a18472ef3c2aaffdd8dd431ba85f3e8ba01b5de0a4941.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "c38dd9951e41dff8f62e",
-          "id": null,
-          "title": "YAMIGATARI: FOR3ST",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10020169",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1608/f07b02a04ba2c14447266c6ffe14fdaac9bb4f3df8f29349.png?w=160&thumb=false"
-    },
-    {
       "key": "75eea692eec161558f70",
       "id": null,
       "conceptId": "10017729",
@@ -131,7 +26,7 @@
       "edition": null,
       "publisher": "Witenovastudio OÜ",
       "platform": "ps5",
-      "releaseDateRaw": "12/10/2026 05:00 PM UTC",
+      "releaseDateRaw": "2026-12-10",
       "datePrecision": "day",
       "releaseDate": "2026-12-10",
       "releaseAt": "2026-12-10T17:00:00+00:00",
@@ -201,7 +96,7 @@
       "edition": null,
       "publisher": "SIA Hyper Reality",
       "platform": "ps5",
-      "releaseDateRaw": "12/10/2026 06:00 PM UTC",
+      "releaseDateRaw": "2026-12-10",
       "datePrecision": "day",
       "releaseDate": "2026-12-10",
       "releaseAt": "2026-12-10T18:00:00+00:00",
@@ -236,7 +131,7 @@
       "edition": null,
       "publisher": "Damian Boczek - Gawliczek",
       "platform": "ps5",
-      "releaseDateRaw": "12/10/2026 05:00 PM UTC",
+      "releaseDateRaw": "2026-12-10",
       "datePrecision": "day",
       "releaseDate": "2026-12-10",
       "releaseAt": "2026-12-10T17:00:00+00:00",
@@ -271,7 +166,7 @@
       "edition": null,
       "publisher": "ULTIMATE GAMES",
       "platform": "ps5",
-      "releaseDateRaw": "12/10/2026 03:00 PM UTC",
+      "releaseDateRaw": "2026-12-10",
       "datePrecision": "day",
       "releaseDate": "2026-12-10",
       "releaseAt": "2026-12-10T15:00:00+00:00",
@@ -306,7 +201,7 @@
       "edition": null,
       "publisher": "CFK Co., Ltd.",
       "platform": "ps5",
-      "releaseDateRaw": "12/10/2026 05:00 AM UTC",
+      "releaseDateRaw": "2026-12-10",
       "datePrecision": "day",
       "releaseDate": "2026-12-10",
       "releaseAt": "2026-12-10T05:00:00+00:00",
@@ -559,6 +454,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1818/de10e1ac60d96ee29e7a2e5fda6672d8a9ecef2e4fad9639.jpg?w=160&thumb=false"
     },
     {
+      "key": "5675716786cd241ba6c2",
+      "id": null,
+      "conceptId": "10019969",
+      "region": "us",
+      "title": "FlatOut 4: Total Insanity VR",
+      "edition": null,
+      "publisher": "Impact Reality, INC.",
+      "platform": "ps5",
+      "releaseDateRaw": "12/15/2026 11:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-15",
+      "releaseAt": "2026-12-15T11:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10019969",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0319/a3ef12c7478edce852110ad6bf9c6b4465020dea581ed063.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "5675716786cd241ba6c2",
+          "id": null,
+          "title": "FlatOut 4: Total Insanity VR",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10019969",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0522/8bdb846714b0c16007b2848d112df094c08609e8670e442e.png?w=160&thumb=false"
+    },
+    {
       "key": "4687bcee117097ed656a",
       "id": null,
       "conceptId": "10015249",
@@ -592,6 +522,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0312/dc88d6358c4104518f488bdc47772923858fdd209b9451f7.png?w=160&thumb=false"
+    },
+    {
+      "key": "a356b93f00f7e08333bf",
+      "id": null,
+      "conceptId": "10020840",
+      "region": "us",
+      "title": "Little YAYMEE! Village",
+      "edition": null,
+      "publisher": "Yaymee Games",
+      "platform": "ps5",
+      "releaseDateRaw": "12/15/2026 08:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-15",
+      "releaseAt": "2026-12-15T08:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10020840",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2419/3b51837c6d60dd77b2ce75fc5f8cd872da2cb31f2f52b360.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "a356b93f00f7e08333bf",
+          "id": null,
+          "title": "Little YAYMEE! Village",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10020840",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0719/abc7529f641ed7b056f8ea967053db12a536493843c5dcad.png?w=160&thumb=false"
     },
     {
       "key": "6798c8df66f5f0f0281b",
@@ -837,6 +802,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0522/2bb4ee7aee64ab25121dbd3b08a2f35ac4e4a8bb4c48b1d6.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "cd27423f0c27370a8199",
+      "id": null,
+      "conceptId": "10021338",
+      "region": "us",
+      "title": "Is Simon There?",
+      "edition": null,
+      "publisher": "ULTIMATE GAMES",
+      "platform": "ps5",
+      "releaseDateRaw": "1/7/2027 03:00 PM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-07",
+      "releaseAt": "2027-01-07T15:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10021338",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0307/a8e9890e4d1504a17a8f243600b9b5b0044102a4d3335059.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "cd27423f0c27370a8199",
+          "id": null,
+          "title": "Is Simon There?",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10021338",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0307/9ab322641a2da7ddae0678e5a6ab29608c07ab1022380ae9.jpg?w=160&thumb=false"
     },
     {
       "key": "547e04f688740ec2cb1e",
@@ -1346,6 +1346,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1616/098f24a2047a6a15d042b55fbcd7cde9f9c3d1f29e041c28.png?w=160&thumb=false"
+    },
+    {
+      "key": "6ccce957c5b74e376268",
+      "id": null,
+      "conceptId": "10019002",
+      "region": "us",
+      "title": "Hark the Ghoul",
+      "edition": null,
+      "publisher": "Kwalee Ltd",
+      "platform": "ps5",
+      "releaseDateRaw": "1/21/2027 04:00 PM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-21",
+      "releaseAt": "2027-01-21T16:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10019002",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1916/8dd528b0fce1d2c9b4ee339e5db8dcf06c427f7b5f68c98e.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "6ccce957c5b74e376268",
+          "id": null,
+          "title": "Hark the Ghoul",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10019002",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1916/e9468109e44a511ef7f5439611ffa20a15b2e6202cb8edd9.jpg?w=160&thumb=false"
     },
     {
       "key": "UB1249-PPSA39919_00-0391440346325945",
@@ -2834,41 +2869,6 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0509/0ef230f42fc8f4e9f91e57c44df7a6710674e3cdede38727.png?w=160&thumb=false"
-    },
-    {
-      "key": "5675716786cd241ba6c2",
-      "id": null,
-      "conceptId": "10019969",
-      "region": "us",
-      "title": "FlatOut 4: Total Insanity VR",
-      "edition": null,
-      "publisher": "Impact Reality, INC.",
-      "platform": "ps5",
-      "releaseDateRaw": null,
-      "datePrecision": "tbd",
-      "releaseDate": null,
-      "releaseAt": null,
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10019969",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0319/a3ef12c7478edce852110ad6bf9c6b4465020dea581ed063.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "5675716786cd241ba6c2",
-          "id": null,
-          "title": "FlatOut 4: Total Insanity VR",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10019969",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0522/8bdb846714b0c16007b2848d112df094c08609e8670e442e.png?w=160&thumb=false"
     },
     {
       "key": "c19199dd888d432123aa",

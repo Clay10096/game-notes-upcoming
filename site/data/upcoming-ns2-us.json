@@ -5,9 +5,9 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-08T12:05:52-08:00",
+  "updatedAt": "2026-12-09T15:10:25-08:00",
   "status": "success",
-  "gameCount": 22,
+  "gameCount": 21,
   "source": {
     "name": "Nintendo US official Coming Soon page",
     "url": "https://www.nintendo.com/us/store/games/coming-soon/",
@@ -18,40 +18,6 @@
     ]
   },
   "games": [
-    {
-      "key": "70010000122503",
-      "id": "70010000122503",
-      "conceptId": null,
-      "region": "us",
-      "title": "Riders Republic",
-      "edition": "Standard Edition",
-      "publisher": "Ubisoft",
-      "platform": "switch2",
-      "releaseDateRaw": "2026-12-09T00:00:00.000Z",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-09",
-      "releaseAt": null,
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://www.nintendo.com/us/store/products/riders-republic-switch-2/",
-      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/https://atum-img-lp1.cdn.nintendo.net/i/c/4f5e056cf2a44731b5f1f55f309ff81a_1024",
-      "versions": [
-        {
-          "key": "70010000122503",
-          "id": "70010000122503",
-          "title": "Riders Republic",
-          "edition": "Standard Edition",
-          "url": "https://www.nintendo.com/us/store/products/riders-republic-switch-2/",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ]
-    },
     {
       "key": "70010000104377",
       "id": "70010000104377",
