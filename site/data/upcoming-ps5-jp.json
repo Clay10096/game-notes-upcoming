@@ -5,18 +5,53 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-10T14:39:56+09:00",
+  "updatedAt": "2026-12-11T18:15:02+09:00",
   "status": "success",
-  "gameCount": 43,
+  "gameCount": 53,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/ja-jp/category/0c9f6f09-d84c-433e-9acd-d7e222eef034/1",
-    "candidateCount": 55,
-    "productPages": 55,
+    "candidateCount": 69,
+    "productPages": 69,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
+    {
+      "key": "UB1822-PPSA33325_00-0451717124780584",
+      "id": "UB1822-PPSA33325_00-0451717124780584",
+      "conceptId": "10015692",
+      "region": "jp",
+      "title": "白銀の城",
+      "edition": "Silver Palace",
+      "publisher": "ELEMENTA GAMES PTE. LTD.",
+      "platform": "ps5",
+      "releaseDateRaw": "2026/12/14",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-14",
+      "releaseAt": "2026-12-14T03:00:00+00:00",
+      "price": 0.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/UB1822-PPSA33325_00-0451717124780584",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0304/c1a0a5884cc3035b01f37daa5480cc787c8f51be0139b4a6.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UB1822-PPSA33325_00-0451717124780584",
+          "id": "UB1822-PPSA33325_00-0451717124780584",
+          "title": "白銀の城",
+          "edition": "Silver Palace",
+          "url": "https://store.playstation.com/ja-jp/product/UB1822-PPSA33325_00-0451717124780584",
+          "price": 0.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0304/2818eadf98651e33d63c8d9590a7f060a5cb3b5712c362e5.png?w=160&thumb=false"
+    },
     {
       "key": "JP0365-PPSA34958_00-0812426474245999",
       "id": "JP0365-PPSA34958_00-0812426474245999",
@@ -1214,6 +1249,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1402/865add7325eabfef3e70d412b1eac0aacc7abdd3af835477.png?w=160&thumb=false"
     },
     {
+      "key": "EP4133-PPSA40382_00-CLUTCHPRMIUMEDIT",
+      "id": "EP4133-PPSA40382_00-CLUTCHPRMIUMEDIT",
+      "conceptId": "10019480",
+      "region": "jp",
+      "title": "CLUTCH - Premium Edition",
+      "edition": "PREMIUM EDITION",
+      "publisher": "Focus Entertainment",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/3/3",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-03",
+      "releaseAt": "2027-03-03T16:00:00+00:00",
+      "price": 15070.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/EP4133-PPSA40382_00-CLUTCHPRMIUMEDIT",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2714/44a2dc45e3a8ac227a24162b852d0345271e79538b4b2eff.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "EP4133-PPSA40382_00-CLUTCHPRMIUMEDIT",
+          "id": "EP4133-PPSA40382_00-CLUTCHPRMIUMEDIT",
+          "title": "CLUTCH - Premium Edition",
+          "edition": "PREMIUM EDITION",
+          "url": "https://store.playstation.com/ja-jp/product/EP4133-PPSA40382_00-CLUTCHPRMIUMEDIT",
+          "price": 15070.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1100/99626c0ca6783117723a18b533b735da840db2d99a4486f8.png?w=160&thumb=false"
+    },
+    {
       "key": "JP0106-PPSA34857_00-WOLONG2000000000",
       "id": "JP0106-PPSA34857_00-WOLONG2000000000",
       "conceptId": "10017860",
@@ -1304,6 +1374,52 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0706/0dd35da2b37e19229fbdebc45daa5f6f4046697bc9143cb8.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "EP4133-PPSA40382_00-CLUTCHGAME000000",
+      "id": "EP4133-PPSA40382_00-CLUTCHGAME000000",
+      "conceptId": "10019480",
+      "region": "jp",
+      "title": "CLUTCH",
+      "edition": "STANDARD EDITION",
+      "publisher": "Focus Entertainment",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/3/8",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-08",
+      "releaseAt": "2027-03-08T09:00:00+00:00",
+      "price": 9020.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/EP4133-PPSA40382_00-CLUTCHGAME000000",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2611/2bdf8343f1f1841be32ea2231c4b5535ba3ee5bf40959f0a.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "EP4133-PPSA40382_00-CLUTCHGAME000000",
+          "id": "EP4133-PPSA40382_00-CLUTCHGAME000000",
+          "title": "CLUTCH",
+          "edition": "STANDARD EDITION",
+          "url": "https://store.playstation.com/ja-jp/product/EP4133-PPSA40382_00-CLUTCHGAME000000",
+          "price": 9020.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        },
+        {
+          "key": "EP4133-PPSA40382_00-CLUTCHDELUXEEDIT",
+          "id": "EP4133-PPSA40382_00-CLUTCHDELUXEEDIT",
+          "title": "CLUTCH - Deluxe Edition",
+          "edition": "DELUXE EDITION",
+          "url": "https://store.playstation.com/ja-jp/product/EP4133-PPSA40382_00-CLUTCHDELUXEEDIT",
+          "price": 13530.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2611/4629211bb09571f9174881eff58b537202c913bafb7bed24.jpg?w=160&thumb=false"
     },
     {
       "key": "JP0106-PPSA35454_00-NOBU170000000000",
@@ -1500,6 +1616,111 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0802/67a3652ea181019030a4aeca189886a789f2bc3f4d94843d.png?w=160&thumb=false"
     },
     {
+      "key": "UP0002-PPSA26526_00-SPYROARBDELUXE00",
+      "id": "UP0002-PPSA26526_00-SPYROARBDELUXE00",
+      "conceptId": "10012907",
+      "region": "jp",
+      "title": "スパイロ: 遥かなる世界へ™ - デジタルデラックスエディション",
+      "edition": "Spyro™ デラックス",
+      "publisher": "Activision Publishing, Inc.",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/3/29",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-29",
+      "releaseAt": "2027-03-29T15:00:00+00:00",
+      "price": 8200.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/UP0002-PPSA26526_00-SPYROARBDELUXE00",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3023/19768c1ee950c717391180d7ea03a189486f851e538056d9.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP0002-PPSA26526_00-SPYROARBDELUXE00",
+          "id": "UP0002-PPSA26526_00-SPYROARBDELUXE00",
+          "title": "スパイロ: 遥かなる世界へ™ - デジタルデラックスエディション",
+          "edition": "Spyro™ デラックス",
+          "url": "https://store.playstation.com/ja-jp/product/UP0002-PPSA26526_00-SPYROARBDELUXE00",
+          "price": 8200.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3022/dde3664e980e4b7a86df3c101a44efa173a980beaa6f2293.png?w=160&thumb=false"
+    },
+    {
+      "key": "UP0002-PPSA26526_00-SPYRODELUXESRT00",
+      "id": "UP0002-PPSA26526_00-SPYRODELUXESRT00",
+      "conceptId": "10012907",
+      "region": "jp",
+      "title": "スパイロ™: レルム&リイグナイト バンドル - デラックス版",
+      "edition": "レルム&リイグナイト バンドル",
+      "publisher": "Activision Publishing, Inc.",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/3/29",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-29",
+      "releaseAt": "2027-03-29T15:00:00+00:00",
+      "price": 9600.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/UP0002-PPSA26526_00-SPYRODELUXESRT00",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0423/ab2e40fc23336716b9cb428a5f24ad2a719085229ce390a4.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP0002-PPSA26526_00-SPYRODELUXESRT00",
+          "id": "UP0002-PPSA26526_00-SPYRODELUXESRT00",
+          "title": "スパイロ™: レルム&リイグナイト バンドル - デラックス版",
+          "edition": "レルム&リイグナイト バンドル",
+          "url": "https://store.playstation.com/ja-jp/product/UP0002-PPSA26526_00-SPYRODELUXESRT00",
+          "price": 9600.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0818/27756d0721fb475167a221f7e0f7b415fdc9b4b709569cef.png?w=160&thumb=false"
+    },
+    {
+      "key": "UP0002-PPSA26526_00-SARBGAME00000001",
+      "id": "UP0002-PPSA26526_00-SARBGAME00000001",
+      "conceptId": "10012907",
+      "region": "jp",
+      "title": "スパイロ 遥かなる世界へ™",
+      "edition": "Spyro™ スタンダード",
+      "publisher": "Activision Publishing, Inc.",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/4/1",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-01",
+      "releaseAt": "2027-04-01T15:00:00+00:00",
+      "price": 7200.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/UP0002-PPSA26526_00-SARBGAME00000001",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/cc9b4e244f20ad9b30a9a30f6604014a932db79e9a1e7426.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP0002-PPSA26526_00-SARBGAME00000001",
+          "id": "UP0002-PPSA26526_00-SARBGAME00000001",
+          "title": "スパイロ 遥かなる世界へ™",
+          "edition": "Spyro™ スタンダード",
+          "url": "https://store.playstation.com/ja-jp/product/UP0002-PPSA26526_00-SARBGAME00000001",
+          "price": 7200.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/d11f6582546bcc7c90bab089935125383fcdcbd81ab3c175.png?w=160&thumb=false"
+    },
+    {
       "key": "JP0082-PPSA37329_00-0841710007780278",
       "id": "JP0082-PPSA37329_00-0841710007780278",
       "conceptId": "10018084",
@@ -1570,6 +1791,52 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0806/d6722a147cefc055bac2846bb7061e7853ebb955a9d851dd.png?w=160&thumb=false"
     },
     {
+      "key": "UP2037-PPSA27834_00-0502247007927604",
+      "id": "UP2037-PPSA27834_00-0502247007927604",
+      "conceptId": "10013615",
+      "region": "jp",
+      "title": "EXODUS",
+      "edition": "スタンダードエディション",
+      "publisher": "Wizards of the Coast LLC",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/4/7",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-07",
+      "releaseAt": "2027-04-07T16:00:00+00:00",
+      "price": 8910.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/UP2037-PPSA27834_00-0502247007927604",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202509/1717/5c6ce5c88fe36039520d6fff0a504916df6bd9cd99bd50a5.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP2037-PPSA27834_00-0502247007927604",
+          "id": "UP2037-PPSA27834_00-0502247007927604",
+          "title": "EXODUS",
+          "edition": "スタンダードエディション",
+          "url": "https://store.playstation.com/ja-jp/product/UP2037-PPSA27834_00-0502247007927604",
+          "price": 8910.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        },
+        {
+          "key": "UP2037-PPSA27834_00-0793341951622807",
+          "id": "UP2037-PPSA27834_00-0793341951622807",
+          "title": "EXODUS - デジタルデラックスエディション",
+          "edition": "デジタルデラックスエディション",
+          "url": "https://store.playstation.com/ja-jp/product/UP2037-PPSA27834_00-0793341951622807",
+          "price": 11220.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202509/1717/a86177d3e4c8253a4b11748acd8a8417e5b1a7f8d3505b45.png?w=160&thumb=false"
+    },
+    {
       "key": "JP0082-PPSA37329_00-0780452152443749",
       "id": "JP0082-PPSA37329_00-0780452152443749",
       "conceptId": "10018084",
@@ -1638,6 +1905,133 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0806/d6722a147cefc055bac2846bb7061e7853ebb955a9d851dd.png?w=160&thumb=false"
+    },
+    {
+      "key": "UP1018-PPSA27684_00-INJ3PREMIUM00000",
+      "id": "UP1018-PPSA27684_00-INJ3PREMIUM00000",
+      "conceptId": "10013591",
+      "region": "jp",
+      "title": "インジャスティス™ 3：プレミアムエディション",
+      "edition": "プレミアム・エディション",
+      "publisher": "ワーナー ブラザース ジャパン合同会社",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/4/21",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-21",
+      "releaseAt": "2027-04-21T15:00:00+00:00",
+      "price": 9680.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/UP1018-PPSA27684_00-INJ3PREMIUM00000",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/c9c6623187da0f5e1db9023cfa9df61e254966102671a6aa.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP1018-PPSA27684_00-INJ3PREMIUM00000",
+          "id": "UP1018-PPSA27684_00-INJ3PREMIUM00000",
+          "title": "インジャスティス™ 3：プレミアムエディション",
+          "edition": "プレミアム・エディション",
+          "url": "https://store.playstation.com/ja-jp/product/UP1018-PPSA27684_00-INJ3PREMIUM00000",
+          "price": 9680.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/3193ddaf4dfc960c31c2293dd84a839e29909ad1f7781a45.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "UP1018-PPSA27684_00-INJUSTICE3000000",
+      "id": "UP1018-PPSA27684_00-INJUSTICE3000000",
+      "conceptId": "10013591",
+      "region": "jp",
+      "title": "インジャスティス™ 3",
+      "edition": "スタンダード・エディション",
+      "publisher": "ワーナー ブラザース ジャパン合同会社",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/4/26",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-26",
+      "releaseAt": "2027-04-26T15:00:00+00:00",
+      "price": 7040.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/UP1018-PPSA27684_00-INJUSTICE3000000",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0518/b832bb102fbdb80de9389b39e5113a05ca3533eb3a96a06a.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP1018-PPSA27684_00-INJUSTICE3000000",
+          "id": "UP1018-PPSA27684_00-INJUSTICE3000000",
+          "title": "インジャスティス™ 3",
+          "edition": "スタンダード・エディション",
+          "url": "https://store.playstation.com/ja-jp/product/UP1018-PPSA27684_00-INJUSTICE3000000",
+          "price": 7040.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/88efcd9c4c85bf1dc4d9532ad243c65404668d1c8ac0fe90.png?w=160&thumb=false"
+    },
+    {
+      "key": "EP4321-PPSA25166_00-0253600544845400",
+      "id": "EP4321-PPSA25166_00-0253600544845400",
+      "conceptId": "10012069",
+      "region": "jp",
+      "title": "ロード オブ ザ フォールン II",
+      "edition": null,
+      "publisher": "CI GAMES",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/4/29",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-29",
+      "releaseAt": "2027-04-29T16:00:00+00:00",
+      "price": 7590.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/EP4321-PPSA25166_00-0253600544845400",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1016/ff873757fbfa87b5b431817fe02812b26a9d279dcedd7d3f.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "EP4321-PPSA25166_00-0253600544845400",
+          "id": "EP4321-PPSA25166_00-0253600544845400",
+          "title": "ロード オブ ザ フォールン II",
+          "edition": null,
+          "url": "https://store.playstation.com/ja-jp/product/EP4321-PPSA25166_00-0253600544845400",
+          "price": 7590.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        },
+        {
+          "key": "EP4321-PPSA25166_00-0302886020833745",
+          "id": "EP4321-PPSA25166_00-0302886020833745",
+          "title": "ロード オブ ザ フォールン II",
+          "edition": "デラックスエディション",
+          "url": "https://store.playstation.com/ja-jp/product/EP4321-PPSA25166_00-0302886020833745",
+          "price": 8910.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        },
+        {
+          "key": "EP4321-PPSA25166_00-0486860899669157",
+          "id": "EP4321-PPSA25166_00-0486860899669157",
+          "title": "ロード オブ ザ フォールン II",
+          "edition": "アルティメットエディション",
+          "url": "https://store.playstation.com/ja-jp/product/EP4321-PPSA25166_00-0486860899669157",
+          "price": 10230.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0917/b1acb9be5401017c8d0410d09e22de22f93b2c97fe85915d.png?w=160&thumb=false"
     },
     {
       "key": "JP4684-PPSA38728_00-0144158114478503",
