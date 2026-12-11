@@ -5,9 +5,9 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-09T15:10:25-08:00",
+  "updatedAt": "2026-12-10T17:14:13-08:00",
   "status": "success",
-  "gameCount": 21,
+  "gameCount": 19,
   "source": {
     "name": "Nintendo US official Coming Soon page",
     "url": "https://www.nintendo.com/us/store/games/coming-soon/",
@@ -18,74 +18,6 @@
     ]
   },
   "games": [
-    {
-      "key": "70010000104377",
-      "id": "70010000104377",
-      "conceptId": null,
-      "region": "us",
-      "title": "Attack on Titan 3",
-      "edition": "Standard Edition",
-      "publisher": "KOEI TECMO AMERICA",
-      "platform": "switch2",
-      "releaseDateRaw": "2026-12-10T00:00:00.000Z",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-10",
-      "releaseAt": null,
-      "price": 69.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://www.nintendo.com/us/store/products/attack-on-titan-3-switch-2/",
-      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000104377/4f0a9482e204b9482e3b1a8effc53a21e5a897e222f30d247ac3fae1ac7a89f1",
-      "versions": [
-        {
-          "key": "70010000104377",
-          "id": "70010000104377",
-          "title": "Attack on Titan 3",
-          "edition": "Standard Edition",
-          "url": "https://www.nintendo.com/us/store/products/attack-on-titan-3-switch-2/",
-          "price": 69.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ]
-    },
-    {
-      "key": "70010000140487",
-      "id": "70010000140487",
-      "conceptId": null,
-      "region": "us",
-      "title": "Sugardew Island - Nintendo Switch™ 2 Edition",
-      "edition": "Standard Edition",
-      "publisher": "Rokaplay",
-      "platform": "switch2",
-      "releaseDateRaw": "2026-12-10T00:00:00.000Z",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-10",
-      "releaseAt": null,
-      "price": 16.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://www.nintendo.com/us/store/products/sugardew-island-nintendo-switch-2-edition-switch-2/",
-      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000140487/637d823e88c67edd70ce505b2b8295c68aea2c9413d70f65b1326b78ee63c3b6",
-      "versions": [
-        {
-          "key": "70010000140487",
-          "id": "70010000140487",
-          "title": "Sugardew Island - Nintendo Switch™ 2 Edition",
-          "edition": "Standard Edition",
-          "url": "https://www.nintendo.com/us/store/products/sugardew-island-nintendo-switch-2-edition-switch-2/",
-          "price": 16.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ]
-    },
     {
       "key": "70010000139517",
       "id": "70010000139517",
@@ -269,7 +201,7 @@
       "datePrecision": "day",
       "releaseDate": "2027-01-28",
       "releaseAt": null,
-      "price": null,
+      "price": 24.99,
       "originalPrice": null,
       "currency": "USD",
       "offer": null,
@@ -283,7 +215,7 @@
           "title": "Witchbrook",
           "edition": "Standard Edition",
           "url": "https://www.nintendo.com/us/store/products/witchbrook-switch-2/",
-          "price": null,
+          "price": 24.99,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null

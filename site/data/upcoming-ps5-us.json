@@ -5,279 +5,18 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-09T15:13:21-08:00",
+  "updatedAt": "2026-12-10T17:16:57-08:00",
   "status": "success",
-  "gameCount": 80,
+  "gameCount": 82,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 109,
-    "productPages": 145,
+    "candidateCount": 104,
+    "productPages": 143,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "75eea692eec161558f70",
-      "id": null,
-      "conceptId": "10017729",
-      "region": "us",
-      "title": "Agent Skunk: Stink Ops",
-      "edition": null,
-      "publisher": "Witenovastudio OÜ",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-10",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-10",
-      "releaseAt": "2026-12-10T17:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10017729",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0813/b02f31baea6ae83dd1bf179f1937469950e9accf3ff807a5.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "75eea692eec161558f70",
-          "id": null,
-          "title": "Agent Skunk: Stink Ops",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10017729",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0813/39e0d9d539fc22d11a0447e169c62cba547b6adeb26eac22.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "JP0106-PPSA25406_00-APP052554D424C45",
-      "id": "JP0106-PPSA25406_00-APP052554D424C45",
-      "conceptId": "10012189",
-      "region": "us",
-      "title": "Attack on Titan 3",
-      "edition": "Standard Edition",
-      "publisher": "KOEI TECMO America",
-      "platform": "ps5",
-      "releaseDateRaw": "12/10/2026",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-10",
-      "releaseAt": "2026-12-10T05:00:00+00:00",
-      "price": 69.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/product/JP0106-PPSA25406_00-APP052554D424C45",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2102/1a6197668869fc9752da645b62416f5cf0b8db90cb70c4dd.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "JP0106-PPSA25406_00-APP052554D424C45",
-          "id": "JP0106-PPSA25406_00-APP052554D424C45",
-          "title": "Attack on Titan 3",
-          "edition": "Standard Edition",
-          "url": "https://store.playstation.com/en-us/product/JP0106-PPSA25406_00-APP052554D424C45",
-          "price": 69.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2108/985131c0d1a0a04bca901fd3c98b2d9b13f0e61ea309ce62.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "142105b857b6d1efd50b",
-      "id": null,
-      "conceptId": "10019892",
-      "region": "us",
-      "title": "Bad Inmate",
-      "edition": null,
-      "publisher": "SIA Hyper Reality",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-10",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-10",
-      "releaseAt": "2026-12-10T18:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10019892",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2212/4cef0d6f5eec1974b66e5b24d0029a7d64214ab74f32ea20.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "142105b857b6d1efd50b",
-          "id": null,
-          "title": "Bad Inmate",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10019892",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2212/bd0f8427c7aa3647e318ee44d29317756bd7bd0a9a846bee.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "8a3016e0385026967ddc",
-      "id": null,
-      "conceptId": "10009235",
-      "region": "us",
-      "title": "Boxing Underdog",
-      "edition": null,
-      "publisher": "Damian Boczek - Gawliczek",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-10",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-10",
-      "releaseAt": "2026-12-10T17:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10009235",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2512/b5d353dd14cfaaa4f4cce05724f6066c089914228789a46e.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "8a3016e0385026967ddc",
-          "id": null,
-          "title": "Boxing Underdog",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10009235",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2512/9200461e3c7a0012d543bcd17e4e03c5f3c7bb58767a5a2e.png?w=160&thumb=false"
-    },
-    {
-      "key": "f62815abfbdf9f1b1223",
-      "id": null,
-      "conceptId": "10020420",
-      "region": "us",
-      "title": "Plane Mechanic Simulator",
-      "edition": null,
-      "publisher": "ULTIMATE GAMES",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-10",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-10",
-      "releaseAt": "2026-12-10T15:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10020420",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/1710/ff759bf8a0d50074daf6a0653832ac87944fb6df2304ea2d.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "f62815abfbdf9f1b1223",
-          "id": null,
-          "title": "Plane Mechanic Simulator",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10020420",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202607/1710/5bb28da8c12ca57f25f1f9ed55c7f608bb95965217e8d166.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "46f65d5307e118a8e9d7",
-      "id": null,
-      "conceptId": "10019426",
-      "region": "us",
-      "title": "Shikhondo: Blue Pieta",
-      "edition": null,
-      "publisher": "CFK Co., Ltd.",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-10",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-10",
-      "releaseAt": "2026-12-10T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10019426",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1408/246ff5160e74f4a5abcde1d2f222e694fc08a1522ae4966a.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "46f65d5307e118a8e9d7",
-          "id": null,
-          "title": "Shikhondo: Blue Pieta",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10019426",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1408/eb228818d6105535457711ced4e7291567bc5b29b402b71a.jpg?w=160&thumb=false"
-    },
-    {
-      "key": "UB2417-PPSA37315_00-ROCTANESTAGETOUR",
-      "id": "UB2417-PPSA37315_00-ROCTANESTAGETOUR",
-      "conceptId": "10019110",
-      "region": "us",
-      "title": "Stage Tour",
-      "edition": null,
-      "publisher": "Redoctane Games LLC",
-      "platform": "ps5",
-      "releaseDateRaw": "12/10/2026",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-10",
-      "releaseAt": "2026-12-10T05:00:00+00:00",
-      "price": 39.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": {
-        "scope": "member",
-        "price": 35.99,
-        "originalPrice": 39.99,
-        "discountPercent": 10.0,
-        "startsAt": null,
-        "endsAt": "2026-12-10T05:00:00.000Z",
-        "endsAtRaw": "2026-12-10T05:00:00.000Z"
-      },
-      "url": "https://store.playstation.com/en-us/product/UB2417-PPSA37315_00-ROCTANESTAGETOUR",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1619/99ee34791b1a80fe6aec3009f72e776eb69930605e89b496.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "UB2417-PPSA37315_00-ROCTANESTAGETOUR",
-          "id": "UB2417-PPSA37315_00-ROCTANESTAGETOUR",
-          "title": "Stage Tour",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/product/UB2417-PPSA37315_00-ROCTANESTAGETOUR",
-          "price": 39.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": {
-            "scope": "member",
-            "price": 35.99,
-            "originalPrice": 39.99,
-            "discountPercent": 10.0,
-            "startsAt": null,
-            "endsAt": "2026-12-10T05:00:00.000Z",
-            "endsAtRaw": "2026-12-10T05:00:00.000Z"
-          }
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1914/e747e9cd0f70119b0504707fc32c51ad589b26db078b9513.jpg?w=160&thumb=false"
-    },
     {
       "key": "64b9c9a7b66227a8695e",
       "id": null,
@@ -287,7 +26,7 @@
       "edition": null,
       "publisher": "KEMCO",
       "platform": "ps5",
-      "releaseDateRaw": "12/11/2026 05:00 AM UTC",
+      "releaseDateRaw": "2026-12-11",
       "datePrecision": "day",
       "releaseDate": "2026-12-11",
       "releaseAt": "2026-12-11T05:00:00+00:00",
@@ -322,7 +61,7 @@
       "edition": null,
       "publisher": "PlayWay plc",
       "platform": "ps5",
-      "releaseDateRaw": "12/11/2026 08:00 PM UTC",
+      "releaseDateRaw": "2026-12-11",
       "datePrecision": "day",
       "releaseDate": "2026-12-11",
       "releaseAt": "2026-12-11T20:00:00+00:00",
@@ -594,6 +333,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202603/2711/9cb65710e38900a65aa40d45595c2f4e40a7681ed40a8f11.png?w=160&thumb=false"
     },
     {
+      "key": "b621a24c9b9dc46a571d",
+      "id": null,
+      "conceptId": "10021034",
+      "region": "us",
+      "title": "Haul Yeah!",
+      "edition": null,
+      "publisher": "Moonjump Pty Ltd",
+      "platform": "ps5",
+      "releaseDateRaw": "12/16/2026 05:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-16",
+      "releaseAt": "2026-12-16T05:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10021034",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1910/016e3f6fc0ab6a4cd03a964a35a148d983d5743fbd0a9f08.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "b621a24c9b9dc46a571d",
+          "id": null,
+          "title": "Haul Yeah!",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10021034",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1910/df37e63c466ffb5cbbcff9a22b5d679b0400c7a5f526c68e.png?w=160&thumb=false"
+    },
+    {
       "key": "fabb6f41ac9d4a739819",
       "id": null,
       "conceptId": "10020088",
@@ -839,6 +613,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0307/9ab322641a2da7ddae0678e5a6ab29608c07ab1022380ae9.jpg?w=160&thumb=false"
     },
     {
+      "key": "abee5a214103fb0b7c39",
+      "id": null,
+      "conceptId": "10021009",
+      "region": "us",
+      "title": "Meat Grinder: Hotdog Simulator",
+      "edition": null,
+      "publisher": "ULTIMATE GAMES",
+      "platform": "ps5",
+      "releaseDateRaw": "1/12/2027 03:00 PM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-12",
+      "releaseAt": "2027-01-12T15:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10021009",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2410/4f544fa6e9ef61e2fb2ba16cc6250f92d0733311c61e9f18.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "abee5a214103fb0b7c39",
+          "id": null,
+          "title": "Meat Grinder: Hotdog Simulator",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10021009",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2410/dedd276f213455f470ab8bce3450c4058fccdd4ca1f80376.jpg?w=160&thumb=false"
+    },
+    {
       "key": "547e04f688740ec2cb1e",
       "id": null,
       "conceptId": "10016943",
@@ -872,6 +681,52 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2321/0f8d965384859ca103e9b2a1947616545b9a89b617ce6726.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "UP4774-PPSA34562_00-0049520948592245",
+      "id": "UP4774-PPSA34562_00-0049520948592245",
+      "conceptId": "10016381",
+      "region": "us",
+      "title": "Danganronpa 2x2",
+      "edition": "PS5 STANDARD EDITION",
+      "publisher": "Spike Chunsoft, Inc.",
+      "platform": "ps5",
+      "releaseDateRaw": "1/14/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-14",
+      "releaseAt": "2027-01-14T08:00:00+00:00",
+      "price": 59.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/product/UP4774-PPSA34562_00-0049520948592245",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1209/73b9b2ce063b89d744e5a69b921d826bcd94a9b088184ac5.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP4774-PPSA34562_00-0049520948592245",
+          "id": "UP4774-PPSA34562_00-0049520948592245",
+          "title": "Danganronpa 2x2",
+          "edition": "PS5 STANDARD EDITION",
+          "url": "https://store.playstation.com/en-us/product/UP4774-PPSA34562_00-0049520948592245",
+          "price": 59.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        },
+        {
+          "key": "UP4774-PPSA34562_00-0211058682825208",
+          "id": "UP4774-PPSA34562_00-0211058682825208",
+          "title": "Danganronpa 2x2 Digital Deluxe Edition",
+          "edition": "Digital Deluxe Edition",
+          "url": "https://store.playstation.com/en-us/product/UP4774-PPSA34562_00-0211058682825208",
+          "price": 79.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1209/1a87f2f8557953108cc1e1a89e8e4e6d2dee7cb5b4a4ea2c.png?w=160&thumb=false"
     },
     {
       "key": "ce6b75f79d32f650631d",
@@ -1601,6 +1456,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1602/c4c4d256f806d60cd055e53405ad1ccdc4acd01185dc020c.png?w=160&thumb=false"
     },
     {
+      "key": "e2f296d24efa40cfd02d",
+      "id": null,
+      "conceptId": "10009805",
+      "region": "us",
+      "title": "Deadliest Catch: The Game",
+      "edition": null,
+      "publisher": "ULTIMATE GAMES",
+      "platform": "ps5",
+      "releaseDateRaw": "1/28/2027 03:00 PM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-28",
+      "releaseAt": "2027-01-28T15:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10009805",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202601/2112/56a9d1b26d1f5c667c2a82862493a3b63c0a9331bebad947.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "e2f296d24efa40cfd02d",
+          "id": null,
+          "title": "Deadliest Catch: The Game",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10009805",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202601/2112/08c4d07705fc5d85b0d8896c8bbf9a0ba6838f402809970a.jpg?w=160&thumb=false"
+    },
+    {
       "key": "UP1023-PPSA38730_00-DELUXEEDITION001",
       "id": "UP1023-PPSA38730_00-DELUXEEDITION001",
       "conceptId": "10019493",
@@ -2302,6 +2192,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1504/dd5cf919ceb9b4c2af10eb14816d9e00c792118c200cdd2a.png?w=160&thumb=false"
     },
     {
+      "key": "EP4133-PPSA40382_00-CLUTCHPRMIUMEDIT",
+      "id": "EP4133-PPSA40382_00-CLUTCHPRMIUMEDIT",
+      "conceptId": "10019480",
+      "region": "us",
+      "title": "CLUTCH - Premium Edition",
+      "edition": "PREMIUM EDITION",
+      "publisher": "Focus Entertainment",
+      "platform": "ps5",
+      "releaseDateRaw": "3/3/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-03",
+      "releaseAt": "2027-03-03T16:00:00+00:00",
+      "price": 99.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/product/EP4133-PPSA40382_00-CLUTCHPRMIUMEDIT",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2714/44a2dc45e3a8ac227a24162b852d0345271e79538b4b2eff.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "EP4133-PPSA40382_00-CLUTCHPRMIUMEDIT",
+          "id": "EP4133-PPSA40382_00-CLUTCHPRMIUMEDIT",
+          "title": "CLUTCH - Premium Edition",
+          "edition": "PREMIUM EDITION",
+          "url": "https://store.playstation.com/en-us/product/EP4133-PPSA40382_00-CLUTCHPRMIUMEDIT",
+          "price": 99.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1100/99626c0ca6783117723a18b533b735da840db2d99a4486f8.png?w=160&thumb=false"
+    },
+    {
       "key": "JP0106-PPSA34857_00-WOLONG2000000000",
       "id": "JP0106-PPSA34857_00-WOLONG2000000000",
       "conceptId": "10017860",
@@ -2394,6 +2319,52 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2502/84dce1a62f92c2df911d171b79a819defd8ec5e1d0b69f81.png?w=160&thumb=false"
     },
     {
+      "key": "EP4133-PPSA40382_00-CLUTCHGAME000000",
+      "id": "EP4133-PPSA40382_00-CLUTCHGAME000000",
+      "conceptId": "10019480",
+      "region": "us",
+      "title": "CLUTCH",
+      "edition": "STANDARD EDITION",
+      "publisher": "Focus Entertainment",
+      "platform": "ps5",
+      "releaseDateRaw": "3/8/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-08",
+      "releaseAt": "2027-03-08T09:00:00+00:00",
+      "price": 59.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/product/EP4133-PPSA40382_00-CLUTCHGAME000000",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2611/2bdf8343f1f1841be32ea2231c4b5535ba3ee5bf40959f0a.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "EP4133-PPSA40382_00-CLUTCHGAME000000",
+          "id": "EP4133-PPSA40382_00-CLUTCHGAME000000",
+          "title": "CLUTCH",
+          "edition": "STANDARD EDITION",
+          "url": "https://store.playstation.com/en-us/product/EP4133-PPSA40382_00-CLUTCHGAME000000",
+          "price": 59.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        },
+        {
+          "key": "EP4133-PPSA40382_00-CLUTCHDELUXEEDIT",
+          "id": "EP4133-PPSA40382_00-CLUTCHDELUXEEDIT",
+          "title": "CLUTCH - Deluxe Edition",
+          "edition": "DELUXE EDITION",
+          "url": "https://store.playstation.com/en-us/product/EP4133-PPSA40382_00-CLUTCHDELUXEEDIT",
+          "price": 89.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1100/6153e0ef3a360644edca7bdd0fdd148a1a396d2cd4804993.png?w=160&thumb=false"
+    },
+    {
       "key": "JP0106-PPSA39237_00-APPKUSURIYA00000",
       "id": "JP0106-PPSA39237_00-APPKUSURIYA00000",
       "conceptId": "10020445",
@@ -2438,6 +2409,52 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0802/67a3652ea181019030a4aeca189886a789f2bc3f4d94843d.png?w=160&thumb=false"
+    },
+    {
+      "key": "UP2037-PPSA27834_00-0502247007927604",
+      "id": "UP2037-PPSA27834_00-0502247007927604",
+      "conceptId": "10013615",
+      "region": "us",
+      "title": "EXODUS",
+      "edition": "Standard Edition",
+      "publisher": "Wizards of the Coast",
+      "platform": "ps5",
+      "releaseDateRaw": "4/7/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-07",
+      "releaseAt": "2027-04-07T16:00:00+00:00",
+      "price": 69.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/product/UP2037-PPSA27834_00-0502247007927604",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202509/1717/5c6ce5c88fe36039520d6fff0a504916df6bd9cd99bd50a5.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP2037-PPSA27834_00-0502247007927604",
+          "id": "UP2037-PPSA27834_00-0502247007927604",
+          "title": "EXODUS",
+          "edition": "Standard Edition",
+          "url": "https://store.playstation.com/en-us/product/UP2037-PPSA27834_00-0502247007927604",
+          "price": 69.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        },
+        {
+          "key": "UP2037-PPSA27834_00-0793341951622807",
+          "id": "UP2037-PPSA27834_00-0793341951622807",
+          "title": "EXODUS Digital Deluxe Edition",
+          "edition": "Digital Deluxe Edition",
+          "url": "https://store.playstation.com/en-us/product/UP2037-PPSA27834_00-0793341951622807",
+          "price": 79.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202509/1717/a86177d3e4c8253a4b11748acd8a8417e5b1a7f8d3505b45.png?w=160&thumb=false"
     },
     {
       "key": "UP0082-PPSA37338_00-0841710007780278",
@@ -2906,6 +2923,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1004/43be3457b4a9fde902da1ed34b4110ff8cf8567cfde73c47.png?w=160&thumb=false"
     },
     {
+      "key": "8c586c16ec9ddb1eac07",
+      "id": null,
+      "conceptId": "10008322",
+      "region": "us",
+      "title": "METEORA",
+      "edition": null,
+      "publisher": "BIG BOOT GAMES LLP",
+      "platform": "ps5",
+      "releaseDateRaw": null,
+      "datePrecision": "tbd",
+      "releaseDate": null,
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10008322",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2217/a76d337727b097e8927cf8a43f798c2e76a7d93d995372d1.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "8c586c16ec9ddb1eac07",
+          "id": null,
+          "title": "METEORA",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10008322",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2217/5aeb24340874bf56eb982d590ef5d3a7b66cf699eba1c8ca.jpg?w=160&thumb=false"
+    },
+    {
       "key": "69754110d74316a891d4",
       "id": null,
       "conceptId": "10019739",
@@ -2974,6 +3026,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2413/401e8a565f90ef2391c7244497ae537748ce1fde7df7e649.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "67e112114002731d7bc1",
+      "id": null,
+      "conceptId": "10020893",
+      "region": "us",
+      "title": "Voivod: The Nuclear Warrior",
+      "edition": null,
+      "publisher": "chaosmonger studio OÜ",
+      "platform": "ps5",
+      "releaseDateRaw": null,
+      "datePrecision": "tbd",
+      "releaseDate": null,
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10020893",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1914/2d6e4b44ce6936a614bfd7f92ae04efb1523c22f750c4c19.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "67e112114002731d7bc1",
+          "id": null,
+          "title": "Voivod: The Nuclear Warrior",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10020893",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1914/3ae9376071ec8413f0fa481bf84c1df8dbe848ce0bacce9b.png?w=160&thumb=false"
     },
     {
       "key": "523de9a660351c4f14ee",
