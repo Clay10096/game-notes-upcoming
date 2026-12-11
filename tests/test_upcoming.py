@@ -81,6 +81,25 @@ class UpcomingTests(unittest.TestCase):
         self.assertEqual(game["memberOffer"]["scope"], "member")
         self.assertEqual(game["memberOffer"]["price"], 70)
 
+    def test_official_free_listing_is_priced_without_an_offer(self):
+        uid = "UB1822-PPSA33325_00-0451717124780584"
+        product = {"id": uid, "name": "Silver Palace", "releaseDate": "2026-12-14T03:00:00Z",
+                   "storeDisplayClassification": "FULL_GAME", "platforms": ["PS5"],
+                   "media": [{"type": "IMAGE", "role": "GAMEHUB_COVER_ART",
+                              "url": "https://image.api.playstation.com/example.jpg"}]}
+        markup = '<html><body><script type="application/json">' + json.dumps({"cache": {"Product:" + uid: product}}) + \
+                 '</script></body></html>'
+        for region, free_label in (("hk", "免費"), ("jp", "無料"), ("us", "Free")):
+            with self.subTest(region=region):
+                price = {"isFree": True, "basePrice": free_label, "discountedPrice": free_label}
+                game = ps_detail(markup, uid, region, {"price": price})
+                self.assertEqual(game["price"], 0.0)
+                self.assertEqual(group_games([game])[0]["versions"][0]["price"], 0.0)
+                self.assertIsNone(game["offer"])
+                self.assertIsNone(ps_detail(markup, uid, region, {"price": {**price, "isTiedToSubscription": True}})["price"])
+                with self.assertRaisesRegex(SourceError, "Unexpected PlayStation currency"):
+                    ps_detail(markup, uid, region, {"price": {**price, "isFree": False}})
+
     def test_multiple_editions_show_standard_first(self):
         deluxe = self.game("Example デラックスエディション", uid="70070000000001", price=200)
         standard = self.game("Example", uid="70010000000001", price=100)
