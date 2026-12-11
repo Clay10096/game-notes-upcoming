@@ -1,10 +1,10 @@
 {
   "region": "JP",
   "store": "playstation",
-  "status": "success",
-  "attemptedAt": "2026-12-10T14:38:59+09:00",
-  "completedAt": "2026-12-10T14:39:56+09:00",
+  "status": "failed",
+  "attemptedAt": "2026-12-11T16:34:54+09:00",
+  "completedAt": "2026-12-11T16:34:58+09:00",
   "lastSuccessAt": "2026-12-10T14:39:56+09:00",
-  "requestCount": 56,
-  "error": null
+  "requestCount": 5,
+  "error": "SourceError: Unexpected PlayStation currency"
 }
