@@ -5,13 +5,13 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-12-10T14:09:11+08:00",
+  "updatedAt": "2026-12-11T15:58:12+08:00",
   "status": "success",
-  "gameCount": 22,
+  "gameCount": 23,
   "source": {
     "name": "Nintendo HK Switch 2 lineup and official price service",
     "url": "https://www.nintendo.com/hk/games/switch2/lineup",
-    "candidateCount": 655,
+    "candidateCount": 656,
     "coverage": "official-lineup",
     "notes": []
   },
@@ -706,6 +706,40 @@
           "edition": null,
           "url": "https://ec.nintendo.com/HK/zh/titles/70010000130412",
           "price": 528.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000114588",
+      "id": "70010000114588",
+      "conceptId": null,
+      "region": "hk",
+      "title": "不義聯盟™ 3 / Injustice™ 3",
+      "edition": null,
+      "publisher": "WB Games",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-04-27",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-27",
+      "releaseAt": null,
+      "price": 548.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000114588",
+      "image": "https://images.ctfassets.net/o5v89n4kg6h4/70010000114588c36806b5f51911f18b7bc55f4b516b4f/90f719ab6c4bae8d2bb430740d3db134/34a1ccbb49dffeadd00c62157c21cf77211a8fc5202e9eeccb05fe9eafbe676d.jpg?w=400&fm=webp",
+      "versions": [
+        {
+          "key": "70010000114588",
+          "id": "70010000114588",
+          "title": "不義聯盟™ 3 / Injustice™ 3",
+          "edition": null,
+          "url": "https://ec.nintendo.com/HK/zh/titles/70010000114588",
+          "price": 548.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
