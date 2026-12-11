@@ -505,8 +505,9 @@ def ps_detail(markup, uid, region, listing_row):
     if regular_price is None and listing_row:
         p = listing_row.get("price") or {}
         if not (p.get("isExclusive") or p.get("isTiedToSubscription")) and p.get("discountedPrice"):
-            regular_price = ps_price(p["discountedPrice"], region)
-            original = ps_price(p["basePrice"], region) if p.get("basePrice") else regular_price
+            is_free = p.get("isFree") is True
+            regular_price = ps_price(p["discountedPrice"], region, is_free=is_free)
+            original = ps_price(p["basePrice"], region, is_free=is_free) if p.get("basePrice") else regular_price
             offer = sale_offer(regular_price, original)
     concept = product.get("concept") or {}
     if release_day and not re.fullmatch(r"20\d\d-\d\d-\d\d", release_day):

@@ -11,10 +11,13 @@ PS_QUERY_HASH = "88c0b9a1273c6d320c51cd73e390924e21ae28bf09f01cde8b84b1034b16cd0
 PS_LOCALES = {"hk": "zh-Hant-HK", "jp": "ja-JP", "us": "en-US"}
 PS_PATHS = {"hk": "zh-hant-hk", "jp": "ja-jp", "us": "en-us"}
 PS_PREFIXES = {"hk": "HK$", "jp": "¥", "us": "$"}
+PS_FREE_LABELS = {"hk": "免費", "jp": "無料", "us": "Free"}
 PS_TYPES = ("FULL_GAME", "GAME_BUNDLE", "PREMIUM_EDITION")
 
 
-def ps_price(value, region):
+def ps_price(value, region, *, is_free=False):
+    if is_free and value == PS_FREE_LABELS[region]:
+        return 0.0
     prefix = PS_PREFIXES[region]
     if not isinstance(value, str) or not value.startswith(prefix):
         raise SourceError("Unexpected PlayStation currency")
