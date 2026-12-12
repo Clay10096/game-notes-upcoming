@@ -5,88 +5,18 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-10T17:16:57-08:00",
+  "updatedAt": "2026-12-11T17:18:39-08:00",
   "status": "success",
-  "gameCount": 82,
+  "gameCount": 88,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
     "candidateCount": 104,
-    "productPages": 143,
+    "productPages": 144,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "64b9c9a7b66227a8695e",
-      "id": null,
-      "conceptId": "10020367",
-      "region": "us",
-      "title": "Alphadia F",
-      "edition": null,
-      "publisher": "KEMCO",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-11",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-11",
-      "releaseAt": "2026-12-11T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10020367",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0708/9ea295de8647ff1c1e5d7dfdae93b0cbb5c26b5904ea2092.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "64b9c9a7b66227a8695e",
-          "id": null,
-          "title": "Alphadia F",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10020367",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0708/89dc4444156de40b380e1b4f652f28aacb0a2ac597508023.png?w=160&thumb=false"
-    },
-    {
-      "key": "6bbd9b819224f0089d92",
-      "id": null,
-      "conceptId": "10020620",
-      "region": "us",
-      "title": "I Am Jesus Christ",
-      "edition": null,
-      "publisher": "PlayWay plc",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-11",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-11",
-      "releaseAt": "2026-12-11T20:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10020620",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2713/8998970b0d19fb95b738b524a6e105bb614cff03ab5a33fe.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "6bbd9b819224f0089d92",
-          "id": null,
-          "title": "I Am Jesus Christ",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10020620",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2713/2051370698198b444c374a1530b5b2bc852585d790f4b14c.png?w=160&thumb=false"
-    },
     {
       "key": "380a7960259130d06166",
       "id": null,
@@ -123,15 +53,15 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2114/9f00bb902204389e102c1f32947e90deab392f769788d60b.jpg?w=160&thumb=false"
     },
     {
-      "key": "c88b886bd251b77b00ba",
-      "id": null,
+      "key": "UB1822-PPSA33325_00-0451717124780584",
+      "id": "UB1822-PPSA33325_00-0451717124780584",
       "conceptId": "10015692",
       "region": "us",
       "title": "Silver Palace",
-      "edition": null,
+      "edition": "Silver Palace",
       "publisher": "ELEMENTA GAMES PTE. LTD.",
       "platform": "ps5",
-      "releaseDateRaw": "12/14/2026 03:00 AM UTC",
+      "releaseDateRaw": "12/14/2026",
       "datePrecision": "day",
       "releaseDate": "2026-12-14",
       "releaseAt": "2026-12-14T03:00:00+00:00",
@@ -140,15 +70,15 @@
       "currency": "USD",
       "offer": null,
       "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10015692",
+      "url": "https://store.playstation.com/en-us/product/UB1822-PPSA33325_00-0451717124780584",
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0304/f1f467d60f49826816aaca7d0f4bc50c226db50c8e71953b.png?w=160&thumb=false",
       "versions": [
         {
-          "key": "c88b886bd251b77b00ba",
-          "id": null,
+          "key": "UB1822-PPSA33325_00-0451717124780584",
+          "id": "UB1822-PPSA33325_00-0451717124780584",
           "title": "Silver Palace",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10015692",
+          "edition": "Silver Palace",
+          "url": "https://store.playstation.com/en-us/product/UB1822-PPSA33325_00-0451717124780584",
           "price": null,
           "originalPrice": null,
           "offer": null,
@@ -156,6 +86,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0304/2818eadf98651e33d63c8d9590a7f060a5cb3b5712c362e5.png?w=160&thumb=false"
+    },
+    {
+      "key": "e263e844253459f57318",
+      "id": null,
+      "conceptId": "10020787",
+      "region": "us",
+      "title": "STARDUST: Wish of Witch",
+      "edition": null,
+      "publisher": "Silver Lining Interactive LTD",
+      "platform": "ps5",
+      "releaseDateRaw": "12/14/2026 03:00 PM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-14",
+      "releaseAt": "2026-12-14T15:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10020787",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0809/a72e0164ded2b3533b0d15c52c5dcdb0d95fcfa9e2c5484b.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "e263e844253459f57318",
+          "id": null,
+          "title": "STARDUST: Wish of Witch",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10020787",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0809/6fed8a698f6f890366bebab7fca454563da3a38da4117959.png?w=160&thumb=false"
     },
     {
       "key": "4d91990414e993902005",
@@ -295,7 +260,7 @@
           "memberOffer": null
         }
       ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0719/abc7529f641ed7b056f8ea967053db12a536493843c5dcad.png?w=160&thumb=false"
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1200/a9b0f3b68cda9b1da0973a9fef874266b488c66fda1e61dd.png?w=160&thumb=false"
     },
     {
       "key": "6798c8df66f5f0f0281b",
@@ -2362,7 +2327,7 @@
           "memberOffer": null
         }
       ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1100/6153e0ef3a360644edca7bdd0fdd148a1a396d2cd4804993.png?w=160&thumb=false"
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2611/4629211bb09571f9174881eff58b537202c913bafb7bed24.jpg?w=160&thumb=false"
     },
     {
       "key": "JP0106-PPSA39237_00-APPKUSURIYA00000",
@@ -2409,6 +2374,111 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0802/67a3652ea181019030a4aeca189886a789f2bc3f4d94843d.png?w=160&thumb=false"
+    },
+    {
+      "key": "UP0002-PPSA26526_00-SPYROARBDELUXE00",
+      "id": "UP0002-PPSA26526_00-SPYROARBDELUXE00",
+      "conceptId": "10012907",
+      "region": "us",
+      "title": "Spyro: A Realm Beyond™ - Digital Deluxe Edition",
+      "edition": "Spyro™ Deluxe",
+      "publisher": "Activision",
+      "platform": "ps5",
+      "releaseDateRaw": "3/30/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-30",
+      "releaseAt": "2027-03-30T04:00:00+00:00",
+      "price": 69.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/product/UP0002-PPSA26526_00-SPYROARBDELUXE00",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3023/4a921ba68c3d41c1b21b957a1e960efc56ece3694c2b54b1.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP0002-PPSA26526_00-SPYROARBDELUXE00",
+          "id": "UP0002-PPSA26526_00-SPYROARBDELUXE00",
+          "title": "Spyro: A Realm Beyond™ - Digital Deluxe Edition",
+          "edition": "Spyro™ Deluxe",
+          "url": "https://store.playstation.com/en-us/product/UP0002-PPSA26526_00-SPYROARBDELUXE00",
+          "price": 69.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3022/dde3664e980e4b7a86df3c101a44efa173a980beaa6f2293.png?w=160&thumb=false"
+    },
+    {
+      "key": "UP0002-PPSA26526_00-SPYRODELUXESRT00",
+      "id": "UP0002-PPSA26526_00-SPYRODELUXESRT00",
+      "conceptId": "10012907",
+      "region": "us",
+      "title": "Spyro™: Realms and Reignited Bundle - Deluxe Edition",
+      "edition": "Realms and Reignited Bundle",
+      "publisher": "Activision",
+      "platform": "ps5",
+      "releaseDateRaw": "3/30/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-30",
+      "releaseAt": "2027-03-30T04:00:00+00:00",
+      "price": 79.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/product/UP0002-PPSA26526_00-SPYRODELUXESRT00",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0423/ab2e40fc23336716b9cb428a5f24ad2a719085229ce390a4.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP0002-PPSA26526_00-SPYRODELUXESRT00",
+          "id": "UP0002-PPSA26526_00-SPYRODELUXESRT00",
+          "title": "Spyro™: Realms and Reignited Bundle - Deluxe Edition",
+          "edition": "Realms and Reignited Bundle",
+          "url": "https://store.playstation.com/en-us/product/UP0002-PPSA26526_00-SPYRODELUXESRT00",
+          "price": 79.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0818/27756d0721fb475167a221f7e0f7b415fdc9b4b709569cef.png?w=160&thumb=false"
+    },
+    {
+      "key": "UP0002-PPSA26526_00-SARBGAME00000001",
+      "id": "UP0002-PPSA26526_00-SARBGAME00000001",
+      "conceptId": "10012907",
+      "region": "us",
+      "title": "Spyro: A Realm Beyond™",
+      "edition": "Spyro™ Standard",
+      "publisher": "Activision",
+      "platform": "ps5",
+      "releaseDateRaw": "4/2/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-02",
+      "releaseAt": "2027-04-02T04:00:00+00:00",
+      "price": 59.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/product/UP0002-PPSA26526_00-SARBGAME00000001",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/124c7d00966300243905901ea72a95df2146c08249bb579a.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP0002-PPSA26526_00-SARBGAME00000001",
+          "id": "UP0002-PPSA26526_00-SARBGAME00000001",
+          "title": "Spyro: A Realm Beyond™",
+          "edition": "Spyro™ Standard",
+          "url": "https://store.playstation.com/en-us/product/UP0002-PPSA26526_00-SARBGAME00000001",
+          "price": 59.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3020/d11f6582546bcc7c90bab089935125383fcdcbd81ab3c175.png?w=160&thumb=false"
     },
     {
       "key": "UP2037-PPSA27834_00-0502247007927604",
@@ -2595,6 +2665,133 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0806/d6722a147cefc055bac2846bb7061e7853ebb955a9d851dd.png?w=160&thumb=false"
+    },
+    {
+      "key": "UP1018-PPSA27684_00-INJ3PREMIUM00000",
+      "id": "UP1018-PPSA27684_00-INJ3PREMIUM00000",
+      "conceptId": "10013591",
+      "region": "us",
+      "title": "Injustice™ 3: Premium Edition",
+      "edition": "Premium Edition",
+      "publisher": "Warner Bros. Interactive",
+      "platform": "ps5",
+      "releaseDateRaw": "4/22/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-22",
+      "releaseAt": "2027-04-22T04:00:00+00:00",
+      "price": 109.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/product/UP1018-PPSA27684_00-INJ3PREMIUM00000",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/c9c6623187da0f5e1db9023cfa9df61e254966102671a6aa.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP1018-PPSA27684_00-INJ3PREMIUM00000",
+          "id": "UP1018-PPSA27684_00-INJ3PREMIUM00000",
+          "title": "Injustice™ 3: Premium Edition",
+          "edition": "Premium Edition",
+          "url": "https://store.playstation.com/en-us/product/UP1018-PPSA27684_00-INJ3PREMIUM00000",
+          "price": 109.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/3193ddaf4dfc960c31c2293dd84a839e29909ad1f7781a45.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "UP1018-PPSA27684_00-INJUSTICE3000000",
+      "id": "UP1018-PPSA27684_00-INJUSTICE3000000",
+      "conceptId": "10013591",
+      "region": "us",
+      "title": "Injustice™ 3",
+      "edition": "Standard Edition",
+      "publisher": "Warner Bros. Interactive",
+      "platform": "ps5",
+      "releaseDateRaw": "4/27/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-27",
+      "releaseAt": "2027-04-27T04:00:00+00:00",
+      "price": 69.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/product/UP1018-PPSA27684_00-INJUSTICE3000000",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0518/b832bb102fbdb80de9389b39e5113a05ca3533eb3a96a06a.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP1018-PPSA27684_00-INJUSTICE3000000",
+          "id": "UP1018-PPSA27684_00-INJUSTICE3000000",
+          "title": "Injustice™ 3",
+          "edition": "Standard Edition",
+          "url": "https://store.playstation.com/en-us/product/UP1018-PPSA27684_00-INJUSTICE3000000",
+          "price": 69.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/88efcd9c4c85bf1dc4d9532ad243c65404668d1c8ac0fe90.png?w=160&thumb=false"
+    },
+    {
+      "key": "EP4321-PPSA25166_00-0253600544845400",
+      "id": "EP4321-PPSA25166_00-0253600544845400",
+      "conceptId": "10012069",
+      "region": "us",
+      "title": "Lords of the Fallen II",
+      "edition": null,
+      "publisher": "CI GAMES S.A.",
+      "platform": "ps5",
+      "releaseDateRaw": "4/29/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-29",
+      "releaseAt": "2027-04-29T16:00:00+00:00",
+      "price": 59.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/product/EP4321-PPSA25166_00-0253600544845400",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1016/ff873757fbfa87b5b431817fe02812b26a9d279dcedd7d3f.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "EP4321-PPSA25166_00-0253600544845400",
+          "id": "EP4321-PPSA25166_00-0253600544845400",
+          "title": "Lords of the Fallen II",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/product/EP4321-PPSA25166_00-0253600544845400",
+          "price": 59.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        },
+        {
+          "key": "EP4321-PPSA25166_00-0302886020833745",
+          "id": "EP4321-PPSA25166_00-0302886020833745",
+          "title": "Lords of the Fallen II",
+          "edition": "Deluxe Edition",
+          "url": "https://store.playstation.com/en-us/product/EP4321-PPSA25166_00-0302886020833745",
+          "price": 69.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        },
+        {
+          "key": "EP4321-PPSA25166_00-0486860899669157",
+          "id": "EP4321-PPSA25166_00-0486860899669157",
+          "title": "Lords of the Fallen II",
+          "edition": "Ultimate Edition",
+          "url": "https://store.playstation.com/en-us/product/EP4321-PPSA25166_00-0486860899669157",
+          "price": 79.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0917/b1acb9be5401017c8d0410d09e22de22f93b2c97fe85915d.png?w=160&thumb=false"
     },
     {
       "key": "UP1063-PPSA39203_00-DELUXEEDITION001",
@@ -2886,6 +3083,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0509/0ef230f42fc8f4e9f91e57c44df7a6710674e3cdede38727.png?w=160&thumb=false"
+    },
+    {
+      "key": "2c5af24ef8569b4baaa1",
+      "id": null,
+      "conceptId": "10016602",
+      "region": "us",
+      "title": "Foxy Dumplings",
+      "edition": null,
+      "publisher": "Soft Crunch Games S.A.",
+      "platform": "ps5",
+      "releaseDateRaw": "2027",
+      "datePrecision": "year",
+      "releaseDate": null,
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10016602",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1714/3333ce5fe2cc27c58447a2f531a865578835d619dec2eede.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "2c5af24ef8569b4baaa1",
+          "id": null,
+          "title": "Foxy Dumplings",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10016602",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1714/9626e9bfd7a0b94638c641d84b8f3a8c7e073f4b5fb7e3f9.png?w=160&thumb=false"
     },
     {
       "key": "c19199dd888d432123aa",

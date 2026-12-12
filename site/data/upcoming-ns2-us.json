@@ -5,9 +5,9 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-10T17:14:13-08:00",
+  "updatedAt": "2026-12-11T17:16:08-08:00",
   "status": "success",
-  "gameCount": 19,
+  "gameCount": 25,
   "source": {
     "name": "Nintendo US official Coming Soon page",
     "url": "https://www.nintendo.com/us/store/games/coming-soon/",
@@ -18,40 +18,6 @@
     ]
   },
   "games": [
-    {
-      "key": "70010000139517",
-      "id": "70010000139517",
-      "conceptId": null,
-      "region": "us",
-      "title": "Brew & Dash",
-      "edition": "Standard Edition",
-      "publisher": "Alchemy Games",
-      "platform": "switch2",
-      "releaseDateRaw": "2026-12-11T00:00:00.000Z",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-11",
-      "releaseAt": null,
-      "price": 2.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://www.nintendo.com/us/store/products/brew-and-dash-switch-2/",
-      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000139517/e2dd4ff447d085b079d6eaea0148f7946fa2f6f53c626cbdd05f2e9729180d91",
-      "versions": [
-        {
-          "key": "70010000139517",
-          "id": "70010000139517",
-          "title": "Brew & Dash",
-          "edition": "Standard Edition",
-          "url": "https://www.nintendo.com/us/store/products/brew-and-dash-switch-2/",
-          "price": 2.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ]
-    },
     {
       "key": "70010000112019",
       "id": "70010000112019",
@@ -80,6 +46,40 @@
           "edition": "Standard Edition",
           "url": "https://www.nintendo.com/us/store/products/armatus-switch-2/",
           "price": 29.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000104835",
+      "id": "70010000104835",
+      "conceptId": null,
+      "region": "us",
+      "title": "Danganronpa 2x2",
+      "edition": "Standard Edition",
+      "publisher": "Spike Chunsoft US",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-01-14T00:00:00.000Z",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-14",
+      "releaseAt": null,
+      "price": 59.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/us/store/products/danganronpa-2x2-switch-2/",
+      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/https://atum-img-lp1.cdn.nintendo.net/i/c/a9444a87b6034fe9af9cc0c823c18655_1024",
+      "versions": [
+        {
+          "key": "70010000104835",
+          "id": "70010000104835",
+          "title": "Danganronpa 2x2",
+          "edition": "Standard Edition",
+          "url": "https://www.nintendo.com/us/store/products/danganronpa-2x2-switch-2/",
+          "price": 59.99,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
@@ -529,6 +529,74 @@
       ]
     },
     {
+      "key": "70010000098071",
+      "id": "70010000098071",
+      "conceptId": null,
+      "region": "us",
+      "title": "The Duskbloods",
+      "edition": "Standard Edition",
+      "publisher": "Nintendo",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-03-18T00:00:00.000Z",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-18",
+      "releaseAt": null,
+      "price": 69.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/us/store/products/the-duskbloods-switch-2/",
+      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000098071/c36315453069b5eca21653db015a8871af64b0fcb867bba6576c55f0354467f7",
+      "versions": [
+        {
+          "key": "70010000098071",
+          "id": "70010000098071",
+          "title": "The Duskbloods",
+          "edition": "Standard Edition",
+          "url": "https://www.nintendo.com/us/store/products/the-duskbloods-switch-2/",
+          "price": 69.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000128119",
+      "id": "70010000128119",
+      "conceptId": null,
+      "region": "us",
+      "title": "Spyro™: A Realm Beyond",
+      "edition": "Standard Edition",
+      "publisher": "Activision",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-04-02T00:00:00.000Z",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-02",
+      "releaseAt": null,
+      "price": 59.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/us/store/products/spyro-a-realm-beyond-switch-2/",
+      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000128119/4bc94fadd489d946f6f5417a1ec95a666d8b2255b605bddba29e4fce31c3f8cb",
+      "versions": [
+        {
+          "key": "70010000128119",
+          "id": "70010000128119",
+          "title": "Spyro™: A Realm Beyond",
+          "edition": "Standard Edition",
+          "url": "https://www.nintendo.com/us/store/products/spyro-a-realm-beyond-switch-2/",
+          "price": 59.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
       "key": "70010000130407",
       "id": "70010000130407",
       "conceptId": null,
@@ -555,6 +623,40 @@
           "title": "FINAL FANTASY VII REVELATION",
           "edition": "Standard Edition",
           "url": "https://www.nintendo.com/us/store/products/final-fantasy-vii-revelation-switch-2/",
+          "price": 69.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000114585",
+      "id": "70010000114585",
+      "conceptId": null,
+      "region": "us",
+      "title": "Injustice™ 3",
+      "edition": "Standard Edition",
+      "publisher": "WB Games",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-04-27T00:00:00.000Z",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-27",
+      "releaseAt": null,
+      "price": 69.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/us/store/products/injustice-3-switch-2/",
+      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000114585/78e77751c07dc5db275b1eba830b747c1b1db7c7bf19b52aeaf54904c342da1c",
+      "versions": [
+        {
+          "key": "70010000114585",
+          "id": "70010000114585",
+          "title": "Injustice™ 3",
+          "edition": "Standard Edition",
+          "url": "https://www.nintendo.com/us/store/products/injustice-3-switch-2/",
           "price": 69.99,
           "originalPrice": null,
           "offer": null,
@@ -631,6 +733,40 @@
       ]
     },
     {
+      "key": "70010000120590",
+      "id": "70010000120590",
+      "conceptId": null,
+      "region": "us",
+      "title": "It Takes Another Two",
+      "edition": "Standard Edition",
+      "publisher": "Electronic Arts",
+      "platform": "switch2",
+      "releaseDateRaw": "2028",
+      "datePrecision": "year",
+      "releaseDate": null,
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/us/store/products/it-takes-another-two-switch-2/",
+      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000120590/b84fa45ab8d592ef2b3afb1219d6ed0c404dc1f03dac30f2e56c13db6a533af5",
+      "versions": [
+        {
+          "key": "70010000120590",
+          "id": "70010000120590",
+          "title": "It Takes Another Two",
+          "edition": "Standard Edition",
+          "url": "https://www.nintendo.com/us/store/products/it-takes-another-two-switch-2/",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
       "key": "70010000135065",
       "id": "70010000135065",
       "conceptId": null,
@@ -658,6 +794,74 @@
           "edition": "Standard Edition",
           "url": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/",
           "price": 69.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000110999",
+      "id": "70010000110999",
+      "conceptId": null,
+      "region": "us",
+      "title": "Tales of the Abyss Reprise",
+      "edition": "Standard Edition",
+      "publisher": "Bandai Namco Entertainment",
+      "platform": "switch2",
+      "releaseDateRaw": "2027",
+      "datePrecision": "year",
+      "releaseDate": null,
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/us/store/products/tales-of-the-abyss-reprise-switch-2/",
+      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000110999/08437cf368c13938b651a61cc2a8d7f44fbeac98a1ee1263bea2529f44ef1ce8",
+      "versions": [
+        {
+          "key": "70010000110999",
+          "id": "70010000110999",
+          "title": "Tales of the Abyss Reprise",
+          "edition": "Standard Edition",
+          "url": "https://www.nintendo.com/us/store/products/tales-of-the-abyss-reprise-switch-2/",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000118371",
+      "id": "70010000118371",
+      "conceptId": null,
+      "region": "us",
+      "title": "The Simpsons™: Hit & Run",
+      "edition": "Standard Edition",
+      "publisher": "Activision",
+      "platform": "switch2",
+      "releaseDateRaw": "2027",
+      "datePrecision": "year",
+      "releaseDate": null,
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/us/store/products/the-simpsons-hit-and-run-switch-2/",
+      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000118371/fe6da6637cb0c10449a7d4f2ac12dbf6440771c245e072bf267abee712538d8c",
+      "versions": [
+        {
+          "key": "70010000118371",
+          "id": "70010000118371",
+          "title": "The Simpsons™: Hit & Run",
+          "edition": "Standard Edition",
+          "url": "https://www.nintendo.com/us/store/products/the-simpsons-hit-and-run-switch-2/",
+          "price": null,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
