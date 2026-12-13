@@ -5,53 +5,18 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-12T16:39:14+09:00",
+  "updatedAt": "2026-12-13T14:56:53+09:00",
   "status": "success",
-  "gameCount": 53,
+  "gameCount": 52,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/ja-jp/category/0c9f6f09-d84c-433e-9acd-d7e222eef034/1",
-    "candidateCount": 69,
-    "productPages": 69,
+    "candidateCount": 68,
+    "productPages": 68,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "UB1822-PPSA33325_00-0451717124780584",
-      "id": "UB1822-PPSA33325_00-0451717124780584",
-      "conceptId": "10015692",
-      "region": "jp",
-      "title": "白銀の城",
-      "edition": "Silver Palace",
-      "publisher": "ELEMENTA GAMES PTE. LTD.",
-      "platform": "ps5",
-      "releaseDateRaw": "2026/12/14",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-14",
-      "releaseAt": "2026-12-14T03:00:00+00:00",
-      "price": 0.0,
-      "originalPrice": null,
-      "currency": "JPY",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/ja-jp/product/UB1822-PPSA33325_00-0451717124780584",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0304/c1a0a5884cc3035b01f37daa5480cc787c8f51be0139b4a6.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "UB1822-PPSA33325_00-0451717124780584",
-          "id": "UB1822-PPSA33325_00-0451717124780584",
-          "title": "白銀の城",
-          "edition": "Silver Palace",
-          "url": "https://store.playstation.com/ja-jp/product/UB1822-PPSA33325_00-0451717124780584",
-          "price": 0.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0304/2818eadf98651e33d63c8d9590a7f060a5cb3b5712c362e5.png?w=160&thumb=false"
-    },
     {
       "key": "JP0365-PPSA34958_00-0812426474245999",
       "id": "JP0365-PPSA34958_00-0812426474245999",
