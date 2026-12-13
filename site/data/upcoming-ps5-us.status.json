@@ -2,9 +2,9 @@
   "region": "US",
   "store": "playstation",
   "status": "success",
-  "attemptedAt": "2026-12-12T15:46:37-08:00",
-  "completedAt": "2026-12-12T15:48:52-08:00",
-  "lastSuccessAt": "2026-12-12T15:48:52-08:00",
-  "requestCount": 148,
+  "attemptedAt": "2026-12-13T15:33:47-08:00",
+  "completedAt": "2026-12-13T15:36:29-08:00",
+  "lastSuccessAt": "2026-12-13T15:36:29-08:00",
+  "requestCount": 149,
   "error": null
 }
