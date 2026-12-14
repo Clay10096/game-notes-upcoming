@@ -5,53 +5,18 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-12-13T14:18:53+08:00",
+  "updatedAt": "2026-12-14T14:12:56+08:00",
   "status": "success",
-  "gameCount": 57,
+  "gameCount": 56,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/zh-hant-hk/category/3bf499d7-7acf-4931-97dd-2667494ee2c9/1",
-    "candidateCount": 73,
-    "productPages": 73,
+    "candidateCount": 72,
+    "productPages": 72,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "UB1822-PPSA33325_00-0451717124780584",
-      "id": "UB1822-PPSA33325_00-0451717124780584",
-      "conceptId": "10015692",
-      "region": "hk",
-      "title": "白銀之城 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
-      "edition": "Silver Palace",
-      "publisher": "ELEMENTA GAMES PTE. LTD.",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-14",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-14",
-      "releaseAt": "2026-12-14T03:00:00+00:00",
-      "price": 0.0,
-      "originalPrice": null,
-      "currency": "HKD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/zh-hant-hk/product/UB1822-PPSA33325_00-0451717124780584",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0304/4c0d5e57a7cae1c40f77e463c9f6544c4c6663c8861fa1a3.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "UB1822-PPSA33325_00-0451717124780584",
-          "id": "UB1822-PPSA33325_00-0451717124780584",
-          "title": "白銀之城 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
-          "edition": "Silver Palace",
-          "url": "https://store.playstation.com/zh-hant-hk/product/UB1822-PPSA33325_00-0451717124780584",
-          "price": 0.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0304/2818eadf98651e33d63c8d9590a7f060a5cb3b5712c362e5.png?w=160&thumb=false"
-    },
     {
       "key": "JP0365-PPSA34958_00-0812426474245999",
       "id": "JP0365-PPSA34958_00-0812426474245999",
@@ -226,41 +191,6 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1914/925479e227aa78d46d98b221865570b669cd067cfbf6dc7c.jpg?w=160&thumb=false"
     },
     {
-      "key": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
-      "id": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
-      "conceptId": "10017362",
-      "region": "hk",
-      "title": "逸劍風雲決 豪華版 (中日英韓文版)",
-      "edition": "豪華版",
-      "publisher": "CLOUDED LEOPARD ENTERTAINMENT INC.",
-      "platform": "ps5",
-      "releaseDateRaw": "2027-01-17",
-      "datePrecision": "day",
-      "releaseDate": "2027-01-17",
-      "releaseAt": "2027-01-17T16:00:00+00:00",
-      "price": 350.0,
-      "originalPrice": null,
-      "currency": "HKD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/zh-hant-hk/product/JP5784-PPSA34054_00-WSDELUXEEDITION0",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1506/0511a8fa83a280ba3490b648c36488a4db385ce4396aa891.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
-          "id": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
-          "title": "逸劍風雲決 豪華版 (中日英韓文版)",
-          "edition": "豪華版",
-          "url": "https://store.playstation.com/zh-hant-hk/product/JP5784-PPSA34054_00-WSDELUXEEDITION0",
-          "price": 350.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1009/44db9f080cae5913c506fcf62c2e8e11fc720eb7ef5eb15f.jpg?w=160&thumb=false"
-    },
-    {
       "key": "EP3392-PPSA38251_00-0725635823258947",
       "id": "EP3392-PPSA38251_00-0725635823258947",
       "conceptId": "10019858",
@@ -361,41 +291,6 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0213/6ea3f4775740fe8b581d38f81680221f5ec99c37be78ec49.png?w=160&thumb=false"
-    },
-    {
-      "key": "JP5784-PPSA34054_00-WANDERINGSWORD00",
-      "id": "JP5784-PPSA34054_00-WANDERINGSWORD00",
-      "conceptId": "10017362",
-      "region": "hk",
-      "title": "逸劍風雲決 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
-      "edition": "一般版",
-      "publisher": "CLOUDED LEOPARD ENTERTAINMENT INC.",
-      "platform": "ps5",
-      "releaseDateRaw": "2027-01-20",
-      "datePrecision": "day",
-      "releaseDate": "2027-01-20",
-      "releaseAt": "2027-01-20T16:00:00+00:00",
-      "price": 268.0,
-      "originalPrice": null,
-      "currency": "HKD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/zh-hant-hk/product/JP5784-PPSA34054_00-WANDERINGSWORD00",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1501/b06c6f12c10d8a342d1d0983a961542f9b69191f00cb34c9.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "JP5784-PPSA34054_00-WANDERINGSWORD00",
-          "id": "JP5784-PPSA34054_00-WANDERINGSWORD00",
-          "title": "逸劍風雲決 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
-          "edition": "一般版",
-          "url": "https://store.playstation.com/zh-hant-hk/product/JP5784-PPSA34054_00-WANDERINGSWORD00",
-          "price": 268.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1009/44db9f080cae5913c506fcf62c2e8e11fc720eb7ef5eb15f.jpg?w=160&thumb=false"
     },
     {
       "key": "EP3392-PPSA38251_00-0316275811660370",
@@ -1514,6 +1409,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0308/1cddaad59f988b3c02faf80f36e639037eba3e617651e4b5.png?w=160&thumb=false"
     },
     {
+      "key": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
+      "id": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
+      "conceptId": "10017362",
+      "region": "hk",
+      "title": "逸劍風雲決 豪華版 (中日英韓文版)",
+      "edition": "豪華版",
+      "publisher": "CLOUDED LEOPARD ENTERTAINMENT INC.",
+      "platform": "ps5",
+      "releaseDateRaw": "2027-03-14",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-14",
+      "releaseAt": "2027-03-14T16:00:00+00:00",
+      "price": 350.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/zh-hant-hk/product/JP5784-PPSA34054_00-WSDELUXEEDITION0",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1506/0511a8fa83a280ba3490b648c36488a4db385ce4396aa891.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
+          "id": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
+          "title": "逸劍風雲決 豪華版 (中日英韓文版)",
+          "edition": "豪華版",
+          "url": "https://store.playstation.com/zh-hant-hk/product/JP5784-PPSA34054_00-WSDELUXEEDITION0",
+          "price": 350.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1009/44db9f080cae5913c506fcf62c2e8e11fc720eb7ef5eb15f.jpg?w=160&thumb=false"
+    },
+    {
       "key": "JP0106-PPSA39237_00-APPKUSURIYA00000",
       "id": "JP0106-PPSA39237_00-APPKUSURIYA00000",
       "conceptId": "10020445",
@@ -1558,6 +1488,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0802/67a3652ea181019030a4aeca189886a789f2bc3f4d94843d.png?w=160&thumb=false"
+    },
+    {
+      "key": "JP5784-PPSA34054_00-WANDERINGSWORD00",
+      "id": "JP5784-PPSA34054_00-WANDERINGSWORD00",
+      "conceptId": "10017362",
+      "region": "hk",
+      "title": "逸劍風雲決 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
+      "edition": "一般版",
+      "publisher": "CLOUDED LEOPARD ENTERTAINMENT INC.",
+      "platform": "ps5",
+      "releaseDateRaw": "2027-03-17",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-17",
+      "releaseAt": "2027-03-17T16:00:00+00:00",
+      "price": 268.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/zh-hant-hk/product/JP5784-PPSA34054_00-WANDERINGSWORD00",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1501/b06c6f12c10d8a342d1d0983a961542f9b69191f00cb34c9.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "JP5784-PPSA34054_00-WANDERINGSWORD00",
+          "id": "JP5784-PPSA34054_00-WANDERINGSWORD00",
+          "title": "逸劍風雲決 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
+          "edition": "一般版",
+          "url": "https://store.playstation.com/zh-hant-hk/product/JP5784-PPSA34054_00-WANDERINGSWORD00",
+          "price": 268.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1009/44db9f080cae5913c506fcf62c2e8e11fc720eb7ef5eb15f.jpg?w=160&thumb=false"
     },
     {
       "key": "UP0002-PPSA26526_00-SPYROARBDELUXE00",

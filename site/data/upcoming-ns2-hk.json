@@ -5,51 +5,17 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-12-13T14:17:37+08:00",
+  "updatedAt": "2026-12-14T14:11:36+08:00",
   "status": "success",
   "gameCount": 23,
   "source": {
     "name": "Nintendo HK Switch 2 lineup and official price service",
     "url": "https://www.nintendo.com/hk/games/switch2/lineup",
-    "candidateCount": 656,
+    "candidateCount": 657,
     "coverage": "official-lineup",
     "notes": []
   },
   "games": [
-    {
-      "key": "70010000137962",
-      "id": "70010000137962",
-      "conceptId": null,
-      "region": "hk",
-      "title": "STARDUST: Wish of Witch (星塵軌跡：魔女之願)",
-      "edition": null,
-      "publisher": "Silver Lining Interactive",
-      "platform": "switch2",
-      "releaseDateRaw": "2026-12-14",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-14",
-      "releaseAt": null,
-      "price": 145.0,
-      "originalPrice": null,
-      "currency": "HKD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000137962",
-      "image": "https://images.ctfassets.net/o5v89n4kg6h4/700100001379629071ec86e90c11f1b4f6133729c6d92e/cda9f5926b834f87c2bfaf3728ddab28/60a9ab62861bf0671b91fb3f9621b0f713a59a3d6929787448140208811ceacb.jpg?w=400&fm=webp",
-      "versions": [
-        {
-          "key": "70010000137962",
-          "id": "70010000137962",
-          "title": "STARDUST: Wish of Witch (星塵軌跡：魔女之願)",
-          "edition": null,
-          "url": "https://ec.nintendo.com/HK/zh/titles/70010000137962",
-          "price": 145.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ]
-    },
     {
       "key": "70010000141131",
       "id": "70010000141131",
@@ -672,6 +638,40 @@
           "edition": null,
           "url": "https://ec.nintendo.com/HK/zh/titles/70010000099817",
           "price": 468.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000098074",
+      "id": "70010000098074",
+      "conceptId": null,
+      "region": "hk",
+      "title": "The Duskbloods",
+      "edition": null,
+      "publisher": "Nintendo",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-03-18",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-18",
+      "releaseAt": null,
+      "price": 499.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000098074",
+      "image": "https://images.ctfassets.net/o5v89n4kg6h4/700100000980749417925ef52a11f1905bbba080fc3f57/32d80813e3ffffb6f636547a2a29eb63/b4a509ca6251b0991669964b342635ec231e7f8a9cd0119f29c4ecbaeca5a916.jpg?w=400&fm=webp",
+      "versions": [
+        {
+          "key": "70010000098074",
+          "id": "70010000098074",
+          "title": "The Duskbloods",
+          "edition": null,
+          "url": "https://ec.nintendo.com/HK/zh/titles/70010000098074",
+          "price": 499.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
