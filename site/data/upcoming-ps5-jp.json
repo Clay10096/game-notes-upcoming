@@ -5,7 +5,7 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-13T14:56:53+09:00",
+  "updatedAt": "2026-12-14T14:38:29+09:00",
   "status": "success",
   "gameCount": 52,
   "source": {
@@ -215,41 +215,6 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1914/925479e227aa78d46d98b221865570b669cd067cfbf6dc7c.jpg?w=160&thumb=false"
     },
     {
-      "key": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
-      "id": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
-      "conceptId": "10017362",
-      "region": "jp",
-      "title": "Wandering Sword ～逸剣風雲決～ デラックスエディション",
-      "edition": "デラックスエディション",
-      "publisher": "CLOUDED LEOPARD ENTERTAINMENT INC.",
-      "platform": "ps5",
-      "releaseDateRaw": "2027/1/17",
-      "datePrecision": "day",
-      "releaseDate": "2027-01-17",
-      "releaseAt": "2027-01-17T15:00:00+00:00",
-      "price": 6578.0,
-      "originalPrice": null,
-      "currency": "JPY",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/ja-jp/product/JP5784-PPSA34054_00-WSDELUXEEDITION0",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0703/a6c736748dcc2ccb48de7050ec7fec79c9d69d1686398ee7.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
-          "id": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
-          "title": "Wandering Sword ～逸剣風雲決～ デラックスエディション",
-          "edition": "デラックスエディション",
-          "url": "https://store.playstation.com/ja-jp/product/JP5784-PPSA34054_00-WSDELUXEEDITION0",
-          "price": 6578.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0703/e48356ebb027c5037e174e2211dfee8b2d8f26dae2fd4035.png?w=160&thumb=false"
-    },
-    {
       "key": "JP3575-PPSA38559_00-0838015094280526",
       "id": "JP3575-PPSA38559_00-0838015094280526",
       "conceptId": "10019858",
@@ -299,41 +264,6 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0909/0f9a9d695edc2b7a96c3b0812789059337816c841e18004c.png?w=160&thumb=false"
-    },
-    {
-      "key": "JP5784-PPSA34054_00-WANDERINGSWORD00",
-      "id": "JP5784-PPSA34054_00-WANDERINGSWORD00",
-      "conceptId": "10017362",
-      "region": "jp",
-      "title": "Wandering Sword ～逸剣風雲決～",
-      "edition": "通常版",
-      "publisher": "CLOUDED LEOPARD ENTERTAINMENT INC.",
-      "platform": "ps5",
-      "releaseDateRaw": "2027/1/20",
-      "datePrecision": "day",
-      "releaseDate": "2027-01-20",
-      "releaseAt": "2027-01-20T15:00:00+00:00",
-      "price": 4928.0,
-      "originalPrice": null,
-      "currency": "JPY",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/ja-jp/product/JP5784-PPSA34054_00-WANDERINGSWORD00",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0703/ba37b0e0af7b1abe566838c83abdabc2ebdf0b3da4c68526.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "JP5784-PPSA34054_00-WANDERINGSWORD00",
-          "id": "JP5784-PPSA34054_00-WANDERINGSWORD00",
-          "title": "Wandering Sword ～逸剣風雲決～",
-          "edition": "通常版",
-          "url": "https://store.playstation.com/ja-jp/product/JP5784-PPSA34054_00-WANDERINGSWORD00",
-          "price": 4928.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0703/e48356ebb027c5037e174e2211dfee8b2d8f26dae2fd4035.png?w=160&thumb=false"
     },
     {
       "key": "UB1249-PPSA39919_00-0391440346325945",
@@ -1433,6 +1363,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0308/1cddaad59f988b3c02faf80f36e639037eba3e617651e4b5.png?w=160&thumb=false"
     },
     {
+      "key": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
+      "id": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
+      "conceptId": "10017362",
+      "region": "jp",
+      "title": "Wandering Sword ～逸剣風雲決～ デラックスエディション",
+      "edition": "デラックスエディション",
+      "publisher": "CLOUDED LEOPARD ENTERTAINMENT INC.",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/3/14",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-14",
+      "releaseAt": "2027-03-14T15:00:00+00:00",
+      "price": 6578.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/JP5784-PPSA34054_00-WSDELUXEEDITION0",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0703/a6c736748dcc2ccb48de7050ec7fec79c9d69d1686398ee7.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
+          "id": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
+          "title": "Wandering Sword ～逸剣風雲決～ デラックスエディション",
+          "edition": "デラックスエディション",
+          "url": "https://store.playstation.com/ja-jp/product/JP5784-PPSA34054_00-WSDELUXEEDITION0",
+          "price": 6578.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0703/e48356ebb027c5037e174e2211dfee8b2d8f26dae2fd4035.png?w=160&thumb=false"
+    },
+    {
       "key": "JP0367-PPSA31245_00-00EDF62DXEDITION",
       "id": "JP0367-PPSA31245_00-00EDF62DXEDITION",
       "conceptId": "10015777",
@@ -1482,6 +1447,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2807/af7a2a99a154ba3d193649873703fbe3f338e674aa38f90b.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "JP5784-PPSA34054_00-WANDERINGSWORD00",
+      "id": "JP5784-PPSA34054_00-WANDERINGSWORD00",
+      "conceptId": "10017362",
+      "region": "jp",
+      "title": "Wandering Sword ～逸剣風雲決～",
+      "edition": "通常版",
+      "publisher": "CLOUDED LEOPARD ENTERTAINMENT INC.",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/3/17",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-17",
+      "releaseAt": "2027-03-17T15:00:00+00:00",
+      "price": 4928.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/JP5784-PPSA34054_00-WANDERINGSWORD00",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0703/ba37b0e0af7b1abe566838c83abdabc2ebdf0b3da4c68526.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "JP5784-PPSA34054_00-WANDERINGSWORD00",
+          "id": "JP5784-PPSA34054_00-WANDERINGSWORD00",
+          "title": "Wandering Sword ～逸剣風雲決～",
+          "edition": "通常版",
+          "url": "https://store.playstation.com/ja-jp/product/JP5784-PPSA34054_00-WANDERINGSWORD00",
+          "price": 4928.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0703/e48356ebb027c5037e174e2211dfee8b2d8f26dae2fd4035.png?w=160&thumb=false"
     },
     {
       "key": "JP0367-PPSA31245_00-EDF61X2MASTERPKG",
