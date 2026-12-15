@@ -5,7 +5,7 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-14T14:38:29+09:00",
+  "updatedAt": "2026-12-15T20:59:30+09:00",
   "status": "success",
   "gameCount": 52,
   "source": {
@@ -272,7 +272,7 @@
       "region": "jp",
       "title": "ハイジがくれたものー大自然アルプスに暮らす",
       "edition": null,
-      "publisher": "Humble Reeds SARL",
+      "publisher": "Rainy Frog Co. Ltd",
       "platform": "ps5",
       "releaseDateRaw": "2027/1/20",
       "datePrecision": "day",
@@ -1289,7 +1289,7 @@
       "offer": null,
       "memberOffer": null,
       "url": "https://store.playstation.com/ja-jp/product/EP4133-PPSA40382_00-CLUTCHGAME000000",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2611/2bdf8343f1f1841be32ea2231c4b5535ba3ee5bf40959f0a.png?w=160&thumb=false",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1413/e04b4e8252b2001900e446f9dd184f8abf3e08bd23bcc73f.png?w=160&thumb=false",
       "versions": [
         {
           "key": "EP4133-PPSA40382_00-CLUTCHGAME000000",

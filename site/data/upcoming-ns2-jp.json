@@ -5,51 +5,17 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-14T14:37:15+09:00",
+  "updatedAt": "2026-12-15T20:58:10+09:00",
   "status": "success",
   "gameCount": 77,
   "source": {
     "name": "Nintendo JP official Switch 2 search",
     "url": "https://www.nintendo.com/jp/games/switch2/index.html",
-    "candidateCount": 1048,
+    "candidateCount": 1049,
     "coverage": "official-search",
     "notes": []
   },
   "games": [
-    {
-      "key": "70010000137961",
-      "id": "70010000137961",
-      "conceptId": null,
-      "region": "jp",
-      "title": "STARDUST: Wish of Witch",
-      "edition": null,
-      "publisher": "Silver Lining Interactive",
-      "platform": "switch2",
-      "releaseDateRaw": "2026.12.15",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-15",
-      "releaseAt": null,
-      "price": 2800.0,
-      "originalPrice": null,
-      "currency": "JPY",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store-jp.nintendo.com/item/software/D70010000137961",
-      "image": "https://img-eshop.cdn.nintendo.net/i/60a9ab62861bf0671b91fb3f9621b0f713a59a3d6929787448140208811ceacb.jpg",
-      "versions": [
-        {
-          "key": "70010000137961",
-          "id": "70010000137961",
-          "title": "STARDUST: Wish of Witch",
-          "edition": null,
-          "url": "https://store-jp.nintendo.com/item/software/D70010000137961",
-          "price": 2800.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ]
-    },
     {
       "key": "70010000142324",
       "id": "70010000142324",
@@ -696,6 +662,56 @@
           "price": 4900.0,
           "originalPrice": null,
           "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000126757",
+      "id": "70010000126757",
+      "conceptId": null,
+      "region": "jp",
+      "title": "トロピコ 7 スペシャルエディション",
+      "edition": null,
+      "publisher": "KalypsoMediaGroup",
+      "platform": "switch2",
+      "releaseDateRaw": "2027.1.28",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-28",
+      "releaseAt": null,
+      "price": 9882.0,
+      "originalPrice": 10980.0,
+      "currency": "JPY",
+      "offer": {
+        "scope": "public",
+        "price": 9882.0,
+        "originalPrice": 10980.0,
+        "discountPercent": 10.0,
+        "startsAt": "2026-12-14T22:00:00+09:00",
+        "endsAt": "2027-01-28T22:59:59+09:00",
+        "endsAtRaw": "2027-01-28 22:59:59"
+      },
+      "memberOffer": null,
+      "url": "https://store-jp.nintendo.com/item/software/D70010000126757",
+      "image": "https://img-eshop.cdn.nintendo.net/i/b3efce32566f06b55323fde76d43e900535d39e333ab588c486e958fb889a85b.jpg",
+      "versions": [
+        {
+          "key": "70010000126757",
+          "id": "70010000126757",
+          "title": "トロピコ 7 スペシャルエディション",
+          "edition": null,
+          "url": "https://store-jp.nintendo.com/item/software/D70010000126757",
+          "price": 9882.0,
+          "originalPrice": 10980.0,
+          "offer": {
+            "scope": "public",
+            "price": 9882.0,
+            "originalPrice": 10980.0,
+            "discountPercent": 10.0,
+            "startsAt": "2026-12-14T22:00:00+09:00",
+            "endsAt": "2027-01-28T22:59:59+09:00",
+            "endsAtRaw": "2027-01-28 22:59:59"
+          },
           "memberOffer": null
         }
       ]
