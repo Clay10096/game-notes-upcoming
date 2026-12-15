@@ -5,7 +5,7 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-12-14T14:11:36+08:00",
+  "updatedAt": "2026-12-15T20:30:30+08:00",
   "status": "success",
   "gameCount": 23,
   "source": {
@@ -187,40 +187,6 @@
       ]
     },
     {
-      "key": "70010000130710",
-      "id": "70010000130710",
-      "conceptId": null,
-      "region": "hk",
-      "title": "The James Pond Legacy: The Pond Is Not Enough",
-      "edition": null,
-      "publisher": "System 3 Software",
-      "platform": "switch2",
-      "releaseDateRaw": "2027-01-21",
-      "datePrecision": "day",
-      "releaseDate": "2027-01-21",
-      "releaseAt": null,
-      "price": 135.0,
-      "originalPrice": null,
-      "currency": "HKD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000130710",
-      "image": "https://images.ctfassets.net/o5v89n4kg6h4/700100001307109209a05ae38c11f1b38ef548882e708b/ae336e240c38f7af043b6954d3b0aa43/a6d20328323e45a6c04e8d2c1c29b316b126eb29250e2852df1d565179959788.jpg?w=400&fm=webp",
-      "versions": [
-        {
-          "key": "70010000130710",
-          "id": "70010000130710",
-          "title": "The James Pond Legacy: The Pond Is Not Enough",
-          "edition": null,
-          "url": "https://ec.nintendo.com/HK/zh/titles/70010000130710",
-          "price": 135.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ]
-    },
-    {
       "key": "70010000134702",
       "id": "70010000134702",
       "conceptId": null,
@@ -248,6 +214,40 @@
           "edition": null,
           "url": "https://ec.nintendo.com/HK/zh/titles/70010000134702",
           "price": 388.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000130710",
+      "id": "70010000130710",
+      "conceptId": null,
+      "region": "hk",
+      "title": "The James Pond Legacy: The Pond Is Not Enough",
+      "edition": null,
+      "publisher": "System 3 Software",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-01-28",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-28",
+      "releaseAt": null,
+      "price": 135.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000130710",
+      "image": "https://images.ctfassets.net/o5v89n4kg6h4/700100001307109209a05ae38c11f1b38ef548882e708b/ae336e240c38f7af043b6954d3b0aa43/a6d20328323e45a6c04e8d2c1c29b316b126eb29250e2852df1d565179959788.jpg?w=400&fm=webp",
+      "versions": [
+        {
+          "key": "70010000130710",
+          "id": "70010000130710",
+          "title": "The James Pond Legacy: The Pond Is Not Enough",
+          "edition": null,
+          "url": "https://ec.nintendo.com/HK/zh/titles/70010000130710",
+          "price": 135.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null

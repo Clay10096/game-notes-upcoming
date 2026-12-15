@@ -5,7 +5,7 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-12-14T14:12:56+08:00",
+  "updatedAt": "2026-12-15T20:31:53+08:00",
   "status": "success",
   "gameCount": 56,
   "source": {
@@ -248,7 +248,7 @@
       "region": "hk",
       "title": "海蒂的饋贈：大山在呼喚 (簡體中文, 英文, 繁體中文, 日文)",
       "edition": null,
-      "publisher": "Humble Reeds SARL",
+      "publisher": "Rainy Frog Co. Ltd",
       "platform": "ps5",
       "releaseDateRaw": "2027-01-20",
       "datePrecision": "day",
@@ -620,7 +620,7 @@
       "id": "EP4365-PPSA39307_00-00000000TROPICO7",
       "conceptId": "10005193",
       "region": "hk",
-      "title": "Tropico 7 (韓文, 英文, 日文)",
+      "title": "Tropico 7 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
       "edition": "Standard Edition",
       "publisher": "H2 INTERACTIVE CO., LTD.",
       "platform": "ps5",
@@ -647,7 +647,7 @@
         {
           "key": "EP4365-PPSA39307_00-00000000TROPICO7",
           "id": "EP4365-PPSA39307_00-00000000TROPICO7",
-          "title": "Tropico 7 (韓文, 英文, 日文)",
+          "title": "Tropico 7 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
           "edition": "Standard Edition",
           "url": "https://store.playstation.com/zh-hant-hk/product/EP4365-PPSA39307_00-00000000TROPICO7",
           "price": 385.0,
@@ -1335,7 +1335,7 @@
       "offer": null,
       "memberOffer": null,
       "url": "https://store.playstation.com/zh-hant-hk/product/EP4133-PPSA40382_00-CLUTCHGAME000000",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2611/2bdf8343f1f1841be32ea2231c4b5535ba3ee5bf40959f0a.png?w=160&thumb=false",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1413/e04b4e8252b2001900e446f9dd184f8abf3e08bd23bcc73f.png?w=160&thumb=false",
       "versions": [
         {
           "key": "EP4133-PPSA40382_00-CLUTCHGAME000000",
@@ -2038,7 +2038,7 @@
       "datePrecision": "day",
       "releaseDate": "2027-04-29",
       "releaseAt": "2027-04-29T16:00:00+00:00",
-      "price": 348.0,
+      "price": 328.0,
       "originalPrice": null,
       "currency": "HKD",
       "offer": null,
@@ -2052,7 +2052,7 @@
           "title": "Lords of the Fallen II  墮落之主2 (中日英文版)",
           "edition": null,
           "url": "https://store.playstation.com/zh-hant-hk/product/EP4321-PPSA25166_00-0253600544845400",
-          "price": 348.0,
+          "price": 328.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
@@ -2063,7 +2063,7 @@
           "title": "Lords of the Fallen II  墮落之主2 (中日英文版)",
           "edition": "豪華版",
           "url": "https://store.playstation.com/zh-hant-hk/product/EP4321-PPSA25166_00-0302886020833745",
-          "price": 398.0,
+          "price": 388.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
@@ -2074,7 +2074,7 @@
           "title": "Lords of the Fallen II  墮落之主2 (中日英文版)",
           "edition": "終極版",
           "url": "https://store.playstation.com/zh-hant-hk/product/EP4321-PPSA25166_00-0486860899669157",
-          "price": 468.0,
+          "price": 448.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
