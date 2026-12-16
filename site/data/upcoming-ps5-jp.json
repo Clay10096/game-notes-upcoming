@@ -5,14 +5,14 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-16T16:22:50+09:00",
+  "updatedAt": "2026-12-17T07:37:48+09:00",
   "status": "success",
-  "gameCount": 52,
+  "gameCount": 55,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/ja-jp/category/0c9f6f09-d84c-433e-9acd-d7e222eef034/1",
-    "candidateCount": 68,
-    "productPages": 68,
+    "candidateCount": 72,
+    "productPages": 72,
     "coverage": "official-category",
     "notes": []
   },
@@ -213,6 +213,76 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1914/925479e227aa78d46d98b221865570b669cd067cfbf6dc7c.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+      "id": "EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+      "conceptId": "10019279",
+      "region": "jp",
+      "title": "Curse of the Crimson Stag",
+      "edition": "Standard Edition",
+      "publisher": "DAEDALIC ENTERTAINMENT",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/1/18",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-18",
+      "releaseAt": "2027-01-18T16:00:00+00:00",
+      "price": 1980.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": {
+        "scope": "member",
+        "price": 1584.0,
+        "originalPrice": 1980.0,
+        "discountPercent": 20.0,
+        "startsAt": null,
+        "endsAt": "2027-01-18T15:00:00.000Z",
+        "endsAtRaw": "2027-01-18T15:00:00.000Z"
+      },
+      "url": "https://store.playstation.com/ja-jp/product/EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1718/f10ae360b04413b3ad00f1defd66bde7e0eff0dc175f0d07.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+          "id": "EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+          "title": "Curse of the Crimson Stag",
+          "edition": "Standard Edition",
+          "url": "https://store.playstation.com/ja-jp/product/EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+          "price": 1980.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 1584.0,
+            "originalPrice": 1980.0,
+            "discountPercent": 20.0,
+            "startsAt": null,
+            "endsAt": "2027-01-18T15:00:00.000Z",
+            "endsAtRaw": "2027-01-18T15:00:00.000Z"
+          }
+        },
+        {
+          "key": "EP8923-PPSA37827_00-COTCSDELUXEEDIT0",
+          "id": "EP8923-PPSA37827_00-COTCSDELUXEEDIT0",
+          "title": "Curse of the Crimson Stag - Deluxe Edition",
+          "edition": "Deluxe Edition",
+          "url": "https://store.playstation.com/ja-jp/product/EP8923-PPSA37827_00-COTCSDELUXEEDIT0",
+          "price": 2420.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 1936.0,
+            "originalPrice": 2420.0,
+            "discountPercent": 20.0,
+            "startsAt": null,
+            "endsAt": "2027-01-18T15:00:00.000Z",
+            "endsAtRaw": "2027-01-18T15:00:00.000Z"
+          }
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1718/15fe985f4cd65e8dfb35cdf4c80799c2cacbdc93c3cb24b0.png?w=160&thumb=false"
     },
     {
       "key": "JP3575-PPSA38559_00-0838015094280526",
@@ -1905,6 +1975,76 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/3193ddaf4dfc960c31c2293dd84a839e29909ad1f7781a45.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "UP0102-PPSA35102_00-MMDOSTANDARD0001",
+      "id": "UP0102-PPSA35102_00-MMDOSTANDARD0001",
+      "conceptId": "10017963",
+      "region": "jp",
+      "title": "ロックマン: デュアル オーバーライド PS4 & PS5",
+      "edition": "Standard Edition",
+      "publisher": "(株)カプコン",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/4/22",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-22",
+      "releaseAt": "2027-04-22T15:00:00+00:00",
+      "price": 5490.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/UP0102-PPSA35102_00-MMDOSTANDARD0001",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/eef16f13f7452ea0572ccbe7d700b53a3efb80373913711c.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP0102-PPSA35102_00-MMDOSTANDARD0001",
+          "id": "UP0102-PPSA35102_00-MMDOSTANDARD0001",
+          "title": "ロックマン: デュアル オーバーライド PS4 & PS5",
+          "edition": "Standard Edition",
+          "url": "https://store.playstation.com/ja-jp/product/UP0102-PPSA35102_00-MMDOSTANDARD0001",
+          "price": 5490.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/2a536a77db071f66a8b02c454e0e2205618b75de5e3c91f5.png?w=160&thumb=false"
+    },
+    {
+      "key": "UP0102-PPSA35102_00-MMDODELUXE000001",
+      "id": "UP0102-PPSA35102_00-MMDODELUXE000001",
+      "conceptId": "10017963",
+      "region": "jp",
+      "title": "ロックマン: デュアル オーバーライド デラックスエディション PS4 & PS5",
+      "edition": "Deluxe Edition",
+      "publisher": "(株)カプコン",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/4/22",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-22",
+      "releaseAt": "2027-04-22T15:00:00+00:00",
+      "price": 6490.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/UP0102-PPSA35102_00-MMDODELUXE000001",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1304/4709cc53c62e95417245563ea16c1253351bac787946ffe6.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP0102-PPSA35102_00-MMDODELUXE000001",
+          "id": "UP0102-PPSA35102_00-MMDODELUXE000001",
+          "title": "ロックマン: デュアル オーバーライド デラックスエディション PS4 & PS5",
+          "edition": "Deluxe Edition",
+          "url": "https://store.playstation.com/ja-jp/product/UP0102-PPSA35102_00-MMDODELUXE000001",
+          "price": 6490.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1304/dced1358187c2493cdcc04d3798bf31c5aa90c265ac0d73a.png?w=160&thumb=false"
     },
     {
       "key": "UP1018-PPSA27684_00-INJUSTICE3000000",
