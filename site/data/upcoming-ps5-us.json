@@ -5,123 +5,18 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-14T20:41:57-08:00",
+  "updatedAt": "2026-12-15T19:35:13-08:00",
   "status": "success",
   "gameCount": 87,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 101,
-    "productPages": 141,
+    "candidateCount": 100,
+    "productPages": 140,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "5675716786cd241ba6c2",
-      "id": null,
-      "conceptId": "10019969",
-      "region": "us",
-      "title": "FlatOut 4: Total Insanity VR",
-      "edition": null,
-      "publisher": "Impact Reality, INC.",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-15",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-15",
-      "releaseAt": "2026-12-15T11:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10019969",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0319/a3ef12c7478edce852110ad6bf9c6b4465020dea581ed063.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "5675716786cd241ba6c2",
-          "id": null,
-          "title": "FlatOut 4: Total Insanity VR",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10019969",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0522/8bdb846714b0c16007b2848d112df094c08609e8670e442e.png?w=160&thumb=false"
-    },
-    {
-      "key": "4687bcee117097ed656a",
-      "id": null,
-      "conceptId": "10015249",
-      "region": "us",
-      "title": "Hubert",
-      "edition": null,
-      "publisher": "Brocap Studio s.r.o.",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-15",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-15",
-      "releaseAt": "2026-12-15T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10015249",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202603/2621/c40cd23502dbf50a1945f173ff39650c481a6412634c4725.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "4687bcee117097ed656a",
-          "id": null,
-          "title": "Hubert",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10015249",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0312/dc88d6358c4104518f488bdc47772923858fdd209b9451f7.png?w=160&thumb=false"
-    },
-    {
-      "key": "6798c8df66f5f0f0281b",
-      "id": null,
-      "conceptId": "10018500",
-      "region": "us",
-      "title": "You're Nuts!",
-      "edition": null,
-      "publisher": "EP Games",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-15",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-15",
-      "releaseAt": "2026-12-15T18:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10018500",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0514/b3260a1fa6baceb6026a0cf66699fd1eeca71908fae68abe.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "6798c8df66f5f0f0281b",
-          "id": null,
-          "title": "You're Nuts!",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10018500",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202603/2711/9cb65710e38900a65aa40d45595c2f4e40a7681ed40a8f11.png?w=160&thumb=false"
-    },
     {
       "key": "b621a24c9b9dc46a571d",
       "id": null,
@@ -131,7 +26,7 @@
       "edition": null,
       "publisher": "Moonjump Pty Ltd",
       "platform": "ps5",
-      "releaseDateRaw": "12/16/2026 05:00 AM UTC",
+      "releaseDateRaw": "2026-12-16",
       "datePrecision": "day",
       "releaseDate": "2026-12-16",
       "releaseAt": "2026-12-16T05:00:00+00:00",
@@ -156,6 +51,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1910/df37e63c466ffb5cbbcff9a22b5d679b0400c7a5f526c68e.png?w=160&thumb=false"
+    },
+    {
+      "key": "ac1c4a9654619ac9e2d5",
+      "id": null,
+      "conceptId": "10021299",
+      "region": "us",
+      "title": "A Game About Cleaning A Lake",
+      "edition": null,
+      "publisher": "OWN IT SOLUTIONS SA",
+      "platform": "ps5",
+      "releaseDateRaw": "12/17/2026 04:00 PM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-17",
+      "releaseAt": "2026-12-17T16:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10021299",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0318/a1ea1d9861a9fecb29b171b1f4d04b7b5c8f8c3743a43799.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "ac1c4a9654619ac9e2d5",
+          "id": null,
+          "title": "A Game About Cleaning A Lake",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10021299",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0318/9bbcce38ac259a0fba212d760e8c51ff1a73c336d04cdba4.jpg?w=160&thumb=false"
     },
     {
       "key": "fabb6f41ac9d4a739819",
@@ -366,6 +296,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2609/856a746c04c94bdbbdc5dfcc9dbcabac978aecb445909dd8.png?w=160&thumb=false"
+    },
+    {
+      "key": "e89f1d3ee70f1d6a4ef4",
+      "id": null,
+      "conceptId": "10019655",
+      "region": "us",
+      "title": "EXD - Extra Dimensional",
+      "edition": null,
+      "publisher": "Lords of Illusion S.R.L",
+      "platform": "ps5",
+      "releaseDateRaw": "12/29/2026 05:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-29",
+      "releaseAt": "2026-12-29T05:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10019655",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0216/80fa673519dc4003c643954cf21a8a3599ff5a340e63805f.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "e89f1d3ee70f1d6a4ef4",
+          "id": null,
+          "title": "EXD - Extra Dimensional",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10019655",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2513/33c071b615da3603f693edaa74d7384c3c50347f65f1c6c6.jpg?w=160&thumb=false"
     },
     {
       "key": "8828310bbb6f4267426b",
@@ -905,6 +870,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0216/e5b0ff6c8fc6b7b51197065f58eb628382e1f3c5293cdf13.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "b83c0dbe42158de2f8fa",
+      "id": null,
+      "conceptId": "10008750",
+      "region": "us",
+      "title": "Storyteller: Special Edition",
+      "edition": null,
+      "publisher": "Annapurna Interactive",
+      "platform": "ps5",
+      "releaseDateRaw": "1/20/2027 02:00 PM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-20",
+      "releaseAt": "2027-01-20T14:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10008750",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2814/6c76ad25484c3f7876df71b8db0585ee0dfed338efdf4930.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "b83c0dbe42158de2f8fa",
+          "id": null,
+          "title": "Storyteller: Special Edition",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10008750",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/3011/db16b399fa942a85814abf92cffd7a28b69d9bbb730d808c.jpg?w=160&thumb=false"
     },
     {
       "key": "EP3392-PPSA38251_00-0316275811660370",
@@ -2875,41 +2875,6 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1800/6648deb4d2e442c200e3cebe36466ade1f0fd45a051095e7.png?w=160&thumb=false"
     },
     {
-      "key": "ac1c4a9654619ac9e2d5",
-      "id": null,
-      "conceptId": "10021299",
-      "region": "us",
-      "title": "A Game About Cleaning A Lake",
-      "edition": null,
-      "publisher": "OWN IT SOLUTIONS SA",
-      "platform": "ps5",
-      "releaseDateRaw": "2026",
-      "datePrecision": "year",
-      "releaseDate": null,
-      "releaseAt": null,
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10021299",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0318/a1ea1d9861a9fecb29b171b1f4d04b7b5c8f8c3743a43799.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "ac1c4a9654619ac9e2d5",
-          "id": null,
-          "title": "A Game About Cleaning A Lake",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10021299",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0318/9bbcce38ac259a0fba212d760e8c51ff1a73c336d04cdba4.jpg?w=160&thumb=false"
-    },
-    {
       "key": "49e62e4c1e40708c3801",
       "id": null,
       "conceptId": "10018507",
@@ -3083,6 +3048,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1714/9626e9bfd7a0b94638c641d84b8f3a8c7e073f4b5fb7e3f9.png?w=160&thumb=false"
+    },
+    {
+      "key": "df02e3d8ca1c82b81777",
+      "id": null,
+      "conceptId": "10019490",
+      "region": "us",
+      "title": "Into the Dead: Our Darkest Days",
+      "edition": null,
+      "publisher": "PRODIGY DESIGN LIMITED",
+      "platform": "ps5",
+      "releaseDateRaw": "3/2027",
+      "datePrecision": "season",
+      "releaseDate": null,
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10019490",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/3004/d9988f5f2a6f4f885475bd43ad97e5fb0ef1210f3ab18045.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "df02e3d8ca1c82b81777",
+          "id": null,
+          "title": "Into the Dead: Our Darkest Days",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10019490",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202607/3005/169b1b7912bea10a1abc5223a65713ad3f8b508e1e3cf47f.jpg?w=160&thumb=false"
     },
     {
       "key": "c19199dd888d432123aa",
