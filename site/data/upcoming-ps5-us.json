@@ -5,53 +5,18 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-15T19:35:13-08:00",
+  "updatedAt": "2026-12-16T10:45:16-08:00",
   "status": "success",
-  "gameCount": 87,
+  "gameCount": 86,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 100,
+    "candidateCount": 99,
     "productPages": 140,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "b621a24c9b9dc46a571d",
-      "id": null,
-      "conceptId": "10021034",
-      "region": "us",
-      "title": "Haul Yeah!",
-      "edition": null,
-      "publisher": "Moonjump Pty Ltd",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-16",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-16",
-      "releaseAt": "2026-12-16T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10021034",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1910/016e3f6fc0ab6a4cd03a964a35a148d983d5743fbd0a9f08.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "b621a24c9b9dc46a571d",
-          "id": null,
-          "title": "Haul Yeah!",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10021034",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1910/df37e63c466ffb5cbbcff9a22b5d679b0400c7a5f526c68e.png?w=160&thumb=false"
-    },
     {
       "key": "ac1c4a9654619ac9e2d5",
       "id": null,
@@ -61,7 +26,7 @@
       "edition": null,
       "publisher": "OWN IT SOLUTIONS SA",
       "platform": "ps5",
-      "releaseDateRaw": "12/17/2026 04:00 PM UTC",
+      "releaseDateRaw": "2026-12-17",
       "datePrecision": "day",
       "releaseDate": "2026-12-17",
       "releaseAt": "2026-12-17T16:00:00+00:00",
@@ -96,7 +61,7 @@
       "edition": null,
       "publisher": "RED ART GAMES",
       "platform": "ps5",
-      "releaseDateRaw": "12/17/2026 05:00 AM UTC",
+      "releaseDateRaw": "2026-12-17",
       "datePrecision": "day",
       "releaseDate": "2026-12-17",
       "releaseAt": "2026-12-17T05:00:00+00:00",
@@ -330,7 +295,7 @@
           "memberOffer": null
         }
       ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2513/33c071b615da3603f693edaa74d7384c3c50347f65f1c6c6.jpg?w=160&thumb=false"
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1614/c15bb90647e3fa79d7f9ca1160b31f34805e37c3c5037c73.png?w=160&thumb=false"
     },
     {
       "key": "8828310bbb6f4267426b",
@@ -716,6 +681,76 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0412/5a825a5d01d67f82329a868e9583f6aa20a8698946e2018a.jpg?w=160&thumb=false"
     },
     {
+      "key": "EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+      "id": "EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+      "conceptId": "10019279",
+      "region": "us",
+      "title": "Curse of the Crimson Stag",
+      "edition": "Standard Edition",
+      "publisher": "Daedalic Entertainment GmbH",
+      "platform": "ps5",
+      "releaseDateRaw": "1/18/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-18",
+      "releaseAt": "2027-01-18T16:00:00+00:00",
+      "price": 19.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": {
+        "scope": "member",
+        "price": 15.99,
+        "originalPrice": 19.99,
+        "discountPercent": 20.0,
+        "startsAt": null,
+        "endsAt": "2027-01-18T16:00:00.000Z",
+        "endsAtRaw": "2027-01-18T16:00:00.000Z"
+      },
+      "url": "https://store.playstation.com/en-us/product/EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1718/f10ae360b04413b3ad00f1defd66bde7e0eff0dc175f0d07.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+          "id": "EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+          "title": "Curse of the Crimson Stag",
+          "edition": "Standard Edition",
+          "url": "https://store.playstation.com/en-us/product/EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+          "price": 19.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 15.99,
+            "originalPrice": 19.99,
+            "discountPercent": 20.0,
+            "startsAt": null,
+            "endsAt": "2027-01-18T16:00:00.000Z",
+            "endsAtRaw": "2027-01-18T16:00:00.000Z"
+          }
+        },
+        {
+          "key": "EP8923-PPSA37827_00-COTCSDELUXEEDIT0",
+          "id": "EP8923-PPSA37827_00-COTCSDELUXEEDIT0",
+          "title": "Curse of the Crimson Stag - Deluxe Edition",
+          "edition": "Deluxe Edition",
+          "url": "https://store.playstation.com/en-us/product/EP8923-PPSA37827_00-COTCSDELUXEEDIT0",
+          "price": 24.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 19.99,
+            "originalPrice": 24.99,
+            "discountPercent": 20.0,
+            "startsAt": null,
+            "endsAt": "2027-01-18T16:00:00.000Z",
+            "endsAtRaw": "2027-01-18T16:00:00.000Z"
+          }
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1718/15fe985f4cd65e8dfb35cdf4c80799c2cacbdc93c3cb24b0.png?w=160&thumb=false"
+    },
+    {
       "key": "fb1a1cefaa69f2e9e011",
       "id": null,
       "conceptId": "10021178",
@@ -835,6 +870,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1817/fb018b5373e2a0f71a9ad81122ba99d9cd330342daeea6c7.png?w=160&thumb=false"
+    },
+    {
+      "key": "da6dc38a451e74aebf0a",
+      "id": null,
+      "conceptId": "10015176",
+      "region": "us",
+      "title": "Songs of Rats",
+      "edition": null,
+      "publisher": "ULTIMATE GAMES",
+      "platform": "ps5",
+      "releaseDateRaw": "1/19/2027 03:00 PM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-19",
+      "releaseAt": "2027-01-19T15:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10015176",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2511/0f4d03d41c17182c8e8fefbcc0c37f5e529f763f98ec8684.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "da6dc38a451e74aebf0a",
+          "id": null,
+          "title": "Songs of Rats",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10015176",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2511/35f01ab0d0ac8a0c923f9697f094a2d1d4d8f5cf9fa6ed65.jpg?w=160&thumb=false"
     },
     {
       "key": "5c8d4c95244759a50693",
@@ -2190,6 +2260,57 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2611/4629211bb09571f9174881eff58b537202c913bafb7bed24.jpg?w=160&thumb=false"
     },
     {
+      "key": "UP4051-PPSA37617_00-0250901992812139",
+      "id": "UP4051-PPSA37617_00-0250901992812139",
+      "conceptId": "10019490",
+      "region": "us",
+      "title": "Into the Dead: Our Darkest Days",
+      "edition": null,
+      "publisher": "Sidhe (Prodigy Design Ltd)",
+      "platform": "ps5",
+      "releaseDateRaw": "3/11/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-11",
+      "releaseAt": "2027-03-11T08:00:00+00:00",
+      "price": 29.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": {
+        "scope": "member",
+        "price": 26.99,
+        "originalPrice": 29.99,
+        "discountPercent": 10.0,
+        "startsAt": null,
+        "endsAt": "2027-03-11T08:00:00.000Z",
+        "endsAtRaw": "2027-03-11T08:00:00.000Z"
+      },
+      "url": "https://store.playstation.com/en-us/product/UP4051-PPSA37617_00-0250901992812139",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0822/4d3c69ef2cb291d93f17b30e8322fc4b6dfebaa65b46e35d.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP4051-PPSA37617_00-0250901992812139",
+          "id": "UP4051-PPSA37617_00-0250901992812139",
+          "title": "Into the Dead: Our Darkest Days",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/product/UP4051-PPSA37617_00-0250901992812139",
+          "price": 29.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 26.99,
+            "originalPrice": 29.99,
+            "discountPercent": 10.0,
+            "startsAt": null,
+            "endsAt": "2027-03-11T08:00:00.000Z",
+            "endsAtRaw": "2027-03-11T08:00:00.000Z"
+          }
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0822/f25e6cfb7ec7599057ce0815f36cee49eb03199c20d8f66a.jpg?w=160&thumb=false"
+    },
+    {
       "key": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
       "id": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
       "conceptId": "10017362",
@@ -2910,41 +3031,6 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0210/b1d3b72344eafdc75ee08371ae2c3653106f64b4509cb5b6.jpg?w=160&thumb=false"
     },
     {
-      "key": "f419324078ba52d1a2ed",
-      "id": null,
-      "conceptId": "10019279",
-      "region": "us",
-      "title": "Curse of the Crimson Stag",
-      "edition": null,
-      "publisher": "DAEDALIC ENTERTAINMENT GMBH",
-      "platform": "ps5",
-      "releaseDateRaw": null,
-      "datePrecision": "tbd",
-      "releaseDate": null,
-      "releaseAt": null,
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10019279",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1718/f10ae360b04413b3ad00f1defd66bde7e0eff0dc175f0d07.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "f419324078ba52d1a2ed",
-          "id": null,
-          "title": "Curse of the Crimson Stag",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10019279",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1718/15fe985f4cd65e8dfb35cdf4c80799c2cacbdc93c3cb24b0.png?w=160&thumb=false"
-    },
-    {
       "key": "70d9a56fdb534cd4f1e9",
       "id": null,
       "conceptId": "10001991",
@@ -3048,41 +3134,6 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1714/9626e9bfd7a0b94638c641d84b8f3a8c7e073f4b5fb7e3f9.png?w=160&thumb=false"
-    },
-    {
-      "key": "df02e3d8ca1c82b81777",
-      "id": null,
-      "conceptId": "10019490",
-      "region": "us",
-      "title": "Into the Dead: Our Darkest Days",
-      "edition": null,
-      "publisher": "PRODIGY DESIGN LIMITED",
-      "platform": "ps5",
-      "releaseDateRaw": "3/2027",
-      "datePrecision": "season",
-      "releaseDate": null,
-      "releaseAt": null,
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10019490",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/3004/d9988f5f2a6f4f885475bd43ad97e5fb0ef1210f3ab18045.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "df02e3d8ca1c82b81777",
-          "id": null,
-          "title": "Into the Dead: Our Darkest Days",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10019490",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202607/3005/169b1b7912bea10a1abc5223a65713ad3f8b508e1e3cf47f.jpg?w=160&thumb=false"
     },
     {
       "key": "c19199dd888d432123aa",
@@ -3293,41 +3344,6 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1310/824967de0e154cc60339abde1f71c94f191c9b8a7c33ea37.png?w=160&thumb=false"
-    },
-    {
-      "key": "431030da947975720c5a",
-      "id": null,
-      "conceptId": "10019666",
-      "region": "us",
-      "title": "Zozo and the Lost Dreams",
-      "edition": null,
-      "publisher": "Red Dunes Games",
-      "platform": "ps5",
-      "releaseDateRaw": "2027",
-      "datePrecision": "year",
-      "releaseDate": null,
-      "releaseAt": null,
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10019666",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0608/2aecceae7490a003477973cf5f19fff7f410cd6998dc57e3.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "431030da947975720c5a",
-          "id": null,
-          "title": "Zozo and the Lost Dreams",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10019666",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0608/198b0cec84ba17ae449521aeafce56c3acec0f8d3be7da97.png?w=160&thumb=false"
     }
   ]
 }
