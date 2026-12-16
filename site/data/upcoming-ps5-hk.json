@@ -5,14 +5,14 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-12-16T15:40:06+08:00",
+  "updatedAt": "2026-12-17T06:58:41+08:00",
   "status": "success",
-  "gameCount": 56,
+  "gameCount": 61,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/zh-hant-hk/category/3bf499d7-7acf-4931-97dd-2667494ee2c9/1",
-    "candidateCount": 72,
-    "productPages": 72,
+    "candidateCount": 77,
+    "productPages": 77,
     "coverage": "official-category",
     "notes": []
   },
@@ -189,6 +189,108 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1914/925479e227aa78d46d98b221865570b669cd067cfbf6dc7c.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "EP8923-PPSA37827_00-COTCSDELUXEEDIT0",
+      "id": "EP8923-PPSA37827_00-COTCSDELUXEEDIT0",
+      "conceptId": "10019279",
+      "region": "hk",
+      "title": "Curse of the Crimson Stag - Deluxe Edition (中日英韓文版)",
+      "edition": "Deluxe Edition",
+      "publisher": "DAEDALIC ENTERTAINMENT",
+      "platform": "ps5",
+      "releaseDateRaw": "2027-01-18",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-18",
+      "releaseAt": "2027-01-18T16:00:00+00:00",
+      "price": 198.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": {
+        "scope": "member",
+        "price": 158.4,
+        "originalPrice": 198.0,
+        "discountPercent": 20.0,
+        "startsAt": null,
+        "endsAt": "2027-01-18T15:00:00.000Z",
+        "endsAtRaw": "2027-01-18T15:00:00.000Z"
+      },
+      "url": "https://store.playstation.com/zh-hant-hk/product/EP8923-PPSA37827_00-COTCSDELUXEEDIT0",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1808/b9f62e352f8a2377aaccf65d9eb49420416ee2c4934d44b3.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "EP8923-PPSA37827_00-COTCSDELUXEEDIT0",
+          "id": "EP8923-PPSA37827_00-COTCSDELUXEEDIT0",
+          "title": "Curse of the Crimson Stag - Deluxe Edition (中日英韓文版)",
+          "edition": "Deluxe Edition",
+          "url": "https://store.playstation.com/zh-hant-hk/product/EP8923-PPSA37827_00-COTCSDELUXEEDIT0",
+          "price": 198.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 158.4,
+            "originalPrice": 198.0,
+            "discountPercent": 20.0,
+            "startsAt": null,
+            "endsAt": "2027-01-18T15:00:00.000Z",
+            "endsAtRaw": "2027-01-18T15:00:00.000Z"
+          }
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1808/7fe801db7a385bbcc8ea8e96fa98b0dde858aa6e3971e22f.png?w=160&thumb=false"
+    },
+    {
+      "key": "EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+      "id": "EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+      "conceptId": "10019279",
+      "region": "hk",
+      "title": "血色鹿影 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
+      "edition": "Standard Edition",
+      "publisher": "DAEDALIC ENTERTAINMENT",
+      "platform": "ps5",
+      "releaseDateRaw": "2027-01-18",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-18",
+      "releaseAt": "2027-01-18T16:00:00+00:00",
+      "price": 148.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": {
+        "scope": "member",
+        "price": 118.4,
+        "originalPrice": 148.0,
+        "discountPercent": 20.0,
+        "startsAt": null,
+        "endsAt": "2027-01-18T15:00:00.000Z",
+        "endsAtRaw": "2027-01-18T15:00:00.000Z"
+      },
+      "url": "https://store.playstation.com/zh-hant-hk/product/EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1718/f10ae360b04413b3ad00f1defd66bde7e0eff0dc175f0d07.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+          "id": "EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+          "title": "血色鹿影 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
+          "edition": "Standard Edition",
+          "url": "https://store.playstation.com/zh-hant-hk/product/EP8923-PPSA37827_00-CRIMSONSTAG00PS5",
+          "price": 148.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 118.4,
+            "originalPrice": 148.0,
+            "discountPercent": 20.0,
+            "startsAt": null,
+            "endsAt": "2027-01-18T15:00:00.000Z",
+            "endsAtRaw": "2027-01-18T15:00:00.000Z"
+          }
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1718/15fe985f4cd65e8dfb35cdf4c80799c2cacbdc93c3cb24b0.png?w=160&thumb=false"
     },
     {
       "key": "EP3392-PPSA38251_00-0725635823258947",
@@ -1409,6 +1511,57 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0308/1cddaad59f988b3c02faf80f36e639037eba3e617651e4b5.png?w=160&thumb=false"
     },
     {
+      "key": "UP4051-PPSA37617_00-0250901992812139",
+      "id": "UP4051-PPSA37617_00-0250901992812139",
+      "conceptId": "10019490",
+      "region": "hk",
+      "title": "勇闖死人谷：暗黑之日 (簡體中文, 韓文, 英文, 泰文, 繁體中文, 日文)",
+      "edition": null,
+      "publisher": "PRODIGY DESIGN LIMITED",
+      "platform": "ps5",
+      "releaseDateRaw": "2027-03-11",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-11",
+      "releaseAt": "2027-03-11T08:00:00+00:00",
+      "price": 238.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": {
+        "scope": "member",
+        "price": 214.2,
+        "originalPrice": 238.0,
+        "discountPercent": 10.0,
+        "startsAt": null,
+        "endsAt": "2027-03-11T08:00:00.000Z",
+        "endsAtRaw": "2027-03-11T08:00:00.000Z"
+      },
+      "url": "https://store.playstation.com/zh-hant-hk/product/UP4051-PPSA37617_00-0250901992812139",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0822/9ebb760293996da7e911e6df9a0a6a9d0e72a6aed65ccefa.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP4051-PPSA37617_00-0250901992812139",
+          "id": "UP4051-PPSA37617_00-0250901992812139",
+          "title": "勇闖死人谷：暗黑之日 (簡體中文, 韓文, 英文, 泰文, 繁體中文, 日文)",
+          "edition": null,
+          "url": "https://store.playstation.com/zh-hant-hk/product/UP4051-PPSA37617_00-0250901992812139",
+          "price": 238.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 214.2,
+            "originalPrice": 238.0,
+            "discountPercent": 10.0,
+            "startsAt": null,
+            "endsAt": "2027-03-11T08:00:00.000Z",
+            "endsAtRaw": "2027-03-11T08:00:00.000Z"
+          }
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0822/f25e6cfb7ec7599057ce0815f36cee49eb03199c20d8f66a.jpg?w=160&thumb=false"
+    },
+    {
       "key": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
       "id": "JP5784-PPSA34054_00-WSDELUXEEDITION0",
       "conceptId": "10017362",
@@ -1989,6 +2142,76 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/3193ddaf4dfc960c31c2293dd84a839e29909ad1f7781a45.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "UP0102-PPSA35102_00-MMDOSTANDARD0001",
+      "id": "UP0102-PPSA35102_00-MMDOSTANDARD0001",
+      "conceptId": "10017963",
+      "region": "hk",
+      "title": "ROCKMAN: Dual Override PS4 & PS5 (中日英韓文版)",
+      "edition": "標準版",
+      "publisher": "CAPCOM ASIA",
+      "platform": "ps5",
+      "releaseDateRaw": "2027-04-22",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-22",
+      "releaseAt": "2027-04-22T16:00:00+00:00",
+      "price": 298.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/zh-hant-hk/product/UP0102-PPSA35102_00-MMDOSTANDARD0001",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/7361fed4ecc7ad32f086092870a41566a4c0b171d0478998.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP0102-PPSA35102_00-MMDOSTANDARD0001",
+          "id": "UP0102-PPSA35102_00-MMDOSTANDARD0001",
+          "title": "ROCKMAN: Dual Override PS4 & PS5 (中日英韓文版)",
+          "edition": "標準版",
+          "url": "https://store.playstation.com/zh-hant-hk/product/UP0102-PPSA35102_00-MMDOSTANDARD0001",
+          "price": 298.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/2a536a77db071f66a8b02c454e0e2205618b75de5e3c91f5.png?w=160&thumb=false"
+    },
+    {
+      "key": "UP0102-PPSA35102_00-MMDODELUXE000001",
+      "id": "UP0102-PPSA35102_00-MMDODELUXE000001",
+      "conceptId": "10017963",
+      "region": "hk",
+      "title": "ROCKMAN: Dual Override 豪華版 PS4 & PS5 (中日英韓文版)",
+      "edition": "豪華版",
+      "publisher": "CAPCOM ASIA",
+      "platform": "ps5",
+      "releaseDateRaw": "2027-04-22",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-22",
+      "releaseAt": "2027-04-22T16:00:00+00:00",
+      "price": 378.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/zh-hant-hk/product/UP0102-PPSA35102_00-MMDODELUXE000001",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1304/903c073a60634e02cd10abfe62e6f9f2464b55a571630e85.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP0102-PPSA35102_00-MMDODELUXE000001",
+          "id": "UP0102-PPSA35102_00-MMDODELUXE000001",
+          "title": "ROCKMAN: Dual Override 豪華版 PS4 & PS5 (中日英韓文版)",
+          "edition": "豪華版",
+          "url": "https://store.playstation.com/zh-hant-hk/product/UP0102-PPSA35102_00-MMDODELUXE000001",
+          "price": 378.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1304/dced1358187c2493cdcc04d3798bf31c5aa90c265ac0d73a.png?w=160&thumb=false"
     },
     {
       "key": "UP1018-PPSA27684_00-INJUSTICE3000000",
