@@ -5,13 +5,13 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-15T20:58:10+09:00",
+  "updatedAt": "2026-12-16T16:21:44+09:00",
   "status": "success",
-  "gameCount": 77,
+  "gameCount": 78,
   "source": {
     "name": "Nintendo JP official Switch 2 search",
     "url": "https://www.nintendo.com/jp/games/switch2/index.html",
-    "candidateCount": 1049,
+    "candidateCount": 1051,
     "coverage": "official-search",
     "notes": []
   },
@@ -339,6 +339,40 @@
       ]
     },
     {
+      "key": "70010000146193",
+      "id": "70010000146193",
+      "conceptId": null,
+      "region": "jp",
+      "title": "Tiny Harbor Nintendo Switch 2 Edition",
+      "edition": null,
+      "publisher": "EdCorp",
+      "platform": "switch2",
+      "releaseDateRaw": "2027.1.14",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-14",
+      "releaseAt": null,
+      "price": 845.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store-jp.nintendo.com/item/software/D70010000146193",
+      "image": "https://img-eshop.cdn.nintendo.net/i/d9cb518d4912ddd05d4ad526a70d35bad04cdaeed691a6ac7706c023e10288d8.jpg",
+      "versions": [
+        {
+          "key": "70010000146193",
+          "id": "70010000146193",
+          "title": "Tiny Harbor Nintendo Switch 2 Edition",
+          "edition": null,
+          "url": "https://store-jp.nintendo.com/item/software/D70010000146193",
+          "price": 845.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
       "key": "70010000104545",
       "id": "70010000104545",
       "conceptId": null,
@@ -486,40 +520,6 @@
       ]
     },
     {
-      "key": "70010000130709",
-      "id": "70010000130709",
-      "conceptId": null,
-      "region": "jp",
-      "title": "The James Pond Legacy: The Pond Is Not Enough",
-      "edition": null,
-      "publisher": "System 3 Software",
-      "platform": "switch2",
-      "releaseDateRaw": "2027.1.21",
-      "datePrecision": "day",
-      "releaseDate": "2027-01-21",
-      "releaseAt": null,
-      "price": 3999.0,
-      "originalPrice": null,
-      "currency": "JPY",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store-jp.nintendo.com/item/software/D70010000130709",
-      "image": "https://img-eshop.cdn.nintendo.net/i/a6d20328323e45a6c04e8d2c1c29b316b126eb29250e2852df1d565179959788.jpg",
-      "versions": [
-        {
-          "key": "70010000130709",
-          "id": "70010000130709",
-          "title": "The James Pond Legacy: The Pond Is Not Enough",
-          "edition": null,
-          "url": "https://store-jp.nintendo.com/item/software/D70010000130709",
-          "price": 3999.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ]
-    },
-    {
       "key": "6228e53dc3ec35a7c1f8",
       "id": null,
       "conceptId": null,
@@ -592,6 +592,40 @@
           "edition": null,
           "url": "https://store-jp.nintendo.com/item/software/D70070000041519",
           "price": 13200.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000130709",
+      "id": "70010000130709",
+      "conceptId": null,
+      "region": "jp",
+      "title": "The James Pond Legacy: The Pond Is Not Enough",
+      "edition": null,
+      "publisher": "System 3 Software",
+      "platform": "switch2",
+      "releaseDateRaw": "2027.1.28",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-28",
+      "releaseAt": null,
+      "price": 3999.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store-jp.nintendo.com/item/software/D70010000130709",
+      "image": "https://img-eshop.cdn.nintendo.net/i/a6d20328323e45a6c04e8d2c1c29b316b126eb29250e2852df1d565179959788.jpg",
+      "versions": [
+        {
+          "key": "70010000130709",
+          "id": "70010000130709",
+          "title": "The James Pond Legacy: The Pond Is Not Enough",
+          "edition": null,
+          "url": "https://store-jp.nintendo.com/item/software/D70010000130709",
+          "price": 3999.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
