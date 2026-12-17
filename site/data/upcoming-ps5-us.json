@@ -5,14 +5,14 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-16T10:45:16-08:00",
+  "updatedAt": "2026-12-17T06:58:16-08:00",
   "status": "success",
-  "gameCount": 86,
+  "gameCount": 90,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 99,
-    "productPages": 140,
+    "candidateCount": 101,
+    "productPages": 145,
     "coverage": "official-category",
     "notes": []
   },
@@ -53,41 +53,6 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0318/9bbcce38ac259a0fba212d760e8c51ff1a73c336d04cdba4.jpg?w=160&thumb=false"
     },
     {
-      "key": "fabb6f41ac9d4a739819",
-      "id": null,
-      "conceptId": "10020088",
-      "region": "us",
-      "title": "Skautfold: Knight's End",
-      "edition": null,
-      "publisher": "RED ART GAMES",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-17",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-17",
-      "releaseAt": "2026-12-17T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10020088",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2313/4434ad635ecdb177d0f83ba75cd7c37a6395ad9e24673191.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "fabb6f41ac9d4a739819",
-          "id": null,
-          "title": "Skautfold: Knight's End",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10020088",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2810/2d16264612acd0c6dadc98032a4343218375ab2120ba6eef.png?w=160&thumb=false"
-    },
-    {
       "key": "b25415e6da99084b6850",
       "id": null,
       "conceptId": "10017175",
@@ -96,7 +61,7 @@
       "edition": null,
       "publisher": "Markt+Technik Verlag GmbH",
       "platform": "ps5",
-      "releaseDateRaw": "12/18/2026 12:00 AM UTC",
+      "releaseDateRaw": "2026-12-18",
       "datePrecision": "day",
       "releaseDate": "2026-12-18",
       "releaseAt": "2026-12-18T00:00:00+00:00",
@@ -131,7 +96,7 @@
       "edition": null,
       "publisher": "GLACIER LTD",
       "platform": "ps5",
-      "releaseDateRaw": "12/18/2026 05:00 AM UTC",
+      "releaseDateRaw": "2026-12-18",
       "datePrecision": "day",
       "releaseDate": "2026-12-18",
       "releaseAt": "2026-12-18T05:00:00+00:00",
@@ -401,6 +366,76 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2410/dedd276f213455f470ab8bce3450c4058fccdd4ca1f80376.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "JP5784-PPSA40160_00-13ZTZTGAME000000",
+      "id": "JP5784-PPSA40160_00-13ZTZTGAME000000",
+      "conceptId": "10020705",
+      "region": "us",
+      "title": "13Z: The Zodiac Trials",
+      "edition": "Standard Edition",
+      "publisher": "CLOUDED LEOPARD ENTERTAINMENT INC.",
+      "platform": "ps5",
+      "releaseDateRaw": "1/14/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-14",
+      "releaseAt": "2027-01-14T05:00:00+00:00",
+      "price": 24.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": {
+        "scope": "member",
+        "price": 22.49,
+        "originalPrice": 24.99,
+        "discountPercent": 10.0,
+        "startsAt": null,
+        "endsAt": "2027-01-14T05:00:00.000Z",
+        "endsAtRaw": "2027-01-14T05:00:00.000Z"
+      },
+      "url": "https://store.playstation.com/en-us/product/JP5784-PPSA40160_00-13ZTZTGAME000000",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2607/52f5bda3563dff6457abf73790d8044bec75ff63a7aab695.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "JP5784-PPSA40160_00-13ZTZTGAME000000",
+          "id": "JP5784-PPSA40160_00-13ZTZTGAME000000",
+          "title": "13Z: The Zodiac Trials",
+          "edition": "Standard Edition",
+          "url": "https://store.playstation.com/en-us/product/JP5784-PPSA40160_00-13ZTZTGAME000000",
+          "price": 24.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 22.49,
+            "originalPrice": 24.99,
+            "discountPercent": 10.0,
+            "startsAt": null,
+            "endsAt": "2027-01-14T05:00:00.000Z",
+            "endsAtRaw": "2027-01-14T05:00:00.000Z"
+          }
+        },
+        {
+          "key": "JP5784-PPSA40160_00-13ZTZTDDX0000000",
+          "id": "JP5784-PPSA40160_00-13ZTZTDDX0000000",
+          "title": "13Z: The Zodiac Trials Digital Deluxe Edition",
+          "edition": "Digital Deluxe Edition",
+          "url": "https://store.playstation.com/en-us/product/JP5784-PPSA40160_00-13ZTZTDDX0000000",
+          "price": 32.49,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 29.24,
+            "originalPrice": 32.49,
+            "discountPercent": 10.0,
+            "startsAt": null,
+            "endsAt": "2027-01-14T05:00:00.000Z",
+            "endsAtRaw": "2027-01-14T05:00:00.000Z"
+          }
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2610/15d03ad8821b0ed37b8c78fb0b01a56bca61b3d862000ca0.png?w=160&thumb=false"
     },
     {
       "key": "547e04f688740ec2cb1e",
@@ -1217,6 +1252,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0213/6ea3f4775740fe8b581d38f81680221f5ec99c37be78ec49.png?w=160&thumb=false"
+    },
+    {
+      "key": "cac8e6d0716b55df0d5a",
+      "id": null,
+      "conceptId": "10014061",
+      "region": "us",
+      "title": "Panzer Dragoon Zwei: Remake",
+      "edition": null,
+      "publisher": "FOREVER ENTERTAINMENT S. A.",
+      "platform": "ps5",
+      "releaseDateRaw": "1/21/2027 11:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-21",
+      "releaseAt": "2027-01-21T11:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10014061",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202603/2710/61e81a7832e5703b86c5371893862533403c10d5b8ffa65b.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "cac8e6d0716b55df0d5a",
+          "id": null,
+          "title": "Panzer Dragoon Zwei: Remake",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10014061",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202603/2710/90a857b45225a30131923cbc207bbd3ff66b6c631566fcf1.jpg?w=160&thumb=false"
     },
     {
       "key": "UP6312-PPSA32152_00-0081086881064115",
@@ -2753,6 +2823,76 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2520/3193ddaf4dfc960c31c2293dd84a839e29909ad1f7781a45.jpg?w=160&thumb=false"
     },
     {
+      "key": "UP0102-PPSA35102_00-MMDODELUXE000001",
+      "id": "UP0102-PPSA35102_00-MMDODELUXE000001",
+      "conceptId": "10017963",
+      "region": "us",
+      "title": "Mega Man: Dual Override Deluxe Edition PS4 & PS5",
+      "edition": "Deluxe Edition",
+      "publisher": "Capcom U.S.A., Inc.",
+      "platform": "ps5",
+      "releaseDateRaw": "4/23/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-23",
+      "releaseAt": "2027-04-23T04:00:00+00:00",
+      "price": 49.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/product/UP0102-PPSA35102_00-MMDODELUXE000001",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1304/8221ff30e5cd9b719d97fad6db7b5e7823943afa0bab358c.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP0102-PPSA35102_00-MMDODELUXE000001",
+          "id": "UP0102-PPSA35102_00-MMDODELUXE000001",
+          "title": "Mega Man: Dual Override Deluxe Edition PS4 & PS5",
+          "edition": "Deluxe Edition",
+          "url": "https://store.playstation.com/en-us/product/UP0102-PPSA35102_00-MMDODELUXE000001",
+          "price": 49.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1304/dced1358187c2493cdcc04d3798bf31c5aa90c265ac0d73a.png?w=160&thumb=false"
+    },
+    {
+      "key": "UP0102-PPSA35102_00-MMDOSTANDARD0001",
+      "id": "UP0102-PPSA35102_00-MMDOSTANDARD0001",
+      "conceptId": "10017963",
+      "region": "us",
+      "title": "Mega Man: Dual Override PS4 & PS5",
+      "edition": "Standard Edition",
+      "publisher": "Capcom U.S.A., Inc.",
+      "platform": "ps5",
+      "releaseDateRaw": "4/23/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-23",
+      "releaseAt": "2027-04-23T04:00:00+00:00",
+      "price": 39.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/product/UP0102-PPSA35102_00-MMDOSTANDARD0001",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/d2d2d93fbdd2eb80d6bdef670721952beed51cea5dd8935e.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP0102-PPSA35102_00-MMDOSTANDARD0001",
+          "id": "UP0102-PPSA35102_00-MMDOSTANDARD0001",
+          "title": "Mega Man: Dual Override PS4 & PS5",
+          "edition": "Standard Edition",
+          "url": "https://store.playstation.com/en-us/product/UP0102-PPSA35102_00-MMDOSTANDARD0001",
+          "price": 39.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0907/2a536a77db071f66a8b02c454e0e2205618b75de5e3c91f5.png?w=160&thumb=false"
+    },
+    {
       "key": "UP1018-PPSA27684_00-INJUSTICE3000000",
       "id": "UP1018-PPSA27684_00-INJUSTICE3000000",
       "conceptId": "10013591",
@@ -3239,6 +3379,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1616/48f02121f9b076a009ebd80d946d0d35e09cf5bd9efbc085.png?w=160&thumb=false"
+    },
+    {
+      "key": "046b8c0292236f38175a",
+      "id": null,
+      "conceptId": "10016992",
+      "region": "us",
+      "title": "PitterPot Cursed Thicket",
+      "edition": null,
+      "publisher": "TreeFall Studios L.L.C.",
+      "platform": "ps5",
+      "releaseDateRaw": "2026",
+      "datePrecision": "year",
+      "releaseDate": null,
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10016992",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1419/c2dee012000780b5b4f19f99eed5aa9315c1d99c398f5815.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "046b8c0292236f38175a",
+          "id": null,
+          "title": "PitterPot Cursed Thicket",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10016992",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1419/aa75ac9040c34994df5c08a180ca8ecba2d5e9532900e7c2.png?w=160&thumb=false"
     },
     {
       "key": "5d6791771f6801646291",

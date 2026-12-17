@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "status": "success",
   "targetCurrency": "CNY",
-  "quoteDate": "2026-12-16",
-  "updatedAt": "2026-12-16T22:58:42+00:00",
+  "quoteDate": "2026-12-17",
+  "updatedAt": "2026-12-17T14:58:17+00:00",
   "rates": {
-    "USD": 6.711789985052317,
-    "JPY": 0.04142717102986968,
-    "HKD": 0.8567220777981827
+    "USD": 6.70506955466343,
+    "JPY": 0.0415974514914567,
+    "HKD": 0.8559544241037376
   },
   "source": {
     "name": "European Central Bank",
