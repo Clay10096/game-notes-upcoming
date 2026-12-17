@@ -5,51 +5,17 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-17T07:36:13+09:00",
+  "updatedAt": "2026-12-18T04:41:05+09:00",
   "status": "success",
-  "gameCount": 76,
+  "gameCount": 77,
   "source": {
     "name": "Nintendo JP official Switch 2 search",
     "url": "https://www.nintendo.com/jp/games/switch2/index.html",
-    "candidateCount": 1064,
+    "candidateCount": 1067,
     "coverage": "official-search",
     "notes": []
   },
   "games": [
-    {
-      "key": "70010000132166",
-      "id": "70010000132166",
-      "conceptId": null,
-      "region": "jp",
-      "title": "The Precinct",
-      "edition": null,
-      "publisher": "Kwalee",
-      "platform": "switch2",
-      "releaseDateRaw": "2026.12.18",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-18",
-      "releaseAt": null,
-      "price": 3410.0,
-      "originalPrice": null,
-      "currency": "JPY",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store-jp.nintendo.com/item/software/D70010000132166",
-      "image": "https://img-eshop.cdn.nintendo.net/i/e7b4094f117464c71f7a69b81738e06653fbb30fbbc7eef1ff7dd33cd8424c5e.jpg",
-      "versions": [
-        {
-          "key": "70010000132166",
-          "id": "70010000132166",
-          "title": "The Precinct",
-          "edition": null,
-          "url": "https://store-jp.nintendo.com/item/software/D70010000132166",
-          "price": 3410.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ]
-    },
     {
       "key": "70010000141130",
       "id": "70010000141130",
@@ -1194,6 +1160,40 @@
       ]
     },
     {
+      "key": "70010000138184",
+      "id": "70010000138184",
+      "conceptId": null,
+      "region": "jp",
+      "title": "絵本シリーズ 「嘘つき姫」の章/「わるい王様」の章",
+      "edition": null,
+      "publisher": "日本一ソフトウェア",
+      "platform": "switch2",
+      "releaseDateRaw": "2027.2.25",
+      "datePrecision": "day",
+      "releaseDate": "2027-02-25",
+      "releaseAt": null,
+      "price": 5478.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store-jp.nintendo.com/item/software/D70010000138184",
+      "image": "https://img-eshop.cdn.nintendo.net/i/a8c0ea67e05d092cfd2cf076ed2c478807cc5f49299a607932f66f615fdda918.jpg",
+      "versions": [
+        {
+          "key": "70010000138184",
+          "id": "70010000138184",
+          "title": "絵本シリーズ 「嘘つき姫」の章/「わるい王様」の章",
+          "edition": null,
+          "url": "https://store-jp.nintendo.com/item/software/D70010000138184",
+          "price": 5478.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
       "key": "70010000113325",
       "id": "70010000113325",
       "conceptId": null,
@@ -1731,6 +1731,40 @@
           "edition": null,
           "url": "https://store-jp.nintendo.com/item/software/D70010000130409",
           "price": 9900.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000133890",
+      "id": "70010000133890",
+      "conceptId": null,
+      "region": "jp",
+      "title": "ロックマン: デュアル オーバーライド",
+      "edition": null,
+      "publisher": "カプコン",
+      "platform": "switch2",
+      "releaseDateRaw": "2027.4.23",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-23",
+      "releaseAt": null,
+      "price": 5490.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store-jp.nintendo.com/item/software/D70010000133890",
+      "image": "https://img-eshop.cdn.nintendo.net/i/bf7c8a6a401b44c3840dfab678eb8413e2700c0d70e9a7cb66907c267dc8659c.jpg",
+      "versions": [
+        {
+          "key": "70010000133890",
+          "id": "70010000133890",
+          "title": "ロックマン: デュアル オーバーライド",
+          "edition": null,
+          "url": "https://store-jp.nintendo.com/item/software/D70010000133890",
+          "price": 5490.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null

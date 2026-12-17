@@ -5,18 +5,88 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-17T07:37:48+09:00",
+  "updatedAt": "2026-12-18T04:42:35+09:00",
   "status": "success",
-  "gameCount": 55,
+  "gameCount": 56,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/ja-jp/category/0c9f6f09-d84c-433e-9acd-d7e222eef034/1",
-    "candidateCount": 72,
-    "productPages": 72,
+    "candidateCount": 74,
+    "productPages": 74,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
+    {
+      "key": "JP5784-PPSA40160_00-13ZTZTGAME000000",
+      "id": "JP5784-PPSA40160_00-13ZTZTGAME000000",
+      "conceptId": "10020705",
+      "region": "jp",
+      "title": "13Z -十三座戦記-",
+      "edition": "通常版",
+      "publisher": "CLOUDED LEOPARD ENTERTAINMENT INC.",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/1/13",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-13",
+      "releaseAt": "2027-01-13T15:00:00+00:00",
+      "price": 5280.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": {
+        "scope": "member",
+        "price": 4752.0,
+        "originalPrice": 5280.0,
+        "discountPercent": 10.0,
+        "startsAt": null,
+        "endsAt": "2027-01-13T15:00:00.000Z",
+        "endsAtRaw": "2027-01-13T15:00:00.000Z"
+      },
+      "url": "https://store.playstation.com/ja-jp/product/JP5784-PPSA40160_00-13ZTZTGAME000000",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2607/af4ae6829829f2f185c5c382440f3b059a4b0ea473e7c1cd.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "JP5784-PPSA40160_00-13ZTZTGAME000000",
+          "id": "JP5784-PPSA40160_00-13ZTZTGAME000000",
+          "title": "13Z -十三座戦記-",
+          "edition": "通常版",
+          "url": "https://store.playstation.com/ja-jp/product/JP5784-PPSA40160_00-13ZTZTGAME000000",
+          "price": 5280.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 4752.0,
+            "originalPrice": 5280.0,
+            "discountPercent": 10.0,
+            "startsAt": null,
+            "endsAt": "2027-01-13T15:00:00.000Z",
+            "endsAtRaw": "2027-01-13T15:00:00.000Z"
+          }
+        },
+        {
+          "key": "JP5784-PPSA40160_00-13ZTZTDDX0000000",
+          "id": "JP5784-PPSA40160_00-13ZTZTDDX0000000",
+          "title": "13Z -十三座戦記- デジタルデラックス版",
+          "edition": "デジタルデラックス版",
+          "url": "https://store.playstation.com/ja-jp/product/JP5784-PPSA40160_00-13ZTZTDDX0000000",
+          "price": 6380.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 5742.0,
+            "originalPrice": 6380.0,
+            "discountPercent": 10.0,
+            "startsAt": null,
+            "endsAt": "2027-01-13T15:00:00.000Z",
+            "endsAtRaw": "2027-01-13T15:00:00.000Z"
+          }
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2610/a10a7bc36385b364f8a470dd6fc546144d0da2c7432e0ac7.png?w=160&thumb=false"
+    },
     {
       "key": "JP0365-PPSA34958_00-0812426474245999",
       "id": "JP0365-PPSA34958_00-0812426474245999",
