@@ -5,18 +5,88 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-12-17T06:58:41+08:00",
+  "updatedAt": "2026-12-18T04:25:34+08:00",
   "status": "success",
-  "gameCount": 61,
+  "gameCount": 62,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/zh-hant-hk/category/3bf499d7-7acf-4931-97dd-2667494ee2c9/1",
-    "candidateCount": 77,
-    "productPages": 77,
+    "candidateCount": 79,
+    "productPages": 79,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
+    {
+      "key": "JP5784-PPSA40160_00-13ZTZTGAME000000",
+      "id": "JP5784-PPSA40160_00-13ZTZTGAME000000",
+      "conceptId": "10020705",
+      "region": "hk",
+      "title": "13Z: 生肖試煉 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
+      "edition": "一般版",
+      "publisher": "CLOUDED LEOPARD ENTERTAINMENT INC.",
+      "platform": "ps5",
+      "releaseDateRaw": "2027-01-13",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-13",
+      "releaseAt": "2027-01-13T16:00:00+00:00",
+      "price": 194.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": {
+        "scope": "member",
+        "price": 174.6,
+        "originalPrice": 194.0,
+        "discountPercent": 10.0,
+        "startsAt": null,
+        "endsAt": "2027-01-13T16:00:00.000Z",
+        "endsAtRaw": "2027-01-13T16:00:00.000Z"
+      },
+      "url": "https://store.playstation.com/zh-hant-hk/product/JP5784-PPSA40160_00-13ZTZTGAME000000",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2607/b6ad065217f4d241076f9433cb29326ed083212b2addb287.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "JP5784-PPSA40160_00-13ZTZTGAME000000",
+          "id": "JP5784-PPSA40160_00-13ZTZTGAME000000",
+          "title": "13Z: 生肖試煉 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
+          "edition": "一般版",
+          "url": "https://store.playstation.com/zh-hant-hk/product/JP5784-PPSA40160_00-13ZTZTGAME000000",
+          "price": 194.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 174.6,
+            "originalPrice": 194.0,
+            "discountPercent": 10.0,
+            "startsAt": null,
+            "endsAt": "2027-01-13T16:00:00.000Z",
+            "endsAtRaw": "2027-01-13T16:00:00.000Z"
+          }
+        },
+        {
+          "key": "JP5784-PPSA40160_00-13ZTZTDDX0000000",
+          "id": "JP5784-PPSA40160_00-13ZTZTDDX0000000",
+          "title": "13Z: 生肖試煉 數位豪華版 (中日英韓文版)",
+          "edition": "數位豪華版",
+          "url": "https://store.playstation.com/zh-hant-hk/product/JP5784-PPSA40160_00-13ZTZTDDX0000000",
+          "price": 253.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 227.7,
+            "originalPrice": 253.0,
+            "discountPercent": 10.0,
+            "startsAt": null,
+            "endsAt": "2027-01-13T16:00:00.000Z",
+            "endsAtRaw": "2027-01-13T16:00:00.000Z"
+          }
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2610/9a4ec1f98c4f690ba67c38734c2c7ca0da09a99865d71ace.png?w=160&thumb=false"
+    },
     {
       "key": "JP0365-PPSA34958_00-0812426474245999",
       "id": "JP0365-PPSA34958_00-0812426474245999",
@@ -1191,7 +1261,7 @@
       "id": "JP0106-PPSA37010_00-KARIA10000MASTER",
       "conceptId": "10019113",
       "region": "hk",
-      "title": "卡莉亞的鍊金工房 ～夜之王國與追憶之道標～ (中日英韓文版)",
+      "title": "卡莉亞的鍊金工房 ～夜之王國與追憶之道標～ (簡體中文, 韓文, 英文, 繁體中文, 日文)",
       "edition": "一般版",
       "publisher": "KOEI TECMO GAMES CO., LTD.",
       "platform": "ps5",
@@ -1210,7 +1280,7 @@
         {
           "key": "JP0106-PPSA37010_00-KARIA10000MASTER",
           "id": "JP0106-PPSA37010_00-KARIA10000MASTER",
-          "title": "卡莉亞的鍊金工房 ～夜之王國與追憶之道標～ (中日英韓文版)",
+          "title": "卡莉亞的鍊金工房 ～夜之王國與追憶之道標～ (簡體中文, 韓文, 英文, 繁體中文, 日文)",
           "edition": "一般版",
           "url": "https://store.playstation.com/zh-hant-hk/product/JP0106-PPSA37010_00-KARIA10000MASTER",
           "price": 528.0,
@@ -1911,7 +1981,7 @@
       "datePrecision": "day",
       "releaseDate": "2027-04-07",
       "releaseAt": "2027-04-07T16:00:00+00:00",
-      "price": 568.0,
+      "price": 468.0,
       "originalPrice": null,
       "currency": "HKD",
       "offer": null,
@@ -1925,7 +1995,7 @@
           "title": "EXODUS (簡體中文, 韓文, 英文, 日文)",
           "edition": "標準版",
           "url": "https://store.playstation.com/zh-hant-hk/product/UP2037-PPSA27834_00-0502247007927604",
-          "price": 568.0,
+          "price": 468.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null

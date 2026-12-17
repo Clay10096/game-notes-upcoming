@@ -5,13 +5,13 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-12-17T06:57:08+08:00",
+  "updatedAt": "2026-12-18T04:23:41+08:00",
   "status": "success",
-  "gameCount": 23,
+  "gameCount": 27,
   "source": {
     "name": "Nintendo HK Switch 2 lineup and official price service",
     "url": "https://www.nintendo.com/hk/games/switch2/lineup",
-    "candidateCount": 658,
+    "candidateCount": 668,
     "coverage": "official-lineup",
     "notes": []
   },
@@ -46,6 +46,56 @@
           "price": 148.0,
           "originalPrice": null,
           "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000137716",
+      "id": "70010000137716",
+      "conceptId": null,
+      "region": "hk",
+      "title": "大家一起找！嘛逗哩咔 -魔法租房-的出口",
+      "edition": null,
+      "publisher": "GIFT TEN INDUSTRY",
+      "platform": "switch2",
+      "releaseDateRaw": "2026-12-24",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-24",
+      "releaseAt": null,
+      "price": 64.0,
+      "originalPrice": 72.0,
+      "currency": "HKD",
+      "offer": {
+        "scope": "public",
+        "price": 64.0,
+        "originalPrice": 72.0,
+        "discountPercent": 11.1,
+        "startsAt": "2026-12-16T16:00:00Z",
+        "endsAt": "2026-12-23T15:59:59Z",
+        "endsAtRaw": "2026-12-23T15:59:59Z"
+      },
+      "memberOffer": null,
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000137716",
+      "image": "https://images.ctfassets.net/o5v89n4kg6h4/70010000137716cb4e3565f98c11f194efa91ef9187bcf/c1e96eb9e025d542f90d446847dbf06d/5a03797c35b0c5f36fc9c350576a292d7327e43f7e7af9e5071e716e08889b5b.jpg?w=400&fm=webp",
+      "versions": [
+        {
+          "key": "70010000137716",
+          "id": "70010000137716",
+          "title": "大家一起找！嘛逗哩咔 -魔法租房-的出口",
+          "edition": null,
+          "url": "https://ec.nintendo.com/HK/zh/titles/70010000137716",
+          "price": 64.0,
+          "originalPrice": 72.0,
+          "offer": {
+            "scope": "public",
+            "price": 64.0,
+            "originalPrice": 72.0,
+            "discountPercent": 11.1,
+            "startsAt": "2026-12-16T16:00:00Z",
+            "endsAt": "2026-12-23T15:59:59Z",
+            "endsAtRaw": "2026-12-23T15:59:59Z"
+          },
           "memberOffer": null
         }
       ]
@@ -119,6 +169,40 @@
       ]
     },
     {
+      "key": "70010000140960",
+      "id": "70010000140960",
+      "conceptId": null,
+      "region": "hk",
+      "title": "破碎怪談：切勿直視",
+      "edition": null,
+      "publisher": "Serafini Productions",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-01-11",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-11",
+      "releaseAt": null,
+      "price": 78.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000140960",
+      "image": "https://images.ctfassets.net/o5v89n4kg6h4/70010000140960b877657bf98c11f196f2650f3ba2f74f/e1e582c5af92718e8119fac68fd49888/d653d9c6248542c40fe5ea319bb87487a67cb4d40a69ddce1c1612413f822d86.jpg?w=400&fm=webp",
+      "versions": [
+        {
+          "key": "70010000140960",
+          "id": "70010000140960",
+          "title": "破碎怪談：切勿直視",
+          "edition": null,
+          "url": "https://ec.nintendo.com/HK/zh/titles/70010000140960",
+          "price": 78.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
       "key": "70010000104546",
       "id": "70010000104546",
       "conceptId": null,
@@ -146,6 +230,40 @@
           "edition": null,
           "url": "https://ec.nintendo.com/HK/zh/titles/70010000104546",
           "price": 338.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000140331",
+      "id": "70010000140331",
+      "conceptId": null,
+      "region": "hk",
+      "title": "Delve Survivors™: A Dungeon Roguelike",
+      "edition": null,
+      "publisher": "NGJ",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-01-21",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-21",
+      "releaseAt": null,
+      "price": 173.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000140331",
+      "image": "https://images.ctfassets.net/o5v89n4kg6h4/70010000140331b082f15df98c11f18b88ed7bffa7d2f9/247b1c4a16bc018590f5647ffd41909c/0c149842fece40ffbbbf88c932cecc42116f10528198e61293fdc32ec7648632.jpg?w=400&fm=webp",
+      "versions": [
+        {
+          "key": "70010000140331",
+          "id": "70010000140331",
+          "title": "Delve Survivors™: A Dungeon Roguelike",
+          "edition": null,
+          "url": "https://ec.nintendo.com/HK/zh/titles/70010000140331",
+          "price": 173.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
@@ -706,6 +824,40 @@
           "edition": null,
           "url": "https://ec.nintendo.com/HK/zh/titles/70010000130412",
           "price": 528.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000133891",
+      "id": "70010000133891",
+      "conceptId": null,
+      "region": "hk",
+      "title": "ROCKMAN: Dual Override",
+      "edition": null,
+      "publisher": "CAPCOM",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-04-23",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-23",
+      "releaseAt": null,
+      "price": 298.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://ec.nintendo.com/HK/zh/titles/70010000133891",
+      "image": "https://images.ctfassets.net/o5v89n4kg6h4/70010000133891e302c274f9a611f19dbcfdf6213134a2/738b5cb2de819f49faf34e914d1cfb83/c22db7f3fca6cab2b8b2560116d0cc6b1171de2731dbf533fc4617f5f987909d.jpg?w=400&fm=webp",
+      "versions": [
+        {
+          "key": "70010000133891",
+          "id": "70010000133891",
+          "title": "ROCKMAN: Dual Override",
+          "edition": null,
+          "url": "https://ec.nintendo.com/HK/zh/titles/70010000133891",
+          "price": 298.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
