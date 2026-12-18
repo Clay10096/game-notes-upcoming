@@ -5,7 +5,7 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-18T04:42:35+09:00",
+  "updatedAt": "2026-12-19T04:43:28+09:00",
   "status": "success",
   "gameCount": 56,
   "source": {
@@ -1933,7 +1933,7 @@
           "title": "EXODUS - デジタルデラックスエディション",
           "edition": "デジタルデラックスエディション",
           "url": "https://store.playstation.com/ja-jp/product/UP2037-PPSA27834_00-0793341951622807",
-          "price": 11220.0,
+          "price": 10230.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null

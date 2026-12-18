@@ -5,13 +5,13 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-18T04:41:05+09:00",
+  "updatedAt": "2026-12-19T04:41:50+09:00",
   "status": "success",
-  "gameCount": 77,
+  "gameCount": 79,
   "source": {
     "name": "Nintendo JP official Switch 2 search",
     "url": "https://www.nintendo.com/jp/games/switch2/index.html",
-    "candidateCount": 1067,
+    "candidateCount": 1072,
     "coverage": "official-search",
     "notes": []
   },
@@ -1564,6 +1564,17 @@
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
+        },
+        {
+          "key": "70070000043089",
+          "id": "70070000043089",
+          "title": "The Duskbloods デジタルデラックスエディション",
+          "edition": null,
+          "url": "https://store-jp.nintendo.com/item/software/D70070000043089",
+          "price": 9900.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
         }
       ]
     },
@@ -1595,6 +1606,40 @@
           "edition": null,
           "url": "https://www.nintendo.com/jp/games/switch2/index.html",
           "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70070000041023",
+      "id": "70070000041023",
+      "conceptId": null,
+      "region": "jp",
+      "title": "スパイロ™ 遥かなる世界へ - デジタルデラックス版",
+      "edition": null,
+      "publisher": "Activision",
+      "platform": "switch2",
+      "releaseDateRaw": "2027.3.30",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-30",
+      "releaseAt": null,
+      "price": 8200.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store-jp.nintendo.com/item/software/D70070000041023",
+      "image": "https://img-eshop.cdn.nintendo.net/i/715bd996290ecc36ce93d2b9ee6786812a95981ef8acbcde5bd3839cab9fa2b5.jpg",
+      "versions": [
+        {
+          "key": "70070000041023",
+          "id": "70070000041023",
+          "title": "スパイロ™ 遥かなる世界へ - デジタルデラックス版",
+          "edition": null,
+          "url": "https://store-jp.nintendo.com/item/software/D70070000041023",
+          "price": 8200.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
@@ -1738,6 +1783,40 @@
       ]
     },
     {
+      "key": "70070000041909",
+      "id": "70070000041909",
+      "conceptId": null,
+      "region": "jp",
+      "title": "インジャスティス™ 3：プレミアムエディション / Injustice™ 3: Premium Edition",
+      "edition": null,
+      "publisher": "WB Games",
+      "platform": "switch2",
+      "releaseDateRaw": "2027.4.22",
+      "datePrecision": "day",
+      "releaseDate": "2027-04-22",
+      "releaseAt": null,
+      "price": 9680.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store-jp.nintendo.com/item/software/D70070000041909",
+      "image": "https://img-eshop.cdn.nintendo.net/i/73668006d7e0d1e69bf2cb6fb903b686b35b3ef8cf81c31b0d2666594a32c1dd.jpg",
+      "versions": [
+        {
+          "key": "70070000041909",
+          "id": "70070000041909",
+          "title": "インジャスティス™ 3：プレミアムエディション / Injustice™ 3: Premium Edition",
+          "edition": null,
+          "url": "https://store-jp.nintendo.com/item/software/D70070000041909",
+          "price": 9680.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
       "key": "70010000133890",
       "id": "70010000133890",
       "conceptId": null,
@@ -1765,6 +1844,17 @@
           "edition": null,
           "url": "https://store-jp.nintendo.com/item/software/D70010000133890",
           "price": 5490.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        },
+        {
+          "key": "70070000042024",
+          "id": "70070000042024",
+          "title": "ロックマン: デュアル オーバーライド デラックスエディション",
+          "edition": null,
+          "url": "https://store-jp.nintendo.com/item/software/D70070000042024",
+          "price": 6490.0,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
