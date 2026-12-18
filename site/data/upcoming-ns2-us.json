@@ -5,7 +5,7 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-17T06:55:47-08:00",
+  "updatedAt": "2026-12-18T06:46:20-08:00",
   "status": "success",
   "gameCount": 25,
   "source": {
@@ -87,40 +87,6 @@
       ]
     },
     {
-      "key": "70010000116641",
-      "id": "70010000116641",
-      "conceptId": null,
-      "region": "us",
-      "title": "The James Pond Legacy: The Pond Is Not Enough",
-      "edition": "Standard Edition",
-      "publisher": "System 3 Software",
-      "platform": "switch2",
-      "releaseDateRaw": "2027-01-15T00:00:00.000Z",
-      "datePrecision": "day",
-      "releaseDate": "2027-01-15",
-      "releaseAt": null,
-      "price": 24.99,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://www.nintendo.com/us/store/products/the-james-pond-legacy-the-pond-is-not-enough-switch-2/",
-      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000116641/cc8dd5c919d886959f7f76d741d415892b9044486238f32233aaaf93e7a87f6f",
-      "versions": [
-        {
-          "key": "70010000116641",
-          "id": "70010000116641",
-          "title": "The James Pond Legacy: The Pond Is Not Enough",
-          "edition": "Standard Edition",
-          "url": "https://www.nintendo.com/us/store/products/the-james-pond-legacy-the-pond-is-not-enough-switch-2/",
-          "price": 24.99,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ]
-    },
-    {
       "key": "70010000139380",
       "id": "70010000139380",
       "conceptId": null,
@@ -148,6 +114,40 @@
           "edition": "Standard Edition",
           "url": "https://www.nintendo.com/us/store/products/talaka-switch-2/",
           "price": 19.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000116641",
+      "id": "70010000116641",
+      "conceptId": null,
+      "region": "us",
+      "title": "The James Pond Legacy: The Pond Is Not Enough",
+      "edition": "Standard Edition",
+      "publisher": "System 3 Software",
+      "platform": "switch2",
+      "releaseDateRaw": "2027-01-26T00:00:00.000Z",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-26",
+      "releaseAt": null,
+      "price": 24.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/us/store/products/the-james-pond-legacy-the-pond-is-not-enough-switch-2/",
+      "image": "https://assets.nintendo.com/image/upload/f_auto,q_auto,w_160/store/software/switch2/70010000116641/cc8dd5c919d886959f7f76d741d415892b9044486238f32233aaaf93e7a87f6f",
+      "versions": [
+        {
+          "key": "70010000116641",
+          "id": "70010000116641",
+          "title": "The James Pond Legacy: The Pond Is Not Enough",
+          "edition": "Standard Edition",
+          "url": "https://www.nintendo.com/us/store/products/the-james-pond-legacy-the-pond-is-not-enough-switch-2/",
+          "price": 24.99,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
