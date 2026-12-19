@@ -5,53 +5,18 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-18T06:49:09-08:00",
+  "updatedAt": "2026-12-19T05:57:00-08:00",
   "status": "success",
-  "gameCount": 87,
+  "gameCount": 86,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 96,
-    "productPages": 141,
+    "candidateCount": 95,
+    "productPages": 140,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "75d3d6de0f909b47f38d",
-      "id": null,
-      "conceptId": "10021025",
-      "region": "us",
-      "title": "Outbreak Vengeance",
-      "edition": null,
-      "publisher": "Dead Drop Studios LLC",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-19",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-19",
-      "releaseAt": "2026-12-19T00:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10021025",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2512/f34c8a212105986eaac3a59b3195debad9420efeb666b2d0.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "75d3d6de0f909b47f38d",
-          "id": null,
-          "title": "Outbreak Vengeance",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10021025",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2512/5f0c1520e0906d876cb16de7fe0f224eb66b8f25bd8d4d96.png?w=160&thumb=false"
-    },
     {
       "key": "28f1426cf202594730f1",
       "id": null,
