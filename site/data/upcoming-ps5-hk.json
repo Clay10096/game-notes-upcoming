@@ -5,7 +5,7 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-12-21T03:53:31+08:00",
+  "updatedAt": "2026-12-22T06:54:28+08:00",
   "status": "success",
   "gameCount": 62,
   "source": {
@@ -1493,7 +1493,7 @@
       "id": "EP4133-PPSA40382_00-CLUTCHGAME000000",
       "conceptId": "10019480",
       "region": "hk",
-      "title": "CLUTCH (中日英韓文版)",
+      "title": "CLUTCH (簡體中文, 韓文, 英文, 繁體中文, 日文)",
       "edition": "STANDARD EDITION",
       "publisher": "Focus Entertainment",
       "platform": "ps5",
@@ -1512,7 +1512,7 @@
         {
           "key": "EP4133-PPSA40382_00-CLUTCHGAME000000",
           "id": "EP4133-PPSA40382_00-CLUTCHGAME000000",
-          "title": "CLUTCH (中日英韓文版)",
+          "title": "CLUTCH (簡體中文, 韓文, 英文, 繁體中文, 日文)",
           "edition": "STANDARD EDITION",
           "url": "https://store.playstation.com/zh-hant-hk/product/EP4133-PPSA40382_00-CLUTCHGAME000000",
           "price": 468.0,

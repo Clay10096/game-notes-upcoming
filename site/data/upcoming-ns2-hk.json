@@ -5,9 +5,9 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-12-21T03:51:29+08:00",
+  "updatedAt": "2026-12-22T06:52:43+08:00",
   "status": "success",
-  "gameCount": 27,
+  "gameCount": 26,
   "source": {
     "name": "Nintendo HK Switch 2 lineup and official price service",
     "url": "https://www.nintendo.com/hk/games/switch2/lineup",
@@ -16,40 +16,6 @@
     "notes": []
   },
   "games": [
-    {
-      "key": "70010000141131",
-      "id": "70010000141131",
-      "conceptId": null,
-      "region": "hk",
-      "title": "SOMBRAS: negative frames",
-      "edition": null,
-      "publisher": "Entalto Publishing",
-      "platform": "switch2",
-      "releaseDateRaw": "2026-12-22",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-22",
-      "releaseAt": null,
-      "price": 148.0,
-      "originalPrice": null,
-      "currency": "HKD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://ec.nintendo.com/HK/zh/titles/70010000141131",
-      "image": "https://images.ctfassets.net/o5v89n4kg6h4/70010000141131777b8953ef5511f1b443b72a6b9c17cb/911531e62123bad66ef14275ba36ca0b/e27f0d266c97e541dce403b99ca2ddbd5b8ac78b7888305ec347d363968ec166.jpg?w=400&fm=webp",
-      "versions": [
-        {
-          "key": "70010000141131",
-          "id": "70010000141131",
-          "title": "SOMBRAS: negative frames",
-          "edition": null,
-          "url": "https://ec.nintendo.com/HK/zh/titles/70010000141131",
-          "price": 148.0,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ]
-    },
     {
       "key": "70010000137716",
       "id": "70010000137716",
