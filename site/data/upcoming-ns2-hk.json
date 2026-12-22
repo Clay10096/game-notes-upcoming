@@ -5,13 +5,13 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-12-22T06:52:43+08:00",
+  "updatedAt": "2026-12-23T05:16:31+08:00",
   "status": "success",
   "gameCount": 26,
   "source": {
     "name": "Nintendo HK Switch 2 lineup and official price service",
     "url": "https://www.nintendo.com/hk/games/switch2/lineup",
-    "candidateCount": 669,
+    "candidateCount": 670,
     "coverage": "official-lineup",
     "notes": []
   },
