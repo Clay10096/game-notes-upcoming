@@ -399,25 +399,30 @@ def ps_candidates(client, region):
         # product IDs must be resolved from their official detail pages.
         entries = []
         if products:
-            entries = [(p.get("id"), p) for p in products]
+            entries = [(p.get("id"), p, None) for p in products]
         elif concepts:
             for concept in concepts:
+                concept_id = concept["id"]
+                if not isinstance(concept_id, str) or not re.fullmatch(r"\d{1,20}", concept_id):
+                    raise SourceError("PlayStation coming-soon concept ID missing")
                 linked = concept.get("products")
                 if not isinstance(linked, list):
                     raise SourceError("PlayStation coming-soon concept products missing")
                 if linked:
-                    entries.extend((p.get("id"), None) for p in linked)
+                    # Preserve the official concept link separately from the
+                    # product row: a concept price may belong to another edition.
+                    entries.extend((p.get("id"), None, concept_id) for p in linked)
                 else:
                     # Announced games have a concept page before a purchasable
                     # product exists. An entire valid page can contain these.
-                    entries.append((concept["id"], concept))
-        for uid, row in entries:
+                    entries.append((concept_id, concept, None))
+        for uid, row, concept_id in entries:
             pattern = r"\d{1,20}" if row is not None and concepts and not products else r"[A-Z0-9_-]{16,80}"
             if not uid or not re.fullmatch(pattern, uid):
                 raise SourceError("PlayStation coming-soon product ID missing")
             if uid not in seen:
                 seen.add(uid)
-                result.append((uid, row))
+                result.append((uid, row, concept_id))
         if page.get("isLast"):
             break
     else:
@@ -427,9 +432,10 @@ def ps_candidates(client, region):
     return result, total
 
 
-def ps_detail(markup, uid, region, listing_row):
+def ps_detail(markup, uid, region, listing_row, *, concept_page_id=None):
     tree = html.fromstring(markup)
     product = {}
+    page_concept = {}
     ctas = []
     for script in tree.xpath('//script[@type="application/json"]'):
         try:
@@ -439,9 +445,23 @@ def ps_detail(markup, uid, region, listing_row):
         cache = payload.get("cache") or {}
         part = cache.get(f"Product:{uid}") or {}
         product.update(part)
+        if concept_page_id is not None:
+            page_concept.update(cache.get(f"Concept:{concept_page_id}") or {})
         ctas.extend(v for k, v in cache.items() if k.startswith("GameCTA:") and uid in k and isinstance(v, dict) and v.get("local"))
     if product.get("id") != uid:
         raise IncompletePSPage(f"PlayStation product detail missing identity: {uid}")
+    if concept_page_id is not None:
+        # A concept page can contain multiple editions. Its visible release
+        # label and CTA describe the default product, so only accept a fallback
+        # when that exact product and its parent concept are confirmed.
+        if (tree.get("lang", "").lower() != PS_PATHS[region]
+                or page_concept.get("id") != concept_page_id
+                or (page_concept.get("defaultProduct") or {}).get("__ref") != f"Product:{uid}"
+                or (product.get("concept") or {}).get("__ref") != f"Concept:{concept_page_id}"):
+            raise IncompletePSPage(f"PlayStation concept {concept_page_id} did not verify default product {uid}")
+        if (not product.get("storeDisplayClassification")
+                or not isinstance(product.get("platforms"), list)):
+            raise IncompletePSPage(f"PlayStation concept detail missing product eligibility: {uid}")
     if product.get("storeDisplayClassification") not in PS_TYPES or "PS5" not in product.get("platforms", []):
         return None
     if EXCLUDE_WORDS.search(product.get("name") or ""):
@@ -584,25 +604,35 @@ def ps_concept_detail(markup, uid, region, listing_row):
     return game
 
 
-def ps_page_game(client, url, uid, region, row, announced):
+def ps_page_game(client, url, uid, region, row, announced, *, concept_id=None):
     parser = ps_concept_detail if announced else ps_detail
     try:
         return parser(client.request(url), uid, region, row)
     except IncompletePSPage:
         # The store CDN can serve an HTTP 200 shell with no product payload.
-        # Revalidate once against the same official page; never skip a product
-        # or publish a partial list when its identity still cannot be verified.
         fresh_url = query_url(url, {"refresh": datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S%f")})
-        return parser(client.request(fresh_url, headers={"Cache-Control": "no-cache"}), uid, region, row)
+        try:
+            return parser(client.request(fresh_url, headers={"Cache-Control": "no-cache"}), uid, region, row)
+        except IncompletePSPage:
+            if announced or not concept_id:
+                raise
+            # The official concept page is a second route to its default
+            # product. The parser verifies the region, concept, and exact SKU
+            # before using any detail; other incomplete pages still fail.
+            concept_url = f"https://store.playstation.com/{PS_PATHS[region]}/concept/{concept_id}"
+            game = ps_detail(client.request(concept_url, headers={"Cache-Control": "no-cache"}),
+                             uid, region, row, concept_page_id=concept_id)
+            print(f"PlayStation {region.upper()} product {uid}: verified via concept {concept_id}")
+            return game
 
 
 def scrape_ps(client, region, now):
     candidates, total = ps_candidates(client, region)
     games = []
-    for uid, row in candidates:
+    for uid, row, concept_id in candidates:
         announced = bool(re.fullmatch(r"\d{1,20}", uid))
         url = f"https://store.playstation.com/{PS_PATHS[region]}/{'concept' if announced else 'product'}/{uid}"
-        g = ps_page_game(client, url, uid, region, row, announced)
+        g = ps_page_game(client, url, uid, region, row, announced, concept_id=concept_id)
         if g and still_upcoming(g, now):
             games.append(g)
     return games, {"name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
