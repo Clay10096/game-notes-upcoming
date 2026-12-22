@@ -5,53 +5,18 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-20T06:11:16-08:00",
+  "updatedAt": "2026-12-22T01:26:53-08:00",
   "status": "success",
   "gameCount": 86,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 95,
-    "productPages": 140,
+    "candidateCount": 102,
+    "productPages": 147,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "28f1426cf202594730f1",
-      "id": null,
-      "conceptId": "10021593",
-      "region": "us",
-      "title": "Conquest 2027",
-      "edition": null,
-      "publisher": "FMV Interactive Studio LLC",
-      "platform": "ps5",
-      "releaseDateRaw": "12/22/2026 05:00 AM UTC",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-22",
-      "releaseAt": "2026-12-22T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10021593",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1316/bcc5cf877ef08c24414e6d6d77f1ee2e367eabbc92e59b80.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "28f1426cf202594730f1",
-          "id": null,
-          "title": "Conquest 2027",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10021593",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1317/30c089ec62267f02609df727af912a829d5580d431f10bea.png?w=160&thumb=false"
-    },
     {
       "key": "c817f122cc6b42562eb1",
       "id": null,
@@ -61,7 +26,7 @@
       "edition": null,
       "publisher": "EastAsiaSoft",
       "platform": "ps5",
-      "releaseDateRaw": "12/23/2026 05:00 AM UTC",
+      "releaseDateRaw": "2026-12-23",
       "datePrecision": "day",
       "releaseDate": "2026-12-23",
       "releaseAt": "2026-12-23T05:00:00+00:00",
@@ -2996,41 +2961,6 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1800/6648deb4d2e442c200e3cebe36466ade1f0fd45a051095e7.png?w=160&thumb=false"
     },
     {
-      "key": "49e62e4c1e40708c3801",
-      "id": null,
-      "conceptId": "10018507",
-      "region": "us",
-      "title": "Cast n Chill",
-      "edition": null,
-      "publisher": "Wombat Brawler Pty Ltd",
-      "platform": "ps5",
-      "releaseDateRaw": null,
-      "datePrecision": "tbd",
-      "releaseDate": null,
-      "releaseAt": null,
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10018507",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0210/3a20610b427b209d89f2a9ee13bda9074f48053695f57b72.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "49e62e4c1e40708c3801",
-          "id": null,
-          "title": "Cast n Chill",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10018507",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0210/b1d3b72344eafdc75ee08371ae2c3653106f64b4509cb5b6.jpg?w=160&thumb=false"
-    },
-    {
       "key": "70d9a56fdb534cd4f1e9",
       "id": null,
       "conceptId": "10001991",
@@ -3099,6 +3029,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0204/60bbabc96a5a05f1c2b4ef96bdae5eb638c4ac09565dcebb.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "6211195a022d27e1b6d0",
+      "id": null,
+      "conceptId": "10014570",
+      "region": "us",
+      "title": "Exo-Calibre",
+      "edition": null,
+      "publisher": "EastAsiaSoft",
+      "platform": "ps5",
+      "releaseDateRaw": null,
+      "datePrecision": "tbd",
+      "releaseDate": null,
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10014570",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0705/d1b7724ff134fb328d3672859c2f6c726b1004bb40d23b1c.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "6211195a022d27e1b6d0",
+          "id": null,
+          "title": "Exo-Calibre",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10014570",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1605/88dfa15f35a024f0563f1506c28b65aef8f64e2a3e3139b0.png?w=160&thumb=false"
     },
     {
       "key": "2c5af24ef8569b4baaa1",
@@ -3309,6 +3274,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2413/401e8a565f90ef2391c7244497ae537748ce1fde7df7e649.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "ba589c0af54a17c7eb62",
+      "id": null,
+      "conceptId": "10016798",
+      "region": "us",
+      "title": "Villion:Code",
+      "edition": null,
+      "publisher": "Idea Factory International Inc.",
+      "platform": "ps5",
+      "releaseDateRaw": null,
+      "datePrecision": "tbd",
+      "releaseDate": null,
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10016798",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1319/24844016b6eb94bc769a3b73a84c9e0f2d45998f6969b40f.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "ba589c0af54a17c7eb62",
+          "id": null,
+          "title": "Villion:Code",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10016798",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1319/e20a57501615194b06bf19a9952ee9ea50994aee327afffd.jpg?w=160&thumb=false"
     },
     {
       "key": "67e112114002731d7bc1",
