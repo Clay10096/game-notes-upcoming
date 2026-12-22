@@ -6,7 +6,7 @@ import sys
 import tempfile
 import unittest
 from zoneinfo import ZoneInfo
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from common import SourceError
@@ -158,10 +158,70 @@ class UpcomingTests(unittest.TestCase):
                     "pageInfo": {"totalCount": 101, "offset": offset, "isLast": offset == 100}}}}
         candidates, total = ps_candidates(FixtureClient(), "us")
         self.assertEqual(total, 101)
-        self.assertEqual(candidates, [(product_id, None), ("10017135", last[0])])
+        self.assertEqual(candidates, [(product_id, None, first[0]["id"]), ("10017135", last[0], None)])
         first[0]["products"] = None
         with self.assertRaises(SourceError):
             ps_candidates(FixtureClient(), "us")
+
+    def test_product_detail_recovers_from_the_matching_official_concept(self):
+        uid = "EP2649-PPSA35877_00-0008468393818641"
+        concept_id = "10018495"
+        product_key, concept_key = f"Product:{uid}", f"Concept:{concept_id}"
+        product = {"id": uid, "name": "Farming Life : Agriculture Simulator",
+                   "releaseDate": "2026-09-10T12:00:00Z", "platforms": ["PS4", "PS5"],
+                   "storeDisplayClassification": "FULL_GAME", "concept": {"__ref": concept_key},
+                   "media": [{"type": "IMAGE", "role": "GAMEHUB_COVER_ART",
+                              "url": "https://image.api.playstation.com/example.jpg"}]}
+        concept = {"id": concept_id, "defaultProduct": {"__ref": product_key},
+                   "products": [{"__ref": product_key}], "releaseDate": {"type": "YEAR", "value": "2026-12-31T00:00:00Z"}}
+        cache = {product_key: product, concept_key: concept}
+        shell = '<html><body>Store loading</body></html>'
+        product_url = f"https://store.playstation.com/en-us/product/{uid}"
+        concept_url = f"https://store.playstation.com/en-us/concept/{concept_id}"
+
+        def markup(records, locale="en-us"):
+            return (f'<html lang="{locale}"><body><script type="application/json">'
+                    + json.dumps({"cache": records}) + '</script></body></html>')
+
+        client = Mock()
+        client.request.side_effect = [shell, shell, markup(cache)]
+        game = ps_page_game(client, product_url, uid, "us", None, False, concept_id=concept_id)
+        self.assertEqual(game["id"], uid)
+        self.assertEqual(game["conceptId"], concept_id)
+        self.assertEqual(game["releaseDate"], "2026-09-10")
+        self.assertEqual(game["url"], product_url)
+        self.assertFalse(still_upcoming(game, datetime(2026, 12, 22, tzinfo=ZoneInfo("America/Los_Angeles"))))
+        self.assertEqual(client.request.call_count, 3)
+        self.assertTrue(client.request.call_args_list[1].args[0].startswith(product_url + "?refresh="))
+        self.assertEqual(client.request.call_args_list[2].args, (concept_url,))
+        self.assertEqual(client.request.call_args_list[2].kwargs, {"headers": {"Cache-Control": "no-cache"}})
+
+        # A future product's own release and USD preorder price survive the
+        # fallback even when the concept has only an approximate date.
+        future_cache = deepcopy(cache)
+        future_cache[product_key]["releaseDate"] = "2027-02-01T12:00:00Z"
+        future_cache[f"GameCTA:PREORDER:{uid}"] = {"type": "PREORDER", "local": {"priceOrText": "$29.99"}}
+        client.request.side_effect = [shell, shell, markup(future_cache)]
+        future = ps_page_game(client, product_url, uid, "us", None, False, concept_id=concept_id)
+        self.assertEqual(future["price"], 29.99)
+        self.assertEqual(future["releaseDate"], "2027-02-01")
+
+        # Failure must remain explicit for a different region, a sibling
+        # edition, or a page containing only partial product metadata.
+        wrong_default = deepcopy(cache)
+        wrong_default[concept_key]["defaultProduct"] = {"__ref": "Product:OTHER-EDITION"}
+        wrong_parent = deepcopy(cache)
+        wrong_parent[product_key]["concept"] = {"__ref": "Concept:10000000"}
+        missing_eligibility = deepcopy(cache)
+        del missing_eligibility[product_key]["storeDisplayClassification"]
+        for fallback in (markup(cache, "en-gb"), markup(wrong_default), markup(wrong_parent),
+                         markup(missing_eligibility), markup({concept_key: concept})):
+            with self.subTest(fallback=fallback[:80]):
+                client = Mock()
+                client.request.side_effect = [shell, shell, fallback]
+                with self.assertRaises(SourceError):
+                    ps_page_game(client, product_url, uid, "us", None, False, concept_id=concept_id)
+                self.assertEqual(client.request.call_count, 3)
 
     def test_announced_concept_preserves_unpriced_release_and_platform(self):
         concept = {"id": "12345", "isAnnounce": True, "products": [], "defaultProduct": None,

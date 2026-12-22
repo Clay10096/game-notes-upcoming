@@ -1,9 +1,10 @@
 """Regression coverage for PS gateway errors carried inside HTTP 200 JSON."""
+import http.client
 import json
 from pathlib import Path
 import sys
 import unittest
-from unittest.mock import patch, call
+from unittest.mock import MagicMock, patch, call
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import common as transport
@@ -115,6 +116,51 @@ class PSJSONRetryTests(unittest.TestCase):
                 client.json(URL)
         request.assert_called_once()
         sleep.assert_not_called()
+
+    def test_truncated_category_document_retries_without_loading_partial_data(self):
+        partial = '{"data":{"categoryGridRetrieve":{"concepts":[{"media":[{"url":"https://image.api.playstation.com/vulcan/rn'
+        client = transport.Client(delay=0)
+        with patch.object(client, "request", side_effect=[partial, json.dumps(SUCCESS)]) as request, \
+             patch.object(transport.time, "sleep") as sleep:
+            self.assertEqual(client.json(URL), SUCCESS)
+            self.assertEqual(request.call_count, 2)
+            self.assertEqual(request.call_args_list[-1].args[2]["Cache-Control"], "no-cache")
+            sleep.assert_called_once_with(10)
+        with patch.object(client, "request", return_value=partial) as request, \
+             patch.object(transport.time, "sleep") as sleep:
+            with self.assertRaises(transport.SourceError):
+                client.json(URL)
+            self.assertEqual(request.call_count, 3)
+            self.assertEqual(sleep.call_args_list, [call(10), call(30)])
+        for url in ("https://other.example/?operationName=categoryGridRetrieve",
+                    "https://web.np.playstation.com/api/graphql/v1//op?operationName=other"):
+            with patch.object(client, "request", return_value=partial) as request, \
+                 patch.object(transport.time, "sleep") as sleep:
+                with self.assertRaises(transport.SourceError):
+                    client.json(url)
+                request.assert_called_once()
+                sleep.assert_not_called()
+
+    def test_transport_retries_short_content_length_and_incomplete_reads(self):
+        complete = json.dumps(SUCCESS).encode()
+
+        def response(payload):
+            result = MagicMock()
+            result.status = 200
+            result.headers = {"Content-Length": str(len(complete))}
+            result.read.return_value = payload
+            result.__enter__.return_value = result
+            return result
+
+        short = response(complete[:-12])
+        interrupted = response(None)
+        interrupted.read.side_effect = http.client.IncompleteRead(complete[:-12], 12)
+        client = transport.Client(delay=0)
+        with patch.object(transport.urllib.request, "urlopen", side_effect=[short, interrupted, response(complete)]), \
+             patch.object(transport.time, "sleep") as sleep:
+            self.assertEqual(client.json(URL), SUCCESS)
+            self.assertEqual(client.request_count, 3)
+            self.assertEqual(sleep.call_args_list, [call(0), call(2), call(4)])
 
     def test_caller_headers_preserved_without_mutation(self):
         headers = {"x-psn-store-locale-override": "en-US", "Cache-Control": "max-age=0"}

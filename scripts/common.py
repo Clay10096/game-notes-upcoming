@@ -4,6 +4,7 @@ from __future__ import annotations
 from datetime import datetime
 from decimal import Decimal, InvalidOperation
 import gzip
+import http.client
 import json
 import os
 from pathlib import Path
@@ -50,6 +51,12 @@ def _retryable_ps_category_error(result):
     return True
 
 
+def _truncated_ps_category_json(text, error):
+    prefix = text.lstrip()[:512]
+    return (prefix.startswith("{") and '"categoryGridRetrieve"' in prefix
+            and (error.msg.startswith("Unterminated string") or error.pos >= len(text.rstrip()) - 1))
+
+
 class Client:
     def __init__(self, delay=0.25):
         self.delay = delay
@@ -73,6 +80,13 @@ class Client:
                     raw = response.read(32_000_001)
                     if len(raw) > 32_000_000:
                         raise SourceError("Response exceeds size limit")
+                    # A bounded HTTPResponse.read may return early without
+                    # raising IncompleteRead when the connection closes.
+                    declared_length = response.headers.get("Content-Length")
+                    if (declared_length and declared_length.isdigit()
+                            and not response.headers.get("Transfer-Encoding")
+                            and len(raw) != int(declared_length)):
+                        raise http.client.IncompleteRead(raw, max(0, int(declared_length) - len(raw)))
                     if response.headers.get("Content-Encoding") == "gzip":
                         raw = gzip.decompress(raw)
                     return raw.decode("utf-8")
@@ -81,24 +95,30 @@ class Client:
                     raise SourceError(f"HTTP {exc.code}: {urllib.parse.urlsplit(url).hostname}") from exc
                 if attempt == 2:
                     raise SourceError(f"HTTP {exc.code} after retries") from exc
-            except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            except (urllib.error.URLError, OSError, http.client.IncompleteRead, EOFError) as exc:
                 if attempt == 2:
                     raise SourceError(f"Request failed: {type(exc).__name__}") from exc
         raise SourceError("Request failed")
 
     def json(self, url, body=None, headers=None):
         request_headers = dict(headers or {})
+        parsed = urllib.parse.urlsplit(url)
+        category_read = (body is None and parsed.hostname == "web.np.playstation.com"
+                         and urllib.parse.parse_qs(parsed.query).get("operationName") == ["categoryGridRetrieve"])
         for attempt in range(3):
             try:
-                result = json.loads(self.request(url, body, request_headers))
-            except (json.JSONDecodeError, UnicodeError) as exc:
+                raw = self.request(url, body, request_headers)
+                result = json.loads(raw)
+            except json.JSONDecodeError as exc:
+                # The public category can return a truncated JSON document
+                # with HTTP 200. Retry a recognizable partial category only.
+                if not category_read or not _truncated_ps_category_json(raw, exc) or attempt == 2:
+                    raise SourceError("Expected JSON; official source changed or refused the request") from exc
+            except UnicodeError as exc:
                 raise SourceError("Expected JSON; official source changed or refused the request") from exc
-            # Retry only this public read operation, never other hosts or POSTs.
-            retryable = (body is None
-                         and urllib.parse.urlsplit(url).hostname == "web.np.playstation.com"
-                         and _retryable_ps_category_error(result))
-            if not retryable or attempt == 2:
-                return result
+            else:
+                if not category_read or not _retryable_ps_category_error(result) or attempt == 2:
+                    return result
             time.sleep((10, 30)[attempt])
             request_headers["Cache-Control"] = "no-cache"
 
