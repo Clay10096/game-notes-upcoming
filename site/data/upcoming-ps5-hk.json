@@ -5,14 +5,14 @@
   "region": "HK",
   "timezone": "Asia/Hong_Kong",
   "currency": "HKD",
-  "updatedAt": "2026-12-23T05:18:37+08:00",
+  "updatedAt": "2026-12-24T05:10:31+08:00",
   "status": "success",
-  "gameCount": 62,
+  "gameCount": 64,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/zh-hant-hk/category/3bf499d7-7acf-4931-97dd-2667494ee2c9/1",
-    "candidateCount": 79,
-    "productPages": 79,
+    "candidateCount": 81,
+    "productPages": 81,
     "coverage": "official-category",
     "notes": []
   },
@@ -595,6 +595,57 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1616/098f24a2047a6a15d042b55fbcd7cde9f9c3d1f29e041c28.png?w=160&thumb=false"
+    },
+    {
+      "key": "EP7349-PPSA39171_00-0597884405141672",
+      "id": "EP7349-PPSA39171_00-0597884405141672",
+      "conceptId": "10020397",
+      "region": "hk",
+      "title": "I Want to Play the Villain! (簡體中文, 韓文, 英文, 繁體中文, 日文)",
+      "edition": null,
+      "publisher": "Ohhio s.r.o.",
+      "platform": "ps5",
+      "releaseDateRaw": "2027-01-26",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-26",
+      "releaseAt": "2027-01-26T10:00:00+00:00",
+      "price": 78.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": {
+        "scope": "member",
+        "price": 62.4,
+        "originalPrice": 78.0,
+        "discountPercent": 20.0,
+        "startsAt": null,
+        "endsAt": "2027-01-28T10:00:00.000Z",
+        "endsAtRaw": "2027-01-28T10:00:00.000Z"
+      },
+      "url": "https://store.playstation.com/zh-hant-hk/product/EP7349-PPSA39171_00-0597884405141672",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1712/6e369798779545118b975718cb84d5bebaff2d7d3d28d8c5.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "EP7349-PPSA39171_00-0597884405141672",
+          "id": "EP7349-PPSA39171_00-0597884405141672",
+          "title": "I Want to Play the Villain! (簡體中文, 韓文, 英文, 繁體中文, 日文)",
+          "edition": null,
+          "url": "https://store.playstation.com/zh-hant-hk/product/EP7349-PPSA39171_00-0597884405141672",
+          "price": 78.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 62.4,
+            "originalPrice": 78.0,
+            "discountPercent": 20.0,
+            "startsAt": null,
+            "endsAt": "2027-01-28T10:00:00.000Z",
+            "endsAtRaw": "2027-01-28T10:00:00.000Z"
+          }
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1712/21b93296c536fe994920fdd75990bf10279676db561dafb7.jpg?w=160&thumb=false"
     },
     {
       "key": "EP4365-PPSA39307_00-0T7DELUXEEDITION",
@@ -1746,6 +1797,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1009/44db9f080cae5913c506fcf62c2e8e11fc720eb7ef5eb15f.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "UP0102-PPSA30803_00-REREQUIEMAE00000",
+      "id": "UP0102-PPSA30803_00-REREQUIEMAE00000",
+      "conceptId": "10015533",
+      "region": "hk",
+      "title": "Resident Evil Requiem 周年版 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
+      "edition": "周年版",
+      "publisher": "CAPCOM ASIA",
+      "platform": "ps5",
+      "releaseDateRaw": "2027-03-18",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-18",
+      "releaseAt": "2027-03-18T16:00:00+00:00",
+      "price": 518.0,
+      "originalPrice": null,
+      "currency": "HKD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/zh-hant-hk/product/UP0102-PPSA30803_00-REREQUIEMAE00000",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/54949e0fd6428f3052a6b2a78f37c03f71ef9ba86651374b.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "UP0102-PPSA30803_00-REREQUIEMAE00000",
+          "id": "UP0102-PPSA30803_00-REREQUIEMAE00000",
+          "title": "Resident Evil Requiem 周年版 (簡體中文, 韓文, 英文, 繁體中文, 日文)",
+          "edition": "周年版",
+          "url": "https://store.playstation.com/zh-hant-hk/product/UP0102-PPSA30803_00-REREQUIEMAE00000",
+          "price": 518.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/20850df99119195f90516c0f271091be92a83da3f3d0735d.png?w=160&thumb=false"
     },
     {
       "key": "UP0002-PPSA26526_00-SPYROARBDELUXE00",
