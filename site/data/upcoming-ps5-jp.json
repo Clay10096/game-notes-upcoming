@@ -5,14 +5,14 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-23T05:50:20+09:00",
+  "updatedAt": "2026-12-24T05:38:47+09:00",
   "status": "success",
-  "gameCount": 56,
+  "gameCount": 58,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/ja-jp/category/0c9f6f09-d84c-433e-9acd-d7e222eef034/1",
-    "candidateCount": 74,
-    "productPages": 74,
+    "candidateCount": 76,
+    "productPages": 76,
     "coverage": "official-category",
     "notes": []
   },
@@ -587,6 +587,57 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1616/098f24a2047a6a15d042b55fbcd7cde9f9c3d1f29e041c28.png?w=160&thumb=false"
+    },
+    {
+      "key": "EP7349-PPSA39171_00-0597884405141672",
+      "id": "EP7349-PPSA39171_00-0597884405141672",
+      "conceptId": "10020397",
+      "region": "jp",
+      "title": "I Want to Play the Villain!",
+      "edition": null,
+      "publisher": "Ohhio s.r.o.",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/1/26",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-26",
+      "releaseAt": "2027-01-26T10:00:00+00:00",
+      "price": 1540.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": {
+        "scope": "member",
+        "price": 1232.0,
+        "originalPrice": 1540.0,
+        "discountPercent": 20.0,
+        "startsAt": null,
+        "endsAt": "2027-01-28T10:00:00.000Z",
+        "endsAtRaw": "2027-01-28T10:00:00.000Z"
+      },
+      "url": "https://store.playstation.com/ja-jp/product/EP7349-PPSA39171_00-0597884405141672",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1712/6e369798779545118b975718cb84d5bebaff2d7d3d28d8c5.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "EP7349-PPSA39171_00-0597884405141672",
+          "id": "EP7349-PPSA39171_00-0597884405141672",
+          "title": "I Want to Play the Villain!",
+          "edition": null,
+          "url": "https://store.playstation.com/ja-jp/product/EP7349-PPSA39171_00-0597884405141672",
+          "price": 1540.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 1232.0,
+            "originalPrice": 1540.0,
+            "discountPercent": 20.0,
+            "startsAt": null,
+            "endsAt": "2027-01-28T10:00:00.000Z",
+            "endsAtRaw": "2027-01-28T10:00:00.000Z"
+          }
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1712/21b93296c536fe994920fdd75990bf10279676db561dafb7.jpg?w=160&thumb=false"
     },
     {
       "key": "EP4365-PPSA39307_00-0T7DELUXEEDITION",
@@ -1719,6 +1770,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0802/67a3652ea181019030a4aeca189886a789f2bc3f4d94843d.png?w=160&thumb=false"
+    },
+    {
+      "key": "JP0102-PPSA31247_00-REREQUIEMAE00000",
+      "id": "JP0102-PPSA31247_00-REREQUIEMAE00000",
+      "conceptId": "10015533",
+      "region": "jp",
+      "title": "BIOHAZARD requiem アニバーサリーエディション",
+      "edition": "Anniversary Edition",
+      "publisher": "(株)カプコン",
+      "platform": "ps5",
+      "releaseDateRaw": "2027/3/18",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-18",
+      "releaseAt": "2027-03-18T15:00:00+00:00",
+      "price": 7990.0,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/ja-jp/product/JP0102-PPSA31247_00-REREQUIEMAE00000",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/9519798361e2818ffec77e01fbb80780b579514c9635ce1f.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "JP0102-PPSA31247_00-REREQUIEMAE00000",
+          "id": "JP0102-PPSA31247_00-REREQUIEMAE00000",
+          "title": "BIOHAZARD requiem アニバーサリーエディション",
+          "edition": "Anniversary Edition",
+          "url": "https://store.playstation.com/ja-jp/product/JP0102-PPSA31247_00-REREQUIEMAE00000",
+          "price": 7990.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1804/20850df99119195f90516c0f271091be92a83da3f3d0735d.png?w=160&thumb=false"
     },
     {
       "key": "UP0002-PPSA26526_00-SPYROARBDELUXE00",
