@@ -5,52 +5,52 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-22T07:40:16-08:00",
+  "updatedAt": "2026-12-23T07:38:25-08:00",
   "status": "success",
-  "gameCount": 86,
+  "gameCount": 87,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 102,
-    "productPages": 147,
+    "candidateCount": 105,
+    "productPages": 151,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
     {
-      "key": "c817f122cc6b42562eb1",
+      "key": "6770d0946e816cba7d1e",
       "id": null,
-      "conceptId": "10020436",
+      "conceptId": "10021762",
       "region": "us",
-      "title": "Merge Match March",
+      "title": "Queue Crew: A Co-op Theme Park Game",
       "edition": null,
-      "publisher": "EastAsiaSoft",
+      "publisher": "Pigeon Games S.L.",
       "platform": "ps5",
-      "releaseDateRaw": "2026-12-23",
+      "releaseDateRaw": "12/28/2026 05:00 AM UTC",
       "datePrecision": "day",
-      "releaseDate": "2026-12-23",
-      "releaseAt": "2026-12-23T05:00:00+00:00",
+      "releaseDate": "2026-12-28",
+      "releaseAt": "2026-12-28T05:00:00+00:00",
       "price": null,
       "originalPrice": null,
       "currency": "USD",
       "offer": null,
       "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10020436",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2609/eaaca590bcc54856b2fd8e638f59164a0bd65c71a6af5246.png?w=160&thumb=false",
+      "url": "https://store.playstation.com/en-us/concept/10021762",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1320/0ac8cd67af3a860ac89530615010565ca4d82dcce818b953.png?w=160&thumb=false",
       "versions": [
         {
-          "key": "c817f122cc6b42562eb1",
+          "key": "6770d0946e816cba7d1e",
           "id": null,
-          "title": "Merge Match March",
+          "title": "Queue Crew: A Co-op Theme Park Game",
           "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10020436",
+          "url": "https://store.playstation.com/en-us/concept/10021762",
           "price": null,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
         }
       ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2609/856a746c04c94bdbbdc5dfcc9dbcabac978aecb445909dd8.png?w=160&thumb=false"
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1320/af21377f99cc7a567f358439ccf1e28cf7d579ecb55dcdc2.png?w=160&thumb=false"
     },
     {
       "key": "e89f1d3ee70f1d6a4ef4",
@@ -1123,6 +1123,57 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1616/098f24a2047a6a15d042b55fbcd7cde9f9c3d1f29e041c28.png?w=160&thumb=false"
+    },
+    {
+      "key": "EP7349-PPSA39171_00-0597884405141672",
+      "id": "EP7349-PPSA39171_00-0597884405141672",
+      "conceptId": "10020397",
+      "region": "us",
+      "title": "I Want to Play the Villain!",
+      "edition": null,
+      "publisher": "Ohhio s.r.o.",
+      "platform": "ps5",
+      "releaseDateRaw": "1/26/2027",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-26",
+      "releaseAt": "2027-01-26T10:00:00+00:00",
+      "price": 9.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": {
+        "scope": "member",
+        "price": 7.99,
+        "originalPrice": 9.99,
+        "discountPercent": 20.0,
+        "startsAt": null,
+        "endsAt": "2027-01-28T10:00:00.000Z",
+        "endsAtRaw": "2027-01-28T10:00:00.000Z"
+      },
+      "url": "https://store.playstation.com/en-us/product/EP7349-PPSA39171_00-0597884405141672",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1712/6e369798779545118b975718cb84d5bebaff2d7d3d28d8c5.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "EP7349-PPSA39171_00-0597884405141672",
+          "id": "EP7349-PPSA39171_00-0597884405141672",
+          "title": "I Want to Play the Villain!",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/product/EP7349-PPSA39171_00-0597884405141672",
+          "price": 9.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": {
+            "scope": "member",
+            "price": 7.99,
+            "originalPrice": 9.99,
+            "discountPercent": 20.0,
+            "startsAt": null,
+            "endsAt": "2027-01-28T10:00:00.000Z",
+            "endsAtRaw": "2027-01-28T10:00:00.000Z"
+          }
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1712/21b93296c536fe994920fdd75990bf10279676db561dafb7.jpg?w=160&thumb=false"
     },
     {
       "key": "EP4365-PPSA39307_00-0T7DELUXEEDITION",
