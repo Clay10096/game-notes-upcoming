@@ -5,13 +5,13 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-24T05:36:39+09:00",
+  "updatedAt": "2026-12-25T05:35:13+09:00",
   "status": "success",
-  "gameCount": 76,
+  "gameCount": 77,
   "source": {
     "name": "Nintendo JP official Switch 2 search",
     "url": "https://www.nintendo.com/jp/games/switch2/index.html",
-    "candidateCount": 1078,
+    "candidateCount": 1080,
     "coverage": "official-search",
     "notes": []
   },
@@ -933,6 +933,40 @@
           "edition": null,
           "url": "https://store-jp.nintendo.com/item/software/D70010000120389",
           "price": 4950.0,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "fcc2cc792019be579921",
+      "id": null,
+      "conceptId": null,
+      "region": "jp",
+      "title": "ウォブリーライフ Nintendo Switch 2 Edition",
+      "edition": null,
+      "publisher": "テヨンジャパン",
+      "platform": "switch2",
+      "releaseDateRaw": "2027.2.25",
+      "datePrecision": "day",
+      "releaseDate": "2027-02-25",
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/jp/games/switch2/index.html",
+      "image": null,
+      "versions": [
+        {
+          "key": "fcc2cc792019be579921",
+          "id": null,
+          "title": "ウォブリーライフ Nintendo Switch 2 Edition",
+          "edition": null,
+          "url": "https://www.nintendo.com/jp/games/switch2/index.html",
+          "price": null,
           "originalPrice": null,
           "offer": null,
           "memberOffer": null
