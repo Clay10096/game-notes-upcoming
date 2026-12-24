@@ -5,53 +5,18 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-23T07:38:25-08:00",
+  "updatedAt": "2026-12-24T07:32:47-08:00",
   "status": "success",
   "gameCount": 87,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 105,
+    "candidateCount": 106,
     "productPages": 151,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "6770d0946e816cba7d1e",
-      "id": null,
-      "conceptId": "10021762",
-      "region": "us",
-      "title": "Queue Crew: A Co-op Theme Park Game",
-      "edition": null,
-      "publisher": "Pigeon Games S.L.",
-      "platform": "ps5",
-      "releaseDateRaw": "12/28/2026 05:00 AM UTC",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-28",
-      "releaseAt": "2026-12-28T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10021762",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1320/0ac8cd67af3a860ac89530615010565ca4d82dcce818b953.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "6770d0946e816cba7d1e",
-          "id": null,
-          "title": "Queue Crew: A Co-op Theme Park Game",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10021762",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1320/af21377f99cc7a567f358439ccf1e28cf7d579ecb55dcdc2.png?w=160&thumb=false"
-    },
     {
       "key": "e89f1d3ee70f1d6a4ef4",
       "id": null,
@@ -191,6 +156,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2410/dedd276f213455f470ab8bce3450c4058fccdd4ca1f80376.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "6770d0946e816cba7d1e",
+      "id": null,
+      "conceptId": "10021762",
+      "region": "us",
+      "title": "Queue Crew: A Co-op Theme Park Game",
+      "edition": null,
+      "publisher": "Pigeon Games S.L.",
+      "platform": "ps5",
+      "releaseDateRaw": "1/12/2027 05:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-12",
+      "releaseAt": "2027-01-12T05:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10021762",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1320/0ac8cd67af3a860ac89530615010565ca4d82dcce818b953.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "6770d0946e816cba7d1e",
+          "id": null,
+          "title": "Queue Crew: A Co-op Theme Park Game",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10021762",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1320/af21377f99cc7a567f358439ccf1e28cf7d579ecb55dcdc2.png?w=160&thumb=false"
     },
     {
       "key": "JP5784-PPSA40160_00-13ZTZTGAME000000",
