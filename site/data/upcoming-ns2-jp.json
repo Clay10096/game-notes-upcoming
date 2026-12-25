@@ -5,13 +5,13 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-25T05:35:13+09:00",
+  "updatedAt": "2026-12-26T05:30:11+09:00",
   "status": "success",
-  "gameCount": 77,
+  "gameCount": 79,
   "source": {
     "name": "Nintendo JP official Switch 2 search",
     "url": "https://www.nintendo.com/jp/games/switch2/index.html",
-    "candidateCount": 1080,
+    "candidateCount": 1082,
     "coverage": "official-search",
     "notes": []
   },
@@ -1348,6 +1348,56 @@
       ]
     },
     {
+      "key": "70070000040473",
+      "id": "70070000040473",
+      "conceptId": null,
+      "region": "jp",
+      "title": "エイリアン：ファイアーチーム エリート2 - 40th Anniversaryプレミアムエディション",
+      "edition": null,
+      "publisher": "3goo",
+      "platform": "switch2",
+      "releaseDateRaw": "2027.3.9",
+      "datePrecision": "day",
+      "releaseDate": "2027-03-09",
+      "releaseAt": null,
+      "price": 5840.0,
+      "originalPrice": 6490.0,
+      "currency": "JPY",
+      "offer": {
+        "scope": "public",
+        "price": 5840.0,
+        "originalPrice": 6490.0,
+        "discountPercent": 10.0,
+        "startsAt": "2026-12-24T00:00:00+09:00",
+        "endsAt": "2027-03-08T23:59:59+09:00",
+        "endsAtRaw": "2027-03-08 23:59:59"
+      },
+      "memberOffer": null,
+      "url": "https://store-jp.nintendo.com/item/software/D70070000040473",
+      "image": "https://img-eshop.cdn.nintendo.net/i/cf918ecbb01907392fe040352ab04d337e094d0bb4c44f7e2c48f3546a8e4067.jpg",
+      "versions": [
+        {
+          "key": "70070000040473",
+          "id": "70070000040473",
+          "title": "エイリアン：ファイアーチーム エリート2 - 40th Anniversaryプレミアムエディション",
+          "edition": null,
+          "url": "https://store-jp.nintendo.com/item/software/D70070000040473",
+          "price": 5840.0,
+          "originalPrice": 6490.0,
+          "offer": {
+            "scope": "public",
+            "price": 5840.0,
+            "originalPrice": 6490.0,
+            "discountPercent": 10.0,
+            "startsAt": "2026-12-24T00:00:00+09:00",
+            "endsAt": "2027-03-08T23:59:59+09:00",
+            "endsAtRaw": "2027-03-08 23:59:59"
+          },
+          "memberOffer": null
+        }
+      ]
+    },
+    {
       "key": "2a1930161ab0f750b4fe",
       "id": null,
       "conceptId": null,
@@ -2393,6 +2443,40 @@
           "title": "デカポリス",
           "edition": null,
           "url": "https://www.nintendo.com/jp/topics/article/ce329b31-09ec-4dbf-80b0-3713fcae9a57",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
+    {
+      "key": "70010000136628",
+      "id": "70010000136628",
+      "conceptId": null,
+      "region": "jp",
+      "title": "デッドライジング レコニング",
+      "edition": null,
+      "publisher": "カプコン",
+      "platform": "switch2",
+      "releaseDateRaw": "2028",
+      "datePrecision": "year",
+      "releaseDate": null,
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "JPY",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store-jp.nintendo.com/item/software/D70010000136628",
+      "image": "https://img-eshop.cdn.nintendo.net/i/cae6710871a4ff80f58c5ac13da06bd0c8907ad75e8903284721ab20b3e69842.jpg",
+      "versions": [
+        {
+          "key": "70010000136628",
+          "id": "70010000136628",
+          "title": "デッドライジング レコニング",
+          "edition": null,
+          "url": "https://store-jp.nintendo.com/item/software/D70010000136628",
           "price": null,
           "originalPrice": null,
           "offer": null,
