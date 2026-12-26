@@ -48,15 +48,17 @@ class IncompletePSPage(SourceError):
     """A successful HTTP response without the requested official product."""
 
 
-def release(raw, now):
+def release(raw, now, region=None):
     """Preserve the official text; only a complete day is actionable."""
     text = str(raw or "").strip()
     if not text or text in ("未定", "發售日待定", "発売日未定", "TBD", "TBA"):
         return None, "tbd", text or None
     match = re.fullmatch(r"(20\d\d)[./年-](\d{1,2})[./月-](\d{1,2})(?:日)?", text)
-    if match:
+    us_day = region == "us" and re.fullmatch(r"(\d{1,2})/(\d{1,2})/(20\d\d)", text)
+    if match or us_day:
         try:
-            day = date(*map(int, match.groups())).isoformat()
+            parts = match.groups() if match else (us_day[3], us_day[1], us_day[2])
+            day = date(*map(int, parts)).isoformat()
             return day, "day", text
         except ValueError as exc:
             raise SourceError("Invalid official release day") from exc
@@ -97,7 +99,7 @@ def base_game(region, store, title, raw_date, url, image, uid=None, publisher=No
     url = (playstation_url if store == "playstation" else official_url)(url)
     if not url:
         raise SourceError("Upcoming product missing official link")
-    day, precision, text = release(raw_date, None)
+    day, precision, text = release(raw_date, None, region)
     if release_at:
         datetime.fromisoformat(release_at.replace("Z", "+00:00"))
     if price is not None:
@@ -268,6 +270,44 @@ def jp_rows(client):
     return rows, total
 
 
+def enrich_jp(client, games):
+    """Only attach original artwork and URLs to unambiguous, exact editions."""
+    if not client or not any(not game.get("image") or game["url"] == JP_LIST for game in games):
+        return
+    try:
+        data = client.json("https://www.nintendo.com/jp/data/games/switch2/json/coming-soon-group.json")
+        rows = data.get("comingSoon") if isinstance(data, dict) else None
+        if not isinstance(rows, list):
+            raise SourceError("Nintendo JP feature list changed")
+    except (SourceError, ValueError) as exc:
+        print(f"Nintendo JP supplementary artwork unavailable ({type(exc).__name__})", flush=True)
+        return
+
+    def identity(title, maker):
+        return tuple("".join(unicodedata.normalize("NFKC", str(v or "")).split()).casefold()
+                     for v in (title, maker))
+
+    extras = {}
+    for row in rows:
+        if isinstance(row, dict) and row.get("title") and row.get("maker"):
+            key = identity(row["title"], row["maker"])
+            extras[key] = row if key not in extras else None
+    for game in games:
+        row = extras.get(identity(game["title"], game.get("publisher")))
+        if not row:
+            continue
+        day = re.match(r"(20\d\d)\.(\d{1,2})\.(\d{1,2})", str(row.get("releaseDate")))
+        if day and game["releaseDate"] and "%04d-%02d-%02d" % tuple(map(int, day.groups())) != game["releaseDate"]:
+            continue
+        url = urljoin(JP_LIST, str(row.get("url") or ""))
+        image = urljoin(JP_LIST, str(row.get("image") or ""))
+        if game["url"] == JP_LIST and re.fullmatch(r"https://www\.nintendo\.com/jp/games/switch2/[\w-]+/(?:index\.html)?", url):
+            game["url"] = url  # The stable key still comes from the original announcement.
+        if not game.get("image") and image.startswith("https://www.nintendo.com/jp/games/switch2/assets/img/"):
+            game["image"] = image
+
+
+
 def scrape_jp(client, now):
     rows, total = jp_rows(client)
     games = []
@@ -300,11 +340,12 @@ def scrape_jp(client, now):
                       original=regular if offer else None, offer=offer)
         if still_upcoming(g, now):
             games.append(g)
+    enrich_jp(client, games)
     return games, {"name": "Nintendo JP official Switch 2 search", "url": JP_LIST,
                    "candidateCount": total, "coverage": "official-search", "notes": []}
 
 
-def scrape_us(client, now):
+def us_featured(client, now):
     tree = html.fromstring(client.request(US_LIST))
     scripts = tree.xpath('//script[@id="__NEXT_DATA__"]/text()')
     if len(scripts) != 1:
@@ -348,9 +389,102 @@ def scrape_us(client, now):
                       edition=row.get("edition"))
         if still_upcoming(g, now):
             games.append(g)
-    return games, {"name": "Nintendo US official Coming Soon page", "url": US_LIST,
-                   "candidateCount": len(grid), "coverage": "official-curated-page",
-                   "notes": ["美服来源为任天堂公开的 Coming Soon 精选页，可能不包含全部待发售游戏。"]}
+    return games
+
+
+def us_search_rows(client):
+    """Use the same public store index as Nintendo's US games search."""
+    home = "https://www.nintendo.com/us/store/games/"
+    scripts = re.findall(r'<script[^>]+src="([^"]+/pages/_app-[^"]+\.js)"', client.request(home))
+    if len(scripts) != 1:
+        raise SourceError("Nintendo US public search script missing")
+    script = client.request(official_url(urljoin(home, scripts[0])))
+    match = re.search(r'appId:"([A-Z0-9]+)",appKey:"([a-z0-9]+)"', script)
+    if not match or 'indexName:"store_game"' not in script:
+        raise SourceError("Nintendo US public search configuration changed")
+    app_id, key = match.groups()
+    url = f"https://{app_id.lower()}-dsn.algolia.net/1/indexes/store_game_en_us/query"
+    headers = {"X-Algolia-Application-Id": app_id, "X-Algolia-API-Key": key}
+    filters = ('platform:"Nintendo Switch 2" AND (availability:"Coming soon" OR availability:"Pre-order") '
+               'AND NOT editions:DLC AND NOT editions:"Upgrade pack"')
+    rows, total, seen = [], None, set()
+    for page in range(5):
+        result = client.json(url, {"filters": filters, "hitsPerPage": 200, "page": page,
+                                   "analytics": False, "clickAnalytics": False}, headers)
+        if not isinstance(result, dict):
+            raise SourceError("Nintendo US search response changed")
+        hits = result.get("hits")
+        if total is None:
+            total = result.get("nbHits")
+        if (type(total) is not int or not 0 < total <= 1000 or result.get("nbHits") != total
+                or result.get("page") != page or result.get("nbPages") != math.ceil(total / 200)
+                or result.get("exhaustiveNbHits", (result.get("exhaustive") or {}).get("nbHits")) is not True
+                or not isinstance(hits, list) or len(hits) != min(200, total - len(rows))):
+            raise SourceError("Nintendo US search result incomplete")
+        for hit in hits:
+            if (not isinstance(hit, dict) or not hit.get("objectID") or hit["objectID"] in seen
+                    or hit.get("platform") != "Nintendo Switch 2"
+                    or not {"Coming soon", "Pre-order"}.intersection(hit.get("availability") or [])):
+                raise SourceError("Nintendo US search filter or identity changed")
+            seen.add(hit["objectID"])
+            rows.append(hit)
+        if len(rows) == total:
+            return rows
+    raise SourceError("Nintendo US upcoming pagination exceeded limit")
+
+
+def us_search_game(row, now):
+    uid = str(row.get("nsuid") or "")
+    if (not re.fullmatch(r"700(?:100|700)\d{8}", uid)
+            or row.get("dlcType") not in (None, "", "ROM Bundle")
+            or EXCLUDE_WORDS.search(row.get("title") or "")):
+        return None
+    slug = row.get("urlKey") or ""
+    if not re.fullmatch(r"[a-z0-9-]+", slug):
+        raise SourceError("US upcoming search product URL missing")
+    art = row.get("productImageSquare")
+    if not art and row.get("productImage"):
+        art = "https://assets.nintendo.com/image/upload/f_auto,q_auto/" + row["productImage"].lstrip("/")
+    if art and "/image/upload/" in art:
+        art = art.replace("/image/upload/", "/image/upload/w_160/", 1)
+    details = row.get("eshopDetails") or {}
+    regular = details.get("regularPrice")
+    final = details.get("discountPrice")
+    if (regular is not None or final is not None) and details.get("currency") != "USD":
+        raise SourceError("Nintendo US search currency changed")
+    offer = sale_offer(amount(final), amount(regular), details.get("discountPriceEnd"),
+                       details.get("discountPriceStart")) if final is not None and regular is not None else None
+    if not active_offer(offer, now):
+        offer = None
+    # Year/season display text takes precedence over placeholder December 31.
+    return base_game("us", "nintendo", row.get("title"), row.get("releaseDateDisplay") or row.get("releaseDate"),
+                     f"https://www.nintendo.com/us/store/products/{slug}/", art, uid=uid,
+                     publisher=row.get("softwarePublisher"), price=final if offer else regular,
+                     original=regular if offer else None, offer=offer)
+
+
+def scrape_us(client, now):
+    rows = us_search_rows(client)
+    games = {}
+    for row in rows:
+        game = us_search_game(row, now)
+        if game and still_upcoming(game, now):
+            games[game["key"]] = game
+    if not games:
+        raise SourceError("Nintendo US search has no usable upcoming products")
+    notes = []
+    try:
+        featured = us_featured(client, now)
+    except (SourceError, ValueError, TypeError, KeyError) as exc:
+        print(f"Nintendo US featured listing unavailable ({type(exc).__name__})", flush=True)
+        featured = []
+        notes.append("任天堂精选页暂不可用，当前展示官方商店检索结果。")
+    for game in featured:
+        games.setdefault(game["key"], game)
+    return list(games.values()), {"name": "Nintendo US store search and Coming Soon", "url": US_LIST,
+                                  "candidateCount": len(rows), "featuredCount": len(featured),
+                                  "coverage": "official-search", "notes": notes}
+
 
 
 def ps_headers(region):

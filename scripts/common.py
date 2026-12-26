@@ -4,6 +4,7 @@ from __future__ import annotations
 from datetime import datetime
 from decimal import Decimal, InvalidOperation
 import gzip
+import zlib
 import http.client
 import json
 import os
@@ -95,7 +96,10 @@ class Client:
                     raise SourceError(f"HTTP {exc.code}: {urllib.parse.urlsplit(url).hostname}") from exc
                 if attempt == 2:
                     raise SourceError(f"HTTP {exc.code} after retries") from exc
-            except (urllib.error.URLError, OSError, http.client.IncompleteRead, EOFError) as exc:
+            except (urllib.error.URLError, OSError, http.client.IncompleteRead,
+                    EOFError, UnicodeDecodeError, zlib.error) as exc:
+                # Some CDNs serve a truncated gzip stream even on HTTP 200.
+                request_headers.update({"Accept-Encoding": "identity", "Cache-Control": "no-cache"})
                 if attempt == 2:
                     raise SourceError(f"Request failed: {type(exc).__name__}") from exc
         raise SourceError("Request failed")
@@ -114,6 +118,7 @@ class Client:
                 # with HTTP 200. Retry a recognizable partial category only.
                 if not category_read or not _truncated_ps_category_json(raw, exc) or attempt == 2:
                     raise SourceError("Expected JSON; official source changed or refused the request") from exc
+                request_headers["Accept-Encoding"] = "identity"
             except UnicodeError as exc:
                 raise SourceError("Expected JSON; official source changed or refused the request") from exc
             else:
