@@ -114,3 +114,18 @@ export function displayDate(game) {
   const raw = game.releaseDateRaw;
   return raw && !/^20\d\d-\d\d-\d\d(?:T.*)?$/.test(raw) ? raw : game.releaseDate.replaceAll("-", "/");
 }
+
+// Keep the public data URL unchanged for clients that validate official paths.
+export function officialDestination(version, fallback) {
+  const url = upcomingUrl(version.url) || upcomingUrl(fallback);
+  if (!url) return null;
+  const { hostname, pathname } = new URL(url);
+  if (!version.id && hostname === "www.nintendo.com" &&
+      ["/jp/games/switch2/index.html", "/jp/games/switch2/"].includes(pathname)) {
+    const search = new URL("https://www.nintendo.com/jp/search/index.html");
+    search.searchParams.set("q", version.title.trim().slice(0, 200));
+    return { url: search.href, label: "官方搜索" };
+  }
+  const catalog = !version.id && pathname === "/hk/games/switch2/lineup";
+  return { url, label: catalog ? "官方目录" : "官方商品页" };
+}

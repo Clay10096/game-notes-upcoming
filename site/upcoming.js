@@ -1,16 +1,17 @@
+import { createFeed, fetchJson, watchFeed } from "./feed.js";
 import { REGIONS, money, cnyMoney, validRates, localTime } from "./common.js";
-import { UPCOMING_PAGE_SIZE, upcomingUrl, validUpcoming, filterUpcoming, matchingVersions, displayDate } from "./upcoming-logic.js";
+import { UPCOMING_PAGE_SIZE, officialDestination, upcomingUrl, validUpcoming, filterUpcoming, matchingVersions, displayDate } from "./upcoming-logic.js";
 
 const $ = id => document.getElementById(id);
 const params = new URLSearchParams(location.search);
 let store = ["nintendo", "playstation"].includes(params.get("store")) ? params.get("store") : "nintendo";
 let region = Object.hasOwn(REGIONS, params.get("region")) ? params.get("region") : "hk";
 let snapshot = null, status = null, rates = null, rateStatus = null, page = 1, token = 0, observer = null;
-const cache = new Map();
-const lastGood = new Map(), choices = new Map();
-const CACHE_MS = 5 * 60 * 1000;
-let loadedAt = 0, networkFallback = false;
-
+const feed = createFeed();
+const currentStem = () => `upcoming-${store === "playstation" ? "ps5" : "ns2"}-${region}`;
+let displayedStem = null, networkFallback = false, statusPending = false;
+const choices = new Map();
+let rateRequest;
 const el = (tag, cls, content) => {
   const node = document.createElement(tag);
   if (cls) node.className = cls;
@@ -82,7 +83,8 @@ function card(game) {
   link.target = "_blank"; link.rel = "noopener noreferrer";
   function showVersion(version) {
     title.textContent = version.title;
-    title.href = upcomingUrl(version.url);
+    const target = officialDestination(version, game.url);
+    title.href = target.url;
     const price = version.price;
     priceCell.replaceChildren(el("div", price == null ? "upcoming-unpriced" : "price-current",
       price == null ? "售价未公布" : money(price, region)));
@@ -96,10 +98,9 @@ function card(game) {
       member.prepend(el("span", "upcoming-member-price", money(version.memberOffer.price, region)));
       priceCell.append(member);
     }
-    link.href = upcomingUrl(version.url) || upcomingUrl(game.url);
-    const catalogOnly = !version.id && /\/games\/switch2\/(?:index\.html|lineup)\/?(?:\?.*)?$/.test(new URL(link.href).pathname);
-    link.textContent = catalogOnly ? "官方目录 ↗" : "官方商品页 ↗";
-    link.setAttribute("aria-label", (catalogOnly ? "查看官方目录：" : "查看官方商品页：") + version.title);
+    link.href = target.url;
+    link.textContent = target.label + " ↗";
+    link.setAttribute("aria-label", target.label + " " + version.title);
   }
   showVersion((versions.find(item => item.index === game.selectedVersionIndex) || versions[0]).version);
   if (selector) selector.addEventListener("change", () => {
@@ -137,24 +138,18 @@ function render() {
   if (networkFallback) notes.unshift("网络读取失败，暂时展示本次访问已缓存的有效数据。");
   if (status?.status === "failed") notes.unshift("本来源最近一次更新失败，当前展示上次有效快照。请以官方页面为准。");
   else if (Date.now() - Date.parse(snapshot.updatedAt) > 36 * 3600000) notes.unshift("本来源数据已超过一天未更新，可能已过期。请核对官方商品页。");
+  if (!networkFallback && statusPending) notes.unshift("更新状态暂未同步，请以清单时间为准。");
   $("notice").textContent = notes.join(" "); $("notice").hidden = notes.length === 0;
   $("updated").textContent = "更新 " + localTime(snapshot.updatedAt, region, true) + " · 商店当地时间";
   $("source-note").textContent = `${store === "playstation" ? "PlayStation Store" : "Nintendo"} · ${REGIONS[region].name} · ${REGIONS[region].zone} · 实际抓取时间如上。`;
   lazyImages();
 }
-async function fetchJson(url, optional = false) {
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 15000);
-  try {
-    const response = await fetch(url, { cache: "no-cache", signal: controller.signal });
-    if (!response.ok) throw new Error("HTTP " + response.status);
-    return await response.json();
-  } catch (error) { if (optional) return null; throw error; }
-  finally { clearTimeout(timeout); }
-}
 async function loadRates() {
-  const [data, state] = await Promise.all([fetchJson("./data/fx.json", true), fetchJson("./data/fx.status.json", true)]);
-  rates = validRates(data) ? data : null; rateStatus = state;
+  const request = rateRequest = Promise.all([fetchJson("./data/fx.json", true), fetchJson("./data/fx.status.json", true)]);
+  const [data, state] = await request;
+  if (request !== rateRequest) return;
+  if (validRates(data)) rates = data;
+  rateStatus = validRates(data) ? state : { status: "failed" };
   const note = $("fx-note");
   if (!rates) note.textContent = "人民币参考价暂不可用；请按当地货币查看售价。";
   else note.textContent = `${rateStatus?.status === "failed" ? "沿用" : "参考"} ${rates.quoteDate} 汇率换算人民币；实际扣款以支付渠道为准。`;
@@ -165,29 +160,25 @@ async function load(nextStore, nextRegion, force = false) {
   store = nextStore; region = nextRegion; const current = ++token;
   document.querySelectorAll("[data-store]").forEach(button => button.setAttribute("aria-pressed", String(button.dataset.store === store)));
   document.querySelectorAll("[data-region]").forEach(button => button.setAttribute("aria-pressed", String(button.dataset.region === region)));
-  snapshot = null; status = null; networkFallback = false; page = 1; observer?.disconnect();
-  $("game-list").replaceChildren(); $("results").hidden = false; $("results").setAttribute("aria-busy", "true");
-  $("no-results").hidden = true; $("notice").hidden = true; $("error").hidden = true; $("pagination").hidden = true;
-  $("count").textContent = "正在加载游戏…"; $("updated").textContent = "正在读取 " + REGIONS[region].name + " 数据…";
-  syncUrl();
-  const stem = `upcoming-${store === "playstation" ? "ps5" : "ns2"}-${region}`;
-  if (force || cache.get(stem)?.expiresAt <= Date.now()) cache.delete(stem);
+  const stem = currentStem(), selectedRegion = region, selectedStore = store;
+  if (displayedStem !== stem || !snapshot) {
+    displayedStem = stem;
+    snapshot = null; status = null; networkFallback = false; page = 1; observer?.disconnect();
+    $("game-list").replaceChildren(); $("results").hidden = false;
+    $("no-results").hidden = true; $("notice").hidden = true; $("error").hidden = true; $("pagination").hidden = true;
+    $("count").textContent = "正在加载游戏…"; $("updated").textContent = "正在读取 " + REGIONS[region].name + " 数据…";
+    syncUrl();
+  }
+  $("results").setAttribute("aria-busy", "true");
   try {
-    if (!cache.has(stem)) cache.set(stem, { expiresAt: Date.now() + CACHE_MS,
-      promise: Promise.all([fetchJson(`./data/${stem}.json`), fetchJson(`./data/${stem}.status.json`, true)]) });
-    const [data, state] = await cache.get(stem).promise;
+    const result = await feed.load(stem, data => validUpcoming(data, selectedRegion, selectedStore), force);
     if (current !== token) return;
-    if (!validUpcoming(data, region, store)) throw new Error("数据格式不完整");
-    lastGood.set(stem, { data, state }); loadedAt = Date.now();
-    snapshot = data; status = state; render();
+    snapshot = result.data; status = result.state;
+    networkFallback = result.fallback; statusPending = result.mismatch;
+    $("error").hidden = true;
+    render();
   } catch {
     if (current !== token) return;
-    cache.delete(stem);
-    if (lastGood.has(stem)) {
-      const previous = lastGood.get(stem);
-      snapshot = previous.data; status = previous.state; networkFallback = true; render();
-      return;
-    }
     $("error").hidden = false; $("results").hidden = true;
     $("updated").textContent = "数据暂不可用";
     $("count").textContent = "暂无可展示的有效数据";
@@ -212,6 +203,4 @@ for (const [id, delta] of [["prev", -1], ["next", 1]]) $(id).addEventListener("c
 loadRates();
 load(store, region);
 setInterval(() => { if (!document.hidden && snapshot) render(); }, 60000);
-document.addEventListener("visibilitychange", () => {
-  if (!document.hidden && Date.now() - loadedAt >= CACHE_MS) { loadRates(); load(store, region, true); }
-});
+watchFeed(feed, currentStem, () => { loadRates(); load(store, region, true); });
