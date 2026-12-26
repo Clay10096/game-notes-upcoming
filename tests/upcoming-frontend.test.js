@@ -146,6 +146,8 @@ test("JP announcements without a product link search by the exact title", () => 
   const title = "A & B + C 体験";
   const target = officialDestination({ ...base, title });
   assert.equal(new URL(target.url).searchParams.get("q"), title);
+  // Nintendo's search field expects percent-encoded spaces.
+  assert.equal(decodeURIComponent(new URL(target.url).search.slice(3)), title);
   assert.equal(target.label, "官方搜索");
   const product = { ...base, url: "https://store-jp.nintendo.com/item/software/D70010000000000" };
   assert.equal(officialDestination(product).url, product.url);
