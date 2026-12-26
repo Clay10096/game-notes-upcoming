@@ -91,3 +91,68 @@ test("release filtering uses store days through midnight and US daylight saving"
   assert.equal(isUpcoming(exact, "us", Date.parse("2026-03-08T09:59:59Z")), true);
   assert.equal(isUpcoming(exact, "us", Date.parse("2026-03-08T10:00:00Z")), false);
 });
+
+import { createFeed, fetchJson } from "../site/feed.js";
+test("region cache coalesces requests and expires from initial fetch, not last access", async () => {
+  let at = now, reads = 0;
+  const feed = createFeed(async (path, optional) => {
+    reads++;
+    const dt = new Date(at).toISOString();
+    return optional ? { region: "JP", lastSuccessAt: dt } : { region: "JP", updatedAt: dt };
+  }, () => at);
+  const get = () => feed.load("jp", x => x.region === "JP");
+  const first = await Promise.all([get(), get()]);
+  assert.equal(first[0], first[1]);
+  at += 299999;
+  await get();
+  assert.equal(reads, 2);
+  at++;
+  assert.equal(feed.due("jp"), true);
+  await get();
+  assert.equal(reads, 4);
+});
+test("never switch regions or roll back to an older response in a failed refresh", async () => {
+  let reply = { region: "HK", updatedAt: new Date(now).toISOString() };
+  const feed = createFeed(async (_, optional) => {
+    if (!reply) throw new Error("timeout");
+    return optional ? { region: "HK", lastSuccessAt: reply.updatedAt } : reply;
+  }, () => now);
+  const get = () => feed.load("hk", x => x.region === "HK", true);
+  const good = (await get()).data;
+  for (reply of [null, { ...good, region: "US" }, { ...good, updatedAt: new Date(now - 1).toISOString() }]) {
+    const result = await get();
+    assert.equal(result.data, good);
+    assert.equal(result.fallback, true);
+  }
+  reply = null;
+  await assert.rejects(feed.load("ps-hk", () => true));
+  reply = good;
+  assert.equal((await get()).fallback, false);
+});
+test("inconsistent status cannot override a valid list and slow body reads are aborted", async t => {
+  const feed = createFeed(async (_, optional) => optional ? { region: "HK", status: "success" }
+    : { region: "JP", updatedAt: new Date(now).toISOString() }, () => now);
+  assert.equal((await feed.load("jp", () => true)).mismatch, true);
+  t.mock.method(globalThis, "fetch", async (_, { signal }) => ({
+    ok: true, json: () => new Promise((resolve, reject) => signal.addEventListener("abort", () => reject(signal.reason)))
+  }));
+  await assert.rejects(fetchJson("test", false, 5), { name: "AbortError" });
+  assert.equal(await fetchJson("test", true, 5), null);
+});
+
+
+import { officialDestination } from "../site/upcoming-logic.js";
+test("JP announcements without a product link search by the exact title", () => {
+  const title = "A & B + C 体験";
+  const target = officialDestination({ ...base, title });
+  assert.equal(new URL(target.url).searchParams.get("q"), title);
+  assert.equal(target.label, "官方搜索");
+  const product = { ...base, url: "https://store-jp.nintendo.com/item/software/D70010000000000" };
+  assert.equal(officialDestination(product).url, product.url);
+});
+test("US spring release is visible in 90 days, not among seasons", () => {
+  const game = { ...day, region: "us", releaseDate: "2027-03-04", releaseDateRaw: "03/04/2027" };
+  const when = Date.parse("2026-12-26T15:00:00Z");
+  assert.equal(filterUpcoming([game], "us", { period: "soon" }, when).length, 1);
+  assert.equal(filterUpcoming([game], "us", { period: "approximate" }, when).length, 0);
+});
