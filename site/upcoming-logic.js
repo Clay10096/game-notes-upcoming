@@ -124,7 +124,8 @@ export function officialDestination(version, fallback) {
       ["/jp/games/switch2/index.html", "/jp/games/switch2/"].includes(pathname)) {
     const search = new URL("https://www.nintendo.com/jp/search/index.html");
     search.searchParams.set("q", version.title.trim().slice(0, 200));
-    return { url: search.href, label: "官方搜索" };
+    // Nintendo JP displays form-encoded spaces as literal plus signs.
+    return { url: search.href.replaceAll("+", "%20"), label: "官方搜索" };
   }
   const catalog = !version.id && pathname === "/hk/games/switch2/lineup";
   return { url, label: catalog ? "官方目录" : "官方商品页" };
