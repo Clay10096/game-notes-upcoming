@@ -19,10 +19,37 @@ permissions:
 
 concurrency:
   group: upcoming-publish
-  cancel-in-progress: false
+  queue: max
 
 jobs:
+  guard:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      refresh: ${{ steps.check.outputs.refresh }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+          sparse-checkout: |
+            scripts/retry_failed_workflows.py
+            site/data/*.status.json
+          sparse-checkout-cone-mode: false
+      - id: check
+        env:
+          REGION: ${{ inputs.region }}
+          DAILY: ${{ github.event.schedule == '5 0 * * *' || github.actor == 'github-actions[bot]' }}
+        run: |
+          if [ "$DAILY" = true ] && [ "$GITHUB_RUN_ATTEMPT" = 1 ]; then
+            python3 scripts/retry_failed_workflows.py --check-region "$REGION" >> "$GITHUB_OUTPUT"
+          else
+            echo 'refresh=true' >> "$GITHUB_OUTPUT"
+          fi
   refresh:
+    needs: guard
+    if: needs.guard.outputs.refresh == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:

@@ -1,0 +1,46 @@
+name: Retry failed production workflows
+on:
+  schedule:
+    # Check once an hour, away from the busy start of the hour. Fewer checks
+    # reduce runner requests and cancellation emails during GitHub outages.
+    # A retry never starts before one hour has passed since the failure ended.
+    - cron: '37 * * * *'
+  workflow_run:
+    workflows: ['Daily HK upcoming games', 'Daily JP upcoming games', 'Daily US upcoming games', 'Test and publish upcoming games']
+    branches: [main]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Inspect due retries without starting them
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  actions: write
+  checks: read
+concurrency:
+  group: upcoming-retry-controller
+  queue: max
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - name: Test retry rules
+        run: python3 -m unittest discover -s tests -p 'test_workflow_retry.py' -v
+      - name: Retry eligible failed workflows
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+        run: |
+          if [ "$DRY_RUN" = true ]; then
+            python3 scripts/retry_failed_workflows.py --dry-run
+          else
+            python3 scripts/retry_failed_workflows.py
+          fi
