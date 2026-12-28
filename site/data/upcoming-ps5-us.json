@@ -5,14 +5,14 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-27T02:45:09-08:00",
+  "updatedAt": "2026-12-28T02:22:39-08:00",
   "status": "success",
-  "gameCount": 87,
+  "gameCount": 88,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 103,
-    "productPages": 148,
+    "candidateCount": 104,
+    "productPages": 149,
     "coverage": "official-category",
     "notes": []
   },
@@ -26,7 +26,7 @@
       "edition": null,
       "publisher": "Lords of Illusion S.R.L",
       "platform": "ps5",
-      "releaseDateRaw": "12/29/2026 05:00 AM UTC",
+      "releaseDateRaw": "2026-12-29",
       "datePrecision": "day",
       "releaseDate": "2026-12-29",
       "releaseAt": "2026-12-29T05:00:00+00:00",
@@ -121,6 +121,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0307/9ab322641a2da7ddae0678e5a6ab29608c07ab1022380ae9.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "ffb772e23be7e77f98eb",
+      "id": null,
+      "conceptId": "10021451",
+      "region": "us",
+      "title": "AMBER ALERT",
+      "edition": null,
+      "publisher": "GLACIER LTD",
+      "platform": "ps5",
+      "releaseDateRaw": "1/12/2027 05:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-12",
+      "releaseAt": "2027-01-12T05:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10021451",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0221/bcf86c65432d0fb4c18ae21b265c237db5b621ccb9721250.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "ffb772e23be7e77f98eb",
+          "id": null,
+          "title": "AMBER ALERT",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10021451",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0221/1cb016c2cb6f5cd3f2d1e59b1ef3098168aadd4f22316cab.jpg?w=160&thumb=false"
     },
     {
       "key": "abee5a214103fb0b7c39",
@@ -609,41 +644,6 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1718/15fe985f4cd65e8dfb35cdf4c80799c2cacbdc93c3cb24b0.png?w=160&thumb=false"
-    },
-    {
-      "key": "fb1a1cefaa69f2e9e011",
-      "id": null,
-      "conceptId": "10021178",
-      "region": "us",
-      "title": "Gospodar's Tales",
-      "edition": null,
-      "publisher": "Axyos Games Entertainment LLC",
-      "platform": "ps5",
-      "releaseDateRaw": "1/18/2027 09:00 PM UTC",
-      "datePrecision": "day",
-      "releaseDate": "2027-01-18",
-      "releaseAt": "2027-01-18T21:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10021178",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2414/708c9aa241b2aa93977c3b09a85af5fbd73b8a099b4c7d79.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "fb1a1cefaa69f2e9e011",
-          "id": null,
-          "title": "Gospodar's Tales",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10021178",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2414/6db8ce9b93eb2735d592d8586fdd5ee7c44ae233970ac63e.jpg?w=160&thumb=false"
     },
     {
       "key": "EP3392-PPSA38251_00-0725635823258947",
@@ -1755,6 +1755,41 @@
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1410/716a0c8d4d19b0bd96a41844b116540c8d0d857b7db51111.jpg?w=160&thumb=false"
     },
     {
+      "key": "fb1a1cefaa69f2e9e011",
+      "id": null,
+      "conceptId": "10021178",
+      "region": "us",
+      "title": "Gospodar's Tales",
+      "edition": null,
+      "publisher": "Axyos Games Entertainment LLC",
+      "platform": "ps5",
+      "releaseDateRaw": "2/12/2027 09:00 PM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2027-02-12",
+      "releaseAt": "2027-02-12T21:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10021178",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2414/708c9aa241b2aa93977c3b09a85af5fbd73b8a099b4c7d79.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "fb1a1cefaa69f2e9e011",
+          "id": null,
+          "title": "Gospodar's Tales",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10021178",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2414/6db8ce9b93eb2735d592d8586fdd5ee7c44ae233970ac63e.jpg?w=160&thumb=false"
+    },
+    {
       "key": "UP5267-PPSA29000_00-TRLOASTND0000000",
       "id": "UP5267-PPSA29000_00-TRLOASTND0000000",
       "conceptId": "10014491",
@@ -2086,7 +2121,7 @@
       "offer": null,
       "memberOffer": null,
       "url": "https://store.playstation.com/en-us/product/JP0106-PPSA34857_00-WOLONG2000000000",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0502/5921ba26f0cfb1d6c49756f2b28034a09188dcf53f0f47ce.png?w=160&thumb=false",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/2401/1db0ebfed9617b3553ec663900d63cbd1a424616c9a470e1.png?w=160&thumb=false",
       "versions": [
         {
           "key": "JP0106-PPSA34857_00-WOLONG2000000000",
@@ -2111,7 +2146,7 @@
           "memberOffer": null
         }
       ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0502/882b88d773b5a7c7a0efbf2e99651709b510be3e37d7fddd.png?w=160&thumb=false"
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/2401/0ddda0339d0d7436aa335d82323b8e0287e3a58ed0b24129.png?w=160&thumb=false"
     },
     {
       "key": "JP0700-PPSA09840_00-MAINGAME00000000",
