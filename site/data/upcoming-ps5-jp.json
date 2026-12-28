@@ -5,7 +5,7 @@
   "region": "JP",
   "timezone": "Asia/Tokyo",
   "currency": "JPY",
-  "updatedAt": "2026-12-28T02:31:46+09:00",
+  "updatedAt": "2026-12-29T03:44:46+09:00",
   "status": "success",
   "gameCount": 58,
   "source": {
@@ -1388,7 +1388,7 @@
       "offer": null,
       "memberOffer": null,
       "url": "https://store.playstation.com/ja-jp/product/JP0106-PPSA34857_00-WOLONG2000000000",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0502/5921ba26f0cfb1d6c49756f2b28034a09188dcf53f0f47ce.png?w=160&thumb=false",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/2401/1db0ebfed9617b3553ec663900d63cbd1a424616c9a470e1.png?w=160&thumb=false",
       "versions": [
         {
           "key": "JP0106-PPSA34857_00-WOLONG2000000000",
@@ -1413,7 +1413,7 @@
           "memberOffer": null
         }
       ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0502/882b88d773b5a7c7a0efbf2e99651709b510be3e37d7fddd.png?w=160&thumb=false"
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/2401/0ddda0339d0d7436aa335d82323b8e0287e3a58ed0b24129.png?w=160&thumb=false"
     },
     {
       "key": "JP0700-PPSA09840_00-MAINGAME00000000",
