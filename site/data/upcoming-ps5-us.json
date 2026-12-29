@@ -5,53 +5,18 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-28T02:22:39-08:00",
+  "updatedAt": "2026-12-29T05:04:41-08:00",
   "status": "success",
-  "gameCount": 88,
+  "gameCount": 87,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 104,
-    "productPages": 149,
+    "candidateCount": 103,
+    "productPages": 148,
     "coverage": "official-category",
     "notes": []
   },
   "games": [
-    {
-      "key": "e89f1d3ee70f1d6a4ef4",
-      "id": null,
-      "conceptId": "10019655",
-      "region": "us",
-      "title": "EXD - Extra Dimensional",
-      "edition": null,
-      "publisher": "Lords of Illusion S.R.L",
-      "platform": "ps5",
-      "releaseDateRaw": "2026-12-29",
-      "datePrecision": "day",
-      "releaseDate": "2026-12-29",
-      "releaseAt": "2026-12-29T05:00:00+00:00",
-      "price": null,
-      "originalPrice": null,
-      "currency": "USD",
-      "offer": null,
-      "memberOffer": null,
-      "url": "https://store.playstation.com/en-us/concept/10019655",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0216/80fa673519dc4003c643954cf21a8a3599ff5a340e63805f.png?w=160&thumb=false",
-      "versions": [
-        {
-          "key": "e89f1d3ee70f1d6a4ef4",
-          "id": null,
-          "title": "EXD - Extra Dimensional",
-          "edition": null,
-          "url": "https://store.playstation.com/en-us/concept/10019655",
-          "price": null,
-          "originalPrice": null,
-          "offer": null,
-          "memberOffer": null
-        }
-      ],
-      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1614/c15bb90647e3fa79d7f9ca1160b31f34805e37c3c5037c73.png?w=160&thumb=false"
-    },
     {
       "key": "8828310bbb6f4267426b",
       "id": null,

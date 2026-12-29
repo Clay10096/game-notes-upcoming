@@ -5,18 +5,52 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-28T02:20:02-08:00",
+  "updatedAt": "2026-12-29T05:01:43-08:00",
   "status": "success",
-  "gameCount": 55,
+  "gameCount": 56,
   "source": {
     "name": "Nintendo US store search and Coming Soon",
     "url": "https://www.nintendo.com/us/store/games/coming-soon/",
-    "candidateCount": 62,
+    "candidateCount": 63,
     "featuredCount": 25,
     "coverage": "official-search",
     "notes": []
   },
   "games": [
+    {
+      "key": "70010000137707",
+      "id": "70010000137707",
+      "conceptId": null,
+      "region": "us",
+      "title": "SARU WARS: 2-Player Co-op Mouse Action",
+      "edition": null,
+      "publisher": "GIFT TEN INDUSTRY",
+      "platform": "switch2",
+      "releaseDateRaw": "2026-12-30T00:00:00.000Z",
+      "datePrecision": "day",
+      "releaseDate": "2026-12-30",
+      "releaseAt": null,
+      "price": 4.99,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://www.nintendo.com/us/store/products/saru-wars-2-player-co-op-mouse-action-switch-2/",
+      "image": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5c71a2bace8c47b6818b9ba6116883aa_1024",
+      "versions": [
+        {
+          "key": "70010000137707",
+          "id": "70010000137707",
+          "title": "SARU WARS: 2-Player Co-op Mouse Action",
+          "edition": null,
+          "url": "https://www.nintendo.com/us/store/products/saru-wars-2-player-co-op-mouse-action-switch-2/",
+          "price": 4.99,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ]
+    },
     {
       "key": "70010000112019",
       "id": "70010000112019",
