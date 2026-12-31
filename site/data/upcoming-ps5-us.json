@@ -5,14 +5,14 @@
   "region": "US",
   "timezone": "America/Los_Angeles",
   "currency": "USD",
-  "updatedAt": "2026-12-30T01:53:53-08:00",
+  "updatedAt": "2026-12-31T07:48:17-08:00",
   "status": "success",
-  "gameCount": 89,
+  "gameCount": 91,
   "source": {
     "name": "PlayStation Store official Coming Soon / Pre-order category and product pages",
     "url": "https://store.playstation.com/en-us/category/82ced94c-ed3f-4d81-9b50-4d4cf1da170b/1",
-    "candidateCount": 106,
-    "productPages": 151,
+    "candidateCount": 108,
+    "productPages": 153,
     "coverage": "official-category",
     "notes": []
   },
@@ -86,6 +86,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0307/9ab322641a2da7ddae0678e5a6ab29608c07ab1022380ae9.jpg?w=160&thumb=false"
+    },
+    {
+      "key": "8d5c34e732c90ca80b11",
+      "id": null,
+      "conceptId": "10019339",
+      "region": "us",
+      "title": "Treetop Trials",
+      "edition": null,
+      "publisher": "FaGames Studio",
+      "platform": "ps5",
+      "releaseDateRaw": "1/8/2027 05:00 AM UTC",
+      "datePrecision": "day",
+      "releaseDate": "2027-01-08",
+      "releaseAt": "2027-01-08T05:00:00+00:00",
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10019339",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0721/1b7c5874990788dd4778f3a4f1b2c26b0a803ee26a7e00ec.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "8d5c34e732c90ca80b11",
+          "id": null,
+          "title": "Treetop Trials",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10019339",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0721/3ff840102b28fd7c66d76fb0fe6cb59f389100f183b24519.png?w=160&thumb=false"
     },
     {
       "key": "ffb772e23be7e77f98eb",
@@ -3325,6 +3360,41 @@
         }
       ],
       "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1419/aa75ac9040c34994df5c08a180ca8ecba2d5e9532900e7c2.png?w=160&thumb=false"
+    },
+    {
+      "key": "b02d1efe6b9ea8d1a522",
+      "id": null,
+      "conceptId": "10007831",
+      "region": "us",
+      "title": "Prison Architect 2",
+      "edition": null,
+      "publisher": "PARADOX INTERACTIVE AB",
+      "platform": "ps5",
+      "releaseDateRaw": null,
+      "datePrecision": "tbd",
+      "releaseDate": null,
+      "releaseAt": null,
+      "price": null,
+      "originalPrice": null,
+      "currency": "USD",
+      "offer": null,
+      "memberOffer": null,
+      "url": "https://store.playstation.com/en-us/concept/10007831",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0320/456dcd1d0c389e2df01f0d2449f0153b299dd092f793d358.png?w=160&thumb=false",
+      "versions": [
+        {
+          "key": "b02d1efe6b9ea8d1a522",
+          "id": null,
+          "title": "Prison Architect 2",
+          "edition": null,
+          "url": "https://store.playstation.com/en-us/concept/10007831",
+          "price": null,
+          "originalPrice": null,
+          "offer": null,
+          "memberOffer": null
+        }
+      ],
+      "imageFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0320/89eb1eb6301ee1bbc653b171760d56f81104ee2e66243f1c.jpg?w=160&thumb=false"
     },
     {
       "key": "92a315cb74eadfbd0e2e",
