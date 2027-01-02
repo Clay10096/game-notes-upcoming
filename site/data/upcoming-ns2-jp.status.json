@@ -2,9 +2,9 @@
   "region": "JP",
   "store": "nintendo",
   "status": "success",
-  "attemptedAt": "2027-01-02T01:27:46+09:00",
-  "completedAt": "2027-01-02T01:27:54+09:00",
-  "lastSuccessAt": "2027-01-02T01:27:54+09:00",
+  "attemptedAt": "2027-01-03T00:48:55+09:00",
+  "completedAt": "2027-01-03T00:49:05+09:00",
+  "lastSuccessAt": "2027-01-03T00:49:05+09:00",
   "requestCount": 4,
   "error": null
 }
